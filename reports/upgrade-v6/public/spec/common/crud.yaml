@@ -1,0 +1,13 @@
+version: 1
+id: COMMON-CRUD
+name: 增删改查
+status: partial
+scope: 配置对象的读取与变更
+sources:
+- architecture/frontend/common-interactions.yaml#forms
+- architecture/backend/common_persistence.yaml#configuration_lifecycle
+- architecture/backend/conventions.yaml#transactions
+rules:
+- 按作用域记录读取、提交反馈和刷新结果。网络对象样本已覆盖地址、组及域名对象增删改、重名拒绝、引用限制与成员迁移。其他模块需核对差异。
+pending:
+- 批量操作的部分失败、并发冲突及事务边界待确认。

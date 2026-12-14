@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "out_dir": "/home/keyos/TafSpec/.mirrorspec/af8095-object-001-fWcK2n",
+  "case_count": 15,
+  "runners": [
+    "playwright-e2e",
+    "vitest-api"
+  ],
+  "manual_steps": [
+    "STEP-1.10.1",
+    "STEP-1.11.1",
+    "STEP-1.12.1",
+    "STEP-1.13.1",
+    "STEP-1.14.1",
+    "STEP-1.15.1",
+    "STEP-1.6.1",
+    "STEP-1.7.1",
+    "STEP-1.8.1",
+    "STEP-1.9.1"
+  ],
+  "automated_steps": 5,
+  "digest": "a52e173a78940d9fa1962d354f8400625eb0306b3691ca0547d8200517379200",
+  "binding_sha256": "992e23c7e0fc1560fb0ed68bd1c7cf9c0644243bce08f8a7e5dc8104ebfaf010",
+  "progress_summary": {
+    "total": 19,
+    "done": 14,
+    "percent": 74,
+    "current_phase": 4,
+    "current_phase_label": "Phase 4：人工消缺与覆盖审计",
+    "blocked_tasks": [],
+    "next_task": {
+      "id": "P4-COV",
+      "title": "覆盖率审计 coverage_audit"
+    },
+    "current_task": {
+      "id": "P4-TODO",
+      "title": "清理 TODO(confirm)"
+    },
+    "modules_claimed": 1,
+    "modules_total": 82,
+    "modules_reversed": 1,
+    "modules_verified": 0,
+    "module_stages": {
+      "FEAT-NAV-OBJECT-001": {
+        "collection": true,
+        "specification": true,
+        "validation": true,
+        "acceptance": false
+      }
+    }
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "ok": true,
+  "created": [],
+  "frontend": {
+    "file": "architecture/frontend/shared-behavior.yaml",
+    "reviewed": true,
+    "has_exceptions": true,
+    "covered": [
+      "login",
+      "navigation",
+      "shell",
+      "list",
+      "form",
+      "errors"
+    ],
+    "pending": [],
+    "exceptions": {
+      "login": {
+        "status": "observed",
+        "reason": "退出及重新登录路径待核对。"
+      },
+      "navigation": {
+        "status": "observed",
+        "reason": "未确认其他授权或角色的可见范围。"
+      },
+      "list": {
+        "status": "observed",
+        "reason": "仅单页样本，跨页行为待核实。"
+      },
+      "form": {
+        "status": "observed",
+        "reason": "样本限于网络对象。"
+      },
+      "errors": {
+        "status": "observed",
+        "reason": "会话失效及恢复路径待核实。"
+      }
+    },
+    "errors": [],
+    "awaiting_mapping": {},
+    "without_material": [],
+    "navigation": {
+      "auth_node": true,
+      "leaves": 174,
+      "runtime_visible": 82,
+      "runtime_verified": 82,
+      "static_only": 92,
+      "unclassified": 0
+    }
+  },
+  "backend": {
+    "file": "architecture/backend/shared-behavior.yaml",
+    "reviewed": true,
+    "has_exceptions": true,
+    "covered": [
+      "session",
+      "dispatch",
+      "response",
+      "persistence",
+      "effects",
+      "scripts"
+    ],
+    "pending": [],
+    "exceptions": {
+      "session": {
+        "status": "observed",
+        "reason": "不同角色的权限与超时行为待核实。"
+      },
+      "dispatch": {
+        "status": "static_confirmed",
+        "reason": "处理分支以网络对象样本为限。"
+      },
+      "response": {
+        "status": "observed",
+        "reason": "不同模块的分页默认值有差异。"
+      },
+      "persistence": {
+        "status": "static_confirmed",
+        "reason": "未验证实际写入方及事务时序。"
+      },
+      "effects": {
+        "status": "observed",
+        "reason": "只确认页面状态。"
+      },
+      "scripts": {
+        "status": "static_confirmed",
+        "reason": "实际通知、重试和生效时间未验证。"
+      }
+    },
+    "errors": [],
+    "awaiting_mapping": {},
+    "without_material": [],
+    "artifacts": {
+      "conventions": {
+        "status": "unconfirmed",
+        "counts": {
+          "menu_pages": 82,
+          "menu_read_groups": 145,
+          "distinct_read_paths": 97,
+          "sample_count": 3,
+          "paged_samples": 2
+        }
+      },
+      "common_persistence": {
+        "status": "unconfirmed",
+        "counts": {}
+      },
+      "toolchain_skeleton": {
+        "status": "unconfirmed",
+        "counts": {}
+      }
+    }
+  },
+  "common": [
+    {
+      "id": "COMMON-AUTH",
+      "name": "登录与会话",
+      "scope": "当前中文界面，协议可见",
+      "status": "observed",
+      "pending": [
+        "注销、失效时限和其他角色的可见范围。"
+      ],
+      "sources": [
+        "architecture/frontend/login-baseline.yaml#sample",
+        "architecture/backend/conventions.yaml#auth"
+      ],
+      "can_inherit": false,
+      "used_by": [
+        {
+          "file": "requirements/REQ-object-001.yaml",
+          "requirement": "REQ-1"
+        }
+      ]
+    },
+    {
+      "id": "COMMON-NAVIGATION",
+      "name": "菜单与导航",
+      "scope": "已登录用户的管理框架",
+      "status": "observed",
+      "pending": [
+        "不同权限、刷新后恢复和深层导航。"
+      ],
+      "sources": [
+        "architecture/frontend/menu-visibility.yaml#selection",
+        "architecture/backend/operation-tracing.yaml#dispatch",
+        "architecture/frontend/visual-baseline.yaml#navigation_behavior",
+        "architecture/frontend/visual-baseline.yaml#shell_sample"
+      ],
+      "can_inherit": false,
+      "used_by": []
+    },
+    {
+      "id": "COMMON-COMPONENTS",
+      "name": "组件状态",
+      "scope": "登录控件、管理框架、网络对象表格与选择器、时间计划日期选择器及抽样表单。视口 1440 × 900，当前中文账号。",
+      "status": "partial",
+      "pending": [
+        "跨页面验证加载持续时间与失败、重试、空数据的区分。",
+        "验证下拉键盘导航、标签页、抽屉、悬停提示及屏幕宽度变化。",
+        "补齐权限差异、只读输入、完整禁用控件和其他日期字段的行为。",
+        "补齐组件全量测量槽位。当前记录是覆盖性样本，不是完整主题快照。"
+      ],
+      "sources": [
+        "architecture/frontend/login-baseline.yaml#sample",
+        "architecture/frontend/visual-baseline.yaml#shell_sample",
+        "architecture/frontend/common-interactions.yaml#forms",
+        "architecture/frontend/component-states.yaml#components"
+      ],
+      "can_inherit": false,
+      "used_by": [
+        {
+          "file": "requirements/REQ-object-001.yaml",
+          "requirement": "REQ-1"
+        }
+      ]
+    },
+    {
+      "id": "COMMON-LIST",
+      "name": "列表与筛选",
+      "scope": "网络对象列表的已观察交互",
+      "status": "observed",
+      "pending": [
+        "多条可选行、跨页选择与实际排序次序。"
+      ],
+      "sources": [
+        "architecture/frontend/common-interactions.yaml#lists"
+      ],
+      "can_inherit": false,
+      "used_by": [
+        {
+          "file": "requirements/REQ-object-001.yaml",
+          "requirement": "REQ-1"
+        }
+      ]
+    },
+    {
+      "id": "COMMON-PAGINATION",
+      "name": "分页列表成功读取",
+      "scope": "仅限成功响应为 200 且提供总数的管理列表，含空集合",
+      "status": "observed",
+      "pending": [
+        "真实跨页、最后一页及改变容量后的行为。"
+      ],
+      "sources": [
+        "architecture/backend/conventions.yaml#envelope",
+        "architecture/backend/conventions.yaml#query_defaults",
+        "architecture/frontend/common-interactions.yaml#lists"
+      ],
+      "can_inherit": true,
+      "used_by": [
+        {
+          "file": "requirements/REQ-object-001.yaml",
+          "requirement": "REQ-1"
+        }
+      ]
+    },
+    {
+      "id": "COMMON-FORM",
+      "name": "表单校验",
+      "scope": "网络对象和时间计划的名称输入",
+      "status": "observed",
+      "pending": [
+        "字段联动、长度计量、提交失败与纠正。"
+      ],
+      "sources": [
+        "architecture/frontend/common-interactions.yaml#forms"
+      ],
+      "can_inherit": false,
+      "used_by": [
+        {
+          "file": "requirements/REQ-object-001.yaml",
+          "requirement": "REQ-1"
+        }
+      ]
+    },
+    {
+      "id": "COMMON-DIALOG",
+      "name": "弹窗与取消",
+      "scope": "地址编辑和时间计划新增样本",
+      "status": "observed",
+      "pending": [
+        "关闭按钮、未保存提示、多层确认和键盘操作。"
+      ],
+      "sources": [
+        "architecture/frontend/common-interactions.yaml#forms"
+      ],
+      "can_inherit": false,
+      "used_by": [
+        {
+          "file": "requirements/REQ-object-001.yaml",
+          "requirement": "REQ-1"
+        }
+      ]
+    },
+    {
+      "id": "COMMON-ERROR",
+      "name": "错误反馈",
+      "scope": "读取受限时的通信提示及表单错误",
+      "status": "partial",
+      "pending": [
+        "正常网络下的错误码、超时、重试及恢复。"
+      ],
+      "sources": [
+        "architecture/frontend/common-interactions.yaml#feedback",
+        "architecture/backend/conventions.yaml#error_format"
+      ],
+      "can_inherit": false,
+      "used_by": []
+    },
+    {
+      "id": "COMMON-CRUD",
+      "name": "增删改查",
+      "scope": "配置对象的读取与变更",
+      "status": "partial",
+      "pending": [
+        "批量操作的部分失败、并发冲突及事务边界待确认。"
+      ],
+      "sources": [
+        "architecture/frontend/common-interactions.yaml#forms",
+        "architecture/backend/common_persistence.yaml#configuration_lifecycle",
+        "architecture/backend/conventions.yaml#transactions"
+      ],
+      "can_inherit": false,
+      "used_by": [
+        {
+          "file": "requirements/REQ-object-001.yaml",
+          "requirement": "REQ-1"
+        }
+      ]
+    },
+    {
+      "id": "COMMON-PERSISTENCE",
+      "name": "持久化与配置生效",
+      "scope": "配置类业务",
+      "status": "declared",
+      "pending": [
+        "实际写入方、恢复点、故障一致性及持久化时机。"
+      ],
+      "sources": [
+        "architecture/backend/operation-tracing.yaml#dispatch",
+        "architecture/backend/common_persistence.yaml#configuration_lifecycle",
+        "architecture/backend/toolchain_skeleton.yaml#change_delivery"
+      ],
+      "can_inherit": false,
+      "used_by": []
+    },
+    {
+      "id": "COMMON-IMPORT",
+      "name": "文件导入",
+      "scope": "网络对象导入窗口",
+      "status": "partial",
+      "pending": [
+        "文件校验、冲突明细、部分成功与读回。"
+      ],
+      "sources": [
+        "architecture/frontend/common-interactions.yaml#forms"
+      ],
+      "can_inherit": false,
+      "used_by": []
+    },
+    {
+      "id": "COMMON-EXPORT",
+      "name": "文件导出",
+      "scope": "报表生成和备份下载",
+      "status": "declared",
+      "pending": [
+        "文件名、格式、导出筛选范围与下载失败。"
+      ],
+      "sources": [
+        "architecture/backend/toolchain_skeleton.yaml#data_processing",
+        "architecture/frontend/common-interactions.yaml#other_samples"
+      ],
+      "can_inherit": false,
+      "used_by": []
+    },
+    {
+      "id": "COMMON-TASK",
+      "name": "异步进度",
+      "scope": "自定义报表任务",
+      "status": "declared",
+      "pending": [
+        "实际轮询、失败、取消和重试。"
+      ],
+      "sources": [
+        "architecture/backend/toolchain_skeleton.yaml#data_processing",
+        "architecture/backend/toolchain_skeleton.yaml#concurrency_and_queue"
+      ],
+      "can_inherit": false,
+      "used_by": []
+    },
+    {
+      "id": "COMMON-REPORT",
+      "name": "统计与报表",
+      "scope": "订阅统计和历史报表",
+      "status": "declared",
+      "pending": [
+        "前端图表交互、跨时区和周期边界。"
+      ],
+      "sources": [
+        "architecture/backend/common_persistence.yaml#reporting_periods",
+        "architecture/backend/conventions.yaml#log_queries"
+      ],
+      "can_inherit": false,
+      "used_by": []
+    },
+    {
+      "id": "COMMON-AUDIT",
+      "name": "操作审计",
+      "scope": "配置操作与审计查询",
+      "status": "pending",
+      "pending": [
+        "无已配对的业务操作与审计记录，成功和失败均待观察。"
+      ],
+      "sources": [
+        "architecture/backend/conventions.yaml#log_queries",
+        "architecture/backend/common_persistence.yaml#configuration_lifecycle"
+      ],
+      "can_inherit": false,
+      "used_by": []
+    }
+  ],
+  "common_errors": [],
+  "api_help": {
+    "status": "partial",
+    "leaf_nodes": 1286,
+    "toc_nodes": 1523,
+    "verified_entries": 1,
+    "invalid_files": [],
+    "document_version": "1.0",
+    "coverage": 0.000778
+  },
+  "source_signals": {
+    "frontend": [
+      ".css",
+      ".tsx",
+      ".vue",
+      "ExtJS",
+      "React",
+      "Vue",
+      "i18n",
+      "router"
+    ],
+    "backend": [
+      ".lua",
+      ".php",
+      "Django",
+      "Express",
+      "GraphQL",
+      "RPC"
+    ],
+    "availability": [
+      "binary_sample"
+    ],
+    "storage": [
+      "MongoDB",
+      "MySQL",
+      "PostgreSQL",
+      "Redis",
+      "SQLite",
+      "config_service"
+    ]
+  },
+  "document_count": 3
+}

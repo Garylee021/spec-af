@@ -1,0 +1,1041 @@
+id: REQ-1
+name: 管理网络对象与查看服务器识别列表
+description:
+  text: 操作员可以查看网络对象和服务器识别，新增地址和地址组，编辑对象，确认后单条或批量删除。 提交成功后刷新列表，编辑后重新打开可核对更新字段。新增同名对象时显示已存在并保留表单。
+    被组引用的对象显示已被引用，删除不可用，解除引用后恢复。页面规约包含现场操作的验收步骤。 服务器识别非空记录的展示待确认。 对象组维护需保持成员约束。域名对象支持新增、编辑和删除。所有变更场景在独立测试集合中分别执行，结束后按组先于成员的顺序清理本次资源，刷新并确认测试前缀无残留。
+inventory_refs:
+- ROUTE-OBJECT-001
+page_id: PAGE-OBJECT-001
+page_spec: pages/PAGE-OBJECT-001.yaml
+uses:
+  common:
+  - COMMON-AUTH
+  - COMMON-PAGINATION
+  - COMMON-LIST
+  - COMMON-FORM
+  - COMMON-DIALOG
+  - COMMON-COMPONENTS
+  - COMMON-CRUD
+  entities:
+  - NetworkObject
+  contracts:
+  - API-NETWORK-OBJECTS-LIST
+  - API-SERVER-IDENTIFICATION-LIST
+  - API-OBJECT-ADD
+  - API-OBJECT-EDIT
+  - API-OBJECT-DELETE
+  - API-OBJECT-BATCH
+  - API-OBJECT-GROUP
+  - API-OBJECT-GROUP-EDIT
+  - API-OBJECT-MOVE
+  - API-OBJECT-DOMAIN
+  - API-OBJECT-DOMAIN-EDIT
+scenario:
+- id: SCE-1.1
+  name: 读取网络对象列表
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.1.1
+    given: 操作员已登录管理控制台
+    when: 查看网络对象列表
+    then: 列表显示对应的列标题，读取结果包含非负的记录总数
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-OBJECT-001
+    - action: interact
+      target:
+        by: anchor
+        anchor: network-objects-name
+      intent: observe
+    expect:
+    - target: ui @network-objects-name
+      assert: visible == true
+    common_expect:
+    - id: COMMON-PAGINATION
+      target: api API-NETWORK-OBJECTS-LIST
+    effects:
+    - read
+    execution:
+      authenticated: true
+      observe:
+      - API-NETWORK-OBJECTS-LIST
+    negative:
+    - given: 隔离数据集内没有匹配 MirrorSpecAbsent891 的网络对象
+      execution:
+        start_route: ROUTE-OBJECT-001
+        authenticated: true
+        observe:
+        - API-NETWORK-OBJECTS-LIST
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: network-objects-name
+        intent: observe
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-search
+        intent: filter
+        value: MirrorSpecAbsent891
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-empty
+        intent: observe
+      expect:
+      - target: ui @object-empty
+        assert: visible == true && contains(text, '暂无数据')
+      - target: api API-NETWORK-OBJECTS-LIST
+        assert: status == 200 && body.code == 0 && body.data.totalItems == 0 && body.data.itemLength
+          == 0
+- id: SCE-1.2
+  name: 读取服务器识别列表
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.2.1
+    given: 操作员已登录管理控制台
+    when: 查看服务器识别列表
+    then: 列表显示对应的列标题，读取结果包含非负的记录总数
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-OBJECT-001
+    - action: interact
+      target:
+        by: anchor
+        anchor: network-objects-name
+      intent: observe
+    - action: interact
+      target:
+        by: anchor
+        anchor: server-identification-tab
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: identified-server-address
+      intent: observe
+    expect:
+    - target: ui @identified-server-address
+      assert: visible == true
+    common_expect:
+    - id: COMMON-PAGINATION
+      target: api API-SERVER-IDENTIFICATION-LIST
+    effects:
+    - read
+    execution:
+      authenticated: true
+      observe:
+      - API-SERVER-IDENTIFICATION-LIST
+- id: SCE-1.3
+  name: 清空无匹配搜索
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.3.1
+    given: 已登录且隔离集合中有可见网络对象
+    when: 清空搜索条件并确认
+    then: 重新显示有数据的列表，接口返回非空分页
+    execution:
+      start_route: ROUTE-OBJECT-001
+      authenticated: true
+      setup:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-search
+        intent: filter
+        value: MirrorSpecAbsent891
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-empty
+        intent: observe
+      observe:
+      - API-NETWORK-OBJECTS-LIST
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-search
+      intent: filter
+      value: ''
+    expect:
+    - target: ui @network-objects-name
+      assert: visible == true
+    - target: api API-NETWORK-OBJECTS-LIST
+      assert: status == 200 && body.code == 0 && body.data.totalItems > 0 && body.data.itemLength
+        > 0
+    effects:
+    - read
+- id: SCE-1.4
+  name: 新增地址名称校验
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.4.1
+    given: 已登录且隔离集合中有可见网络对象
+    when: 在新增地址草稿中填入名称后清空并移出焦点
+    then: 名称显示校验失败标记，列表仍可读取
+    execution:
+      authenticated: true
+      observe:
+      - API-NETWORK-OBJECTS-LIST
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-OBJECT-001
+    - action: interact
+      target:
+        by: anchor
+        anchor: network-objects-name
+      intent: observe
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-add
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-address
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: address-name
+      intent: set
+      value: SampleName
+    - action: interact
+      target:
+        by: anchor
+        anchor: address-name
+      intent: set
+      value: ''
+    expect:
+    - target: ui @address-invalid
+      assert: visible == true
+    - target: api API-NETWORK-OBJECTS-LIST
+      assert: status == 200 && body.code == 0
+    effects:
+    - read
+- id: SCE-1.5
+  name: 取消新增地址
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.5.1
+    given: 已登录且隔离集合中有可见网络对象
+    when: 填写草稿名称后取消
+    then: 新增窗口关闭，列表可读取
+    execution:
+      authenticated: true
+      observe:
+      - API-NETWORK-OBJECTS-LIST
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-OBJECT-001
+    - action: interact
+      target:
+        by: anchor
+        anchor: network-objects-name
+      intent: observe
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-add
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-address
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: address-name
+      intent: set
+      value: SampleName
+    - action: interact
+      target:
+        by: anchor
+        anchor: address-cancel
+      intent: cancel
+    expect:
+    - target: ui @address-name
+      assert: visible == false
+    - target: ui @network-objects-name
+      assert: visible == true
+    - target: api API-NETWORK-OBJECTS-LIST
+      assert: status == 200 && body.code == 0
+    effects:
+    - read
+- id: SCE-1.6
+  name: 新增地址
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.6.1
+    given: 已登录，使用独立测试集合。准备未使用的名称和合法地址范围。
+    when: 选择新增地址，填写独立名称、描述和地址范围，选择协议类型后确定。
+    then: 刷新后精确匹配新名称，行内包含提交的地址。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-ADD
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-6
+      intent: prepare
+      value:
+        name: ${resources.sample}
+        fields: 选择新增地址，填写独立名称、描述和地址范围，选择协议类型后确定。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-submit
+      intent: confirm
+    expect:
+    - target: ui @object-dialog
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 刷新后精确匹配新名称，行内包含提交的地址。
+      expect:
+      - target: ui @object-6-result-1
+        assert: visible == true
+    negative:
+    - given: 已有同名地址。使用另一个有效地址范围，避免先触发地址必填校验。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-6
+        intent: prepare
+        value: 复用已有名称，填写另一个有效范围
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-submit
+        intent: confirm
+      expect:
+      - target: ui @object-conflict
+        assert: contains(text, '已存在')
+      - target: ui @object-dialog
+        assert: visible == true
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+      ui_readback:
+        do:
+        - action: interact
+          target:
+            by: anchor
+            anchor: object-conflict
+          intent: dismiss
+        - action: interact
+          target:
+            by: anchor
+            anchor: address-cancel
+          intent: cancel
+        - action: interact
+          target:
+            by: anchor
+            anchor: object-reload
+          intent: refresh
+          value: 查找原名称
+        expect:
+        - target: ui @object-one-match
+          assert: text == '1'
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+    resources:
+    - id: sample
+      name: sample
+      cleanup:
+        api: API-OBJECT-DELETE
+        params:
+          name: ${resources.sample}
+- id: SCE-1.7
+  name: 编辑地址
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.7.1
+    given: 已登录，使用独立测试集合。准备可编辑的独立地址，记录原名称。
+    when: 从行内编辑修改名称和描述为本例的新值并保存。
+    then: 新名称和描述可见，原名称不再匹配。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-EDIT
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-7
+      intent: prepare
+      value: 从行内编辑修改名称和描述为本例的新值并保存。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-submit
+      intent: confirm
+    expect:
+    - target: ui @object-dialog
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 新名称和描述可见，原名称不再匹配。
+      expect:
+      - target: ui @object-7-result-1
+        assert: visible == true
+      - target: ui @object-7-result-2
+        assert: visible == false
+    negative:
+    - given: 准备独立的同类样本，记录操作前状态。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-7
+        intent: prepare
+        value: 从行内编辑修改名称和描述为本例的新值并保存。
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-edit-cancel
+        intent: cancel
+      expect:
+      - target: ui @object-dialog
+        assert: visible == false
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+      ui_readback:
+        do:
+        - action: interact
+          target:
+            by: anchor
+            anchor: object-reload
+          intent: refresh
+          value: 按原名称核对操作前状态
+        expect:
+        - target: ui @object-7-unchanged
+          assert: visible == true
+      basis: 候选验收要求，按取消行为推导，待在本场景单独验证。
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+- id: SCE-1.8
+  name: 单条删除
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.8.1
+    given: 已登录，使用独立测试集合。准备未引用的测试地址。
+    when: 点击测试行的删除按钮并确认。
+    then: 重新查询后该行消失。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-DELETE
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-8
+      intent: prepare
+      value: 点击测试行的删除按钮并确认。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-confirm
+      intent: confirm
+    expect:
+    - target: ui @object-confirmation
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 重新查询后该行消失。
+      expect:
+      - target: ui @object-8-result-1
+        assert: visible == false
+    negative:
+    - given: 地址已经被测试组引用。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-referenced
+        intent: observe
+      expect:
+      - target: ui @object-referenced
+        assert: contains(text, '已被引用')
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+- id: SCE-1.9
+  name: 批量删除
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.9.1
+    given: 已登录，使用独立测试集合。准备两条未引用测试地址。
+    when: 勾选两条测试地址，点击工具栏删除并确认。
+    then: 重新查询两条地址，均无匹配。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-BATCH
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-9
+      intent: prepare
+      value: 勾选两条测试地址，点击工具栏删除并确认。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-confirm
+      intent: confirm
+    expect:
+    - target: ui @object-confirmation
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 重新查询两条地址，均无匹配。
+      expect:
+      - target: ui @object-9-result-1
+        assert: visible == false
+      - target: ui @object-9-result-2
+        assert: visible == false
+    negative:
+    - given: 准备独立的同类样本，记录操作前状态。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-9
+        intent: prepare
+        value: 勾选两条测试地址，点击工具栏删除并确认。
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-delete-cancel
+        intent: cancel
+      expect:
+      - target: ui @object-confirmation
+        assert: visible == false
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+      ui_readback:
+        do:
+        - action: interact
+          target:
+            by: anchor
+            anchor: object-reload
+          intent: refresh
+          value: 按原名称核对操作前状态
+        expect:
+        - target: ui @object-9-unchanged
+          assert: visible == true
+      basis: 候选验收要求，按取消行为推导，待在本场景单独验证。
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+- id: SCE-1.10
+  name: 新增地址组
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.10.1
+    given: 已登录，使用独立测试集合。准备一个可选测试地址。
+    when: 新增地址组，填写名称并将测试成员从待选区移入选中区后保存。
+    then: 刷新后组可见，重新打开可读到该成员。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-GROUP
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-10
+      intent: prepare
+      value:
+        name: ${resources.sample}
+        fields: 新增地址组，填写名称并将测试成员从待选区移入选中区后保存。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-submit
+      intent: confirm
+    expect:
+    - target: ui @object-dialog
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 刷新后组可见，重新打开可读到该成员。
+      expect:
+      - target: ui @object-10-result-1
+        assert: visible == true
+    negative:
+    - given: 地址已经被测试组引用。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-referenced
+        intent: observe
+      expect:
+      - target: ui @object-referenced
+        assert: contains(text, '已被引用')
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+    resources:
+    - id: sample
+      name: sample
+      cleanup:
+        api: API-OBJECT-DELETE
+        params:
+          name: ${resources.sample}
+- id: SCE-1.11
+  name: 编辑地址组
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.11.1
+    given: 已登录，使用独立测试集合。已有一个含首个成员的测试组和另一个未被引用的地址。
+    when: 编辑测试组，加入第二个成员并修改描述后保存。
+    then: 新描述可见，新增成员显示被引用。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-GROUP-EDIT
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-11
+      intent: prepare
+      value: 编辑测试组，加入第二个成员并修改描述后保存。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-submit
+      intent: confirm
+    expect:
+    - target: ui @object-dialog
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 新描述可见，新增成员显示被引用。
+      expect:
+      - target: ui @object-11-result-1
+        assert: visible == true
+      - target: ui @object-11-result-2
+        assert: visible == true
+    negative:
+    - given: 地址已经被测试组引用。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-referenced
+        intent: observe
+      expect:
+      - target: ui @object-referenced
+        assert: contains(text, '已被引用')
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+- id: SCE-1.12
+  name: 修改所属组
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.12.1
+    given: 已登录，使用独立测试集合。原组有两个成员，目标组已存在。
+    when: 编辑地址所属组，取消原组并选中目标组后提交。
+    then: 重开所属组列表，原组未选中，目标组已选中。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-MOVE
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-12
+      intent: prepare
+      value: 编辑地址所属组，取消原组并选中目标组后提交。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-submit
+      intent: confirm
+    expect:
+    - target: ui @object-dialog
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 重开所属组列表，原组未选中，目标组已选中。
+      expect:
+      - target: ui @object-12-result-1
+        assert: visible == false
+      - target: ui @object-12-result-2
+        assert: visible == true
+    negative:
+    - given: 原组只剩当前成员，另有目标组。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-12
+        intent: prepare
+        value: 移出最后一个成员并选择目标组
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-submit
+        intent: confirm
+      expect:
+      - target: ui @object-conflict
+        assert: contains(text, '禁止将完整的网络对象类型修改为不完整')
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+- id: SCE-1.13
+  name: 新增域名对象
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.13.1
+    given: 已登录，使用独立测试集合。准备独立名称和测试域名。
+    when: 选择新增域名，输入 sample.invalid，选用被动监听并保存。
+    then: 刷新后新名称和输入的域名可见。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-DOMAIN
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-13
+      intent: prepare
+      value:
+        name: ${resources.sample}
+        fields: 选择新增域名，输入 sample.invalid，选用被动监听并保存。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-submit
+      intent: confirm
+    expect:
+    - target: ui @object-dialog
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 刷新后新名称和输入的域名可见。
+      expect:
+      - target: ui @object-13-result-1
+        assert: contains(text, 'sample.invalid')
+    negative:
+    - given: 准备独立的同类样本，记录操作前状态。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-13
+        intent: prepare
+        value: 选择新增域名，输入 sample.invalid，选用被动监听并保存。
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-edit-cancel
+        intent: cancel
+      expect:
+      - target: ui @object-dialog
+        assert: visible == false
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+      ui_readback:
+        do:
+        - action: interact
+          target:
+            by: anchor
+            anchor: object-reload
+          intent: refresh
+          value: 按原名称核对操作前状态
+        expect:
+        - target: ui @object-13-unchanged
+          assert: visible == true
+      basis: 候选验收要求，按取消行为推导，待在本场景单独验证。
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+    resources:
+    - id: sample
+      name: sample
+      cleanup:
+        api: API-OBJECT-DELETE
+        params:
+          name: ${resources.sample}
+- id: SCE-1.14
+  name: 编辑域名对象
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.14.1
+    given: 已登录，使用独立测试集合。已有独立域名对象。
+    when: 更新名称并将域名替换为 mirrorspec-edited.invalid 后保存。
+    then: 刷新后新名称可见，重新打开显示更新后的域名。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-DOMAIN-EDIT
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-14
+      intent: prepare
+      value: 更新名称并将域名替换为 mirrorspec-edited.invalid 后保存。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-submit
+      intent: confirm
+    expect:
+    - target: ui @object-dialog
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 刷新后新名称可见，重新打开显示更新后的域名。
+      expect:
+      - target: ui @object-14-result-1
+        assert: contains(text, 'mirrorspec-edited.invalid')
+    negative:
+    - given: 准备独立的同类样本，记录操作前状态。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-14
+        intent: prepare
+        value: 更新名称并将域名替换为 mirrorspec-edited.invalid 后保存。
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-edit-cancel
+        intent: cancel
+      expect:
+      - target: ui @object-dialog
+        assert: visible == false
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+      ui_readback:
+        do:
+        - action: interact
+          target:
+            by: anchor
+            anchor: object-reload
+          intent: refresh
+          value: 按原名称核对操作前状态
+        expect:
+        - target: ui @object-14-unchanged
+          assert: visible == true
+      basis: 候选验收要求，按取消行为推导，待在本场景单独验证。
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。
+- id: SCE-1.15
+  name: 删除域名对象
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-1.15.1
+    given: 已登录，使用独立测试集合。已准备未被引用的测试域名对象。
+    when: 从域名对象所在行删除并确认。
+    then: 列表加载完成后域名对象消失。
+    effects:
+    - write
+    write_contracts:
+    - API-OBJECT-DELETE
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-001
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-15
+      intent: prepare
+      value: 从域名对象所在行删除并确认。
+    - action: interact
+      target:
+        by: anchor
+        anchor: object-confirm
+      intent: confirm
+    expect:
+    - target: ui @object-confirmation
+      assert: visible == false
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-reload
+        intent: refresh
+        value: 列表加载完成后域名对象消失。
+      expect:
+      - target: ui @object-15-result-1
+        assert: visible == false
+    negative:
+    - given: 准备独立的同类样本，记录操作前状态。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-15
+        intent: prepare
+        value: 从域名对象所在行删除并确认。
+      - action: interact
+        target:
+          by: anchor
+          anchor: object-delete-cancel
+        intent: cancel
+      expect:
+      - target: ui @object-confirmation
+        assert: visible == false
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-001
+      ui_readback:
+        do:
+        - action: interact
+          target:
+            by: anchor
+            anchor: object-reload
+          intent: refresh
+          value: 按原名称核对操作前状态
+        expect:
+        - target: ui @object-15-unchanged
+          assert: visible == true
+      basis: 候选验收要求，按取消行为推导，待在本场景单独验证。
+    cleanup_note: 仅清理本例创建的数据。先解除测试引用，再清理组、成员及改名后的对象，刷新核对无残留。

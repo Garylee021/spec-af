@@ -1,0 +1,20 @@
+{
+  "inventory": 82,
+  "observed_page_bindings": 82,
+  "observed_tabs": 53,
+  "activated_tabs": 53,
+  "fidelity_tiers": {
+    "L2": 77,
+    "L3": 4,
+    "L1": 1
+  },
+  "feature_graph_issues": [],
+  "full_lint_ok": false,
+  "full_lint_issues": [
+    {
+      "code": "SCH-001",
+      "path": "/requirements",
+      "msg": "[] should be non-empty"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "ok": true,
+  "strict": true,
+  "counts": {
+    "错误": 0,
+    "警告": 0,
+    "提示": 0
+  },
+  "stats": {
+    "requirements": 1,
+    "scenarios": 5,
+    "steps": 5,
+    "entities": 1,
+    "contracts": 2,
+    "errors": 0,
+    "states": 3,
+    "avg_score": 4.2,
+    "min_score": 4
+  },
+  "audit": {
+    "ui_fields": [],
+    "api_fields": [
+      "code",
+      "itemLength",
+      "totalItems"
+    ],
+    "entity_count": 7,
+    "contract_count": 2
+  },
+  "issues": [],
+  "issue_total": 0,
+  "files": [
+    "_manifest.yaml",
+    "_glossary.yaml",
+    "_entities.yaml",
+    "_contracts.yaml",
+    "_errors.yaml",
+    "_states.yaml",
+    "_side_effects.yaml",
+    "_normalization.yaml",
+    "_freedom.yaml",
+    "entities/object-001.yaml",
+    "contracts/object-001.yaml",
+    "errors/object-001.yaml",
+    "states/object-001.yaml",
+    "pages/PAGE-OBJECT-001.md",
+    "pages/PAGE-OBJECT-001.yaml",
+    "pages/PAGE-POLICY-002.components.json",
+    "pages/PAGE-POLICY-002.yaml",
+    "architecture/backend/common_persistence.yaml",
+    "architecture/backend/conventions.yaml",
+    "architecture/backend/network-object-writes.yaml",
+    "… 省略 27 项"
+  ],
+  "digest": "07f72d0f00da1a6c",
+  "max_retries": 3,
+  "progress_summary": {
+    "total": 18,
+    "done": 12,
+    "percent": 67,
+    "current_phase": 2,
+    "current_phase_label": "Phase 1B/2：系统技术架构规约收口与全局功能图",
+    "blocked_tasks": [],
+    "next_task": {
+      "id": "P4-COV",
+      "title": "覆盖率审计 coverage_audit"
+    },
+    "current_task": {
+      "id": "P2-FRAMEWORK",
+      "title": "[1A 系统技术架构] 前端路由菜单 / visual-baseline / 组件测量 / 登录页基线（spec/architecture/frontend/）"
+    },
+    "modules_claimed": 1
+  }
+}

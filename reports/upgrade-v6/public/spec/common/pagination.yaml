@@ -1,0 +1,16 @@
+version: 1
+id: COMMON-PAGINATION
+name: 分页列表成功读取
+status: observed
+scope: 仅限成功响应为 200 且提供总数的管理列表，含空集合
+sources:
+- architecture/backend/conventions.yaml#envelope
+- architecture/backend/conventions.yaml#query_defaults
+- architecture/frontend/common-interactions.yaml#lists
+rules:
+- 记录总数非负。空集合保留分页信息。各模块独立声明默认容量。
+pending:
+- 真实跨页、最后一页及改变容量后的行为。
+check:
+  channel: api
+  assert: status == 200 && body.data.totalItems >= 0

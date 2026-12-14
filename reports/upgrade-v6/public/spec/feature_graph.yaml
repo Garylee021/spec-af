@@ -1,0 +1,216 @@
+version: 1
+system_id: Af8095
+nodes:
+- id: FEAT-AUTH
+  name: 登录鉴权
+  kind: auth
+  menu_path: 登录
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+- id: FEAT-BACKEND-CORE
+  name: 后端公共骨架
+  kind: backend_core
+  menu_path: 后端框架
+  children: []
+  depends_on: []
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    conventions: architecture/backend/conventions.yaml
+    common_persistence: architecture/backend/common_persistence.yaml
+    toolchain_skeleton: architecture/backend/toolchain_skeleton.yaml
+- id: FEAT-NAV-OBJECT
+  name: 对象
+  kind: domain
+  menu_path: 对象
+  children:
+  - FEAT-NAV-OBJECT-001
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: in_progress
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-OBJECT
+- id: FEAT-NAV-OBJECT-001
+  name: 网络对象
+  kind: leaf
+  menu_path: 对象 > 网络对象
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: reversed
+  owner: Gary
+  in_scope: true
+  bindings:
+    module_id: object-001
+    id_prefix: O0
+    entities: entities/object-001.yaml
+    contracts: contracts/object-001.yaml
+    errors: errors/object-001.yaml
+    states: states/object-001.yaml
+    pages: pages/PAGE-OBJECT-001.yaml
+    requirements: requirements/REQ-object-001.yaml
+  source_menu_id: NAV-OBJECT-001
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+  business_importance: core
+  access_mode: read_write
+  business_actions:
+  - id: ACT-LIST
+    name: 网络对象列表
+    importance: core
+    steps:
+    - STEP-1.1.1
+    evidence_types:
+    - observed
+  - id: ACT-SERVER
+    name: 服务器识别空列表
+    importance: important
+    steps:
+    - STEP-1.2.1
+    evidence_types:
+    - observed
+  - id: ACT-SEARCH
+    name: 清空搜索
+    importance: core
+    steps:
+    - STEP-1.3.1
+    evidence_types:
+    - observed
+  - id: ACT-REQUIRED
+    name: 名称必填校验
+    importance: important
+    steps:
+    - STEP-1.4.1
+    evidence_types:
+    - observed
+  - id: ACT-CANCEL
+    name: 取消草稿
+    importance: important
+    steps:
+    - STEP-1.5.1
+    evidence_types:
+    - observed
+  - id: ACT-ADD
+    name: 新增地址及重名拒绝
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-a04525aa958cfe4e
+    - ROW-63776949b30e561f
+    steps:
+    - STEP-1.6.1
+  - id: ACT-EDIT
+    name: 编辑地址
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-08a5f8073b36700c
+    steps:
+    - STEP-1.7.1
+  - id: ACT-DELETE
+    name: 单条删除
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-e7ef10f0612096f0
+    steps:
+    - STEP-1.8.1
+  - id: ACT-BATCH
+    name: 批量删除
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-fcbce7b89e0e3b2f
+    steps:
+    - STEP-1.9.1
+  - id: ACT-GROUP
+    name: 地址组维护与引用限制
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-4c2c121c5e946375
+    - ROW-46604f50e73d52cd
+    steps:
+    - STEP-1.10.1
+    - STEP-1.11.1
+  - id: ACT-MOVE
+    name: 成员迁移与最后成员限制
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-92bb1d6701c2ff2e
+    steps:
+    - STEP-1.12.1
+  - id: ACT-DOMAIN
+    name: 域名对象维护
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-d146066689143323
+    steps:
+    - STEP-1.13.1
+    - STEP-1.14.1
+    - STEP-1.15.1
+- id: FEAT-ROOT
+  name: 系统根
+  kind: root
+  menu_path: ''
+  children:
+  - FEAT-SHELL
+  - FEAT-BACKEND-CORE
+  - FEAT-AUTH
+  - FEAT-NAV-OBJECT
+  depends_on: []
+  status: in_progress
+  owner: null
+  in_scope: true
+  bindings: {}
+- id: FEAT-SHELL
+  name: 公共壳层
+  kind: shell
+  menu_path: 框架
+  children: []
+  depends_on: []
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}

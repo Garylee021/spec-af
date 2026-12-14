@@ -1,0 +1,91 @@
+version: 2
+status: unconfirmed
+storage_engine: 允许按业务域选择存储实现
+encryption:
+  at_rest: unconfirmed
+scope: 配置、认证、报表与日志的持久化语义。来源包括离线表定义、镜像数据库元数据和服务调用声明。
+common_tables:
+- id: CONFIG-OBJECTS
+  name: 网络对象集合
+  entity: NetworkObject
+  read_contract: API-NETWORK-OBJECTS-LIST
+  evidence_level: 配置模型声明，已观察到列表读取
+  rules:
+  - 对象标识唯一，名称在同一配置集合内唯一。
+  - 名称长度范围为 1 至 95，长度计量单位待核实。
+  - 同一对象的地址范围按起始地址和结束地址组合去重。
+  - 地址组引用的对象标识在组内唯一。
+  verification_pending:
+  - 新增后按标识读回名称、类型、成员和描述。
+  - 修改描述后核对对象标识及其他字段，删除后核对列表和详情。
+  - 记录同名冲突的错误结果，核实原对象是否保持原值。
+- id: AUTH-RECORDS
+  name: 认证账户信息
+  evidence_level: 初始化定义
+  semantics: 账户名称、权限、状态和登录时间属于账户记录。管理控制台实际使用的账户来源待核实。
+- id: REPORT-RECORDS
+  name: 报表与统计
+  evidence_level: 初始化定义和报表查询代码
+  semantics: 报表历史与订阅分别建模。按日期组织的统计结果需要保留统计期间。
+- id: EVENT-RECORDS
+  name: 事件与辅助数据
+  evidence_level: 镜像数据库元数据
+  semantics: 区分安全事件、终端操作、内网地址范围和规则更新记录。
+  address_range_identity: 内网地址记录以起始地址、结束地址和端口的组合作为标识。
+- id: INTERFACE-STATE
+  name: 接口运行状态
+  evidence_level: 状态模型声明与离线状态快照
+  semantics: 区分接口标识、所属设备标识、接口类型、名称、链路状态与链路本地地址。接口运行状态与管理员提交的配置分别记录。
+- id: HA-STATE
+  name: 高可用与同步状态
+  evidence_level: 状态模型声明、默认值与高可用状态样本
+  semantics: 区分高可用角色、控制链路状态、同步开关和各模块同步进度。运行值须以状态读回为准。
+- id: SERVICE-DESTINATIONS
+  name: 通知与时间服务候选目标
+  evidence_level: 离线记录，服务用途待核实
+  semantics: 分别记录配置目标、启用状态和实际连接结果。当前证据仅支持目标清单。
+configuration_lifecycle:
+  evidence_level: 服务模型声明与离线处理代码
+  scope: 按租户和配置库打开配置集合，区分默认值、当前配置、历史版本与运行状态。
+  operations: 声明了插入、删除、修改、移动、替换、导入和导出。网络对象模型另有列表、新增、修改、替换和删除声明。
+  references: 支持查找引用关系。列表读取可见引用标志，删除被引用对象时的限制及提示待验证。
+  writes: 区分只读模式、普通事务和全局事务。声明了事务开始、结束、取消及显式保存。每类操作的自动保存时机待验。
+  history: 支持按摘要或保存标识查找历史配置。历史保留期限和恢复范围待验。
+  recovery: 服务默认启用启动预加载和异常恢复，另有操作日志空间限制。实际恢复点和审计记录完整性待验。
+  backup: 设备级自动备份策略有读取与设置声明。备份成功、可恢复性和历史查询分别核实。
+  runtime_state: 状态服务独立维护当前值与默认值。缓存保存与通知合并周期默认均为 30 秒，不能据此推定界面刷新时限。
+  storage_boundary: 已核对认证和报表初始化定义及事件库表结构。尚无证据将网络对象配置映射到这些表。
+observations:
+  initialization:
+    account_table_definitions: 1
+    reporting_table_definitions: 52
+    date_templates_in_reporting: 27
+    active_runtime: unconfirmed
+  snapshot:
+    database_files: 11
+    table_definitions: 12
+    structure_verified: true
+  network_object_model:
+    declared_fields: 19
+    persisted_field_subset: unconfirmed
+  processing_state:
+    evidence_level: 离线代码
+    observation: 日志处理组件包含键值更新、快照保存和重做日志处理。实际恢复行为待验证。
+review_pending:
+- 核实初始化定义与当前部署的对应关系，确认各类数据的实际写入方。
+- 核实配置提交、持久化与生效的先后关系，以及失败后的可见状态。
+- 核实跨日统计、数据保留周期与恢复结果。
+reporting_periods:
+  evidence_level: 订阅报表日期计算与历史查询代码，日期按服务端日历解释。
+  daily: 默认分支的开始和结束日期均为昨天。
+  weekly: 周一取上周一至上周日，其他日期取本周一至昨天。
+  monthly: 每月一日取上个完整自然月，其他日期取本月一日至昨天。
+  history: 按历史记录标识取回当时保存的报表内容及创建时间，缺少标识时返回参数错误。分别保留统计期间和创建时间。
+  custom: 自定义报表单独计算近期三十天和按结束日期定位的月度边界。
+  pending: 跨时区、闰日、重跑覆盖和历史记录过期的实际表现待验。
+data_lifecycle:
+  evidence_level: 数据处理任务的日期筛选与清理条件生成代码。
+  processing_date: 从对应任务和数据集的采集结果取日期，构造记录日期相等条件。日期缺失时不生成该条件。
+  retention: 日期清理逻辑以最新处理进度日期的日末为基准，每个配置日回退 86400 秒，再取日期。启用时间时附加日末时间。
+  missing_progress: 没有进度样本或无法解析日期时不生成该清理条件。
+  pending: 实际清理对象、阈值是否包含边界、保留天数、归档与删除结果未核实。

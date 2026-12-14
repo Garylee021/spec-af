@@ -1,0 +1,12 @@
+version: 1
+id: COMMON-REPORT
+name: 统计与报表
+status: declared
+scope: 订阅统计和历史报表
+sources:
+- architecture/backend/common_persistence.yaml#reporting_periods
+- architecture/backend/conventions.yaml#log_queries
+rules:
+- 统计期间和生成时间分开记录。周一取上周，月初取上月。日志分页与管理列表分别核实。
+pending:
+- 前端图表交互、跨时区和周期边界。

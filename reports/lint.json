@@ -1,0 +1,67 @@
+{
+  "ok": false,
+  "strict": true,
+  "counts": {
+    "错误": 1,
+    "警告": 0,
+    "提示": 0
+  },
+  "stats": {},
+  "audit": {},
+  "issues": [
+    {
+      "level": "错误",
+      "path": "/requirements",
+      "msg": "[] should be non-empty",
+      "code": "SCH-001",
+      "file": null,
+      "suggested_fix": ""
+    }
+  ],
+  "issue_total": 1,
+  "files": [
+    "_manifest.yaml",
+    "_glossary.yaml",
+    "_entities.yaml",
+    "_contracts.yaml",
+    "_errors.yaml",
+    "_states.yaml",
+    "_side_effects.yaml",
+    "_normalization.yaml",
+    "_freedom.yaml",
+    "pages/PAGE-POLICY-002.components.json",
+    "pages/PAGE-POLICY-002.yaml",
+    "architecture/backend/common_persistence.yaml",
+    "architecture/backend/conventions.yaml",
+    "architecture/backend/toolchain_skeleton.yaml",
+    "architecture/frontend/login-baseline.yaml",
+    "architecture/frontend/navigation.yaml",
+    "architecture/frontend/visual-baseline.yaml",
+    "feature_graph.yaml"
+  ],
+  "digest": "1e1af9055fd63f6e",
+  "max_retries": 3,
+  "progress_summary": {
+    "total": 11,
+    "done": 4,
+    "percent": 36,
+    "current_phase": 2,
+    "current_phase_label": "Phase 1B/2：系统技术架构规约收口与全局功能图",
+    "blocked_tasks": [
+      {
+        "id": "P2-FEATURE-GRAPH",
+        "title": "生成全局功能图，每个叶子显式声明 fidelity_tier",
+        "blocker": "整机框架与功能树已就绪，请选择要逆向的节点 ID 与您的名字"
+      }
+    ],
+    "next_task": {
+      "id": "P4-LINT",
+      "title": "全量 lint_pack"
+    },
+    "current_task": {
+      "id": "P2-FRAMEWORK",
+      "title": "[1A 系统技术架构] 前端路由菜单 / visual-baseline / 组件测量 / 登录页基线（spec/architecture/frontend/）"
+    },
+    "modules_claimed": 0
+  }
+}

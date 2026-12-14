@@ -1,0 +1,3402 @@
+{
+  "ok": false,
+  "require": "handoff",
+  "gates": {
+    "handoff": [
+      "全量校验未通过",
+      "存在覆盖缺口",
+      "跨模块标识或工件归属冲突",
+      "模块尚未登记业务操作"
+    ],
+    "acceptance": [
+      "全量校验未通过",
+      "存在覆盖缺口",
+      "跨模块标识或工件归属冲突",
+      "模块尚未登记业务操作",
+      "盲测产物缺失、不完整或已过期"
+    ]
+  },
+  "created": "2026-12-13T07:16:42.536829+00:00",
+  "reports": [
+    ".mirrorspec/reports/quality.md",
+    ".mirrorspec/reports/quality.json"
+  ],
+  "unclassified": [
+    "FEAT-NAV-NETWORK-001",
+    "FEAT-NAV-NETWORK-002",
+    "FEAT-NAV-NETWORK-004",
+    "FEAT-NAV-NETWORK-005",
+    "FEAT-NAV-NETWORK-006",
+    "FEAT-NAV-NETWORK-007",
+    "FEAT-NAV-NETWORK-008",
+    "FEAT-NAV-NETWORK-009",
+    "FEAT-NAV-NETWORK-010",
+    "FEAT-NAV-NETWORK-011",
+    "FEAT-NAV-NETWORK-012",
+    "FEAT-NAV-NETWORK-013",
+    "FEAT-NAV-NETWORK-014",
+    "FEAT-NAV-NETWORK-016",
+    "FEAT-NAV-NETWORK-017",
+    "FEAT-NAV-NETWORK-018",
+    "FEAT-NAV-NETWORK-020",
+    "FEAT-NAV-NETWORK-021",
+    "FEAT-NAV-NETWORK-022",
+    "FEAT-NAV-NETWORK-024",
+    "FEAT-NAV-NETWORK-025",
+    "FEAT-NAV-NETWORK-026",
+    "FEAT-NAV-NETWORK-027",
+    "FEAT-NAV-NETWORK-028",
+    "FEAT-NAV-NETWORK-029",
+    "FEAT-NAV-NETWORK-030",
+    "FEAT-NAV-NETWORK-031",
+    "FEAT-NAV-NETWORK-032",
+    "FEAT-NAV-NETWORK-033",
+    "FEAT-NAV-NETWORK-034",
+    "FEAT-NAV-NETWORK-035",
+    "FEAT-NAV-OBJECT-001",
+    "FEAT-NAV-OBJECT-002",
+    "FEAT-NAV-OBJECT-003",
+    "FEAT-NAV-OBJECT-005",
+    "FEAT-NAV-OBJECT-006",
+    "FEAT-NAV-OBJECT-007",
+    "FEAT-NAV-OBJECT-008",
+    "FEAT-NAV-OBJECT-010",
+    "FEAT-NAV-OBJECT-011",
+    "FEAT-NAV-OBJECT-013",
+    "FEAT-NAV-OBJECT-014",
+    "FEAT-NAV-OBJECT-015",
+    "FEAT-NAV-OBJECT-016",
+    "FEAT-NAV-OBJECT-017",
+    "FEAT-NAV-POLICY-002",
+    "FEAT-NAV-POLICY-003",
+    "FEAT-NAV-POLICY-004",
+    "FEAT-NAV-POLICY-005",
+    "FEAT-NAV-POLICY-006",
+    "FEAT-NAV-POLICY-008",
+    "FEAT-NAV-POLICY-009",
+    "FEAT-NAV-POLICY-010",
+    "FEAT-NAV-POLICY-012",
+    "FEAT-NAV-POLICY-013",
+    "FEAT-NAV-POLICY-016",
+    "FEAT-NAV-POLICY-017",
+    "FEAT-NAV-POLICY-018",
+    "FEAT-NAV-POLICY-020",
+    "FEAT-NAV-POLICY-021",
+    "FEAT-NAV-POLICY-022",
+    "FEAT-NAV-POLICY-023",
+    "FEAT-NAV-SYSTEM-002",
+    "FEAT-NAV-SYSTEM-003",
+    "FEAT-NAV-SYSTEM-004",
+    "FEAT-NAV-SYSTEM-005",
+    "FEAT-NAV-SYSTEM-006",
+    "FEAT-NAV-SYSTEM-007",
+    "FEAT-NAV-SYSTEM-008",
+    "FEAT-NAV-SYSTEM-009",
+    "FEAT-NAV-SYSTEM-010",
+    "FEAT-NAV-SYSTEM-012",
+    "FEAT-NAV-SYSTEM-013",
+    "FEAT-NAV-SYSTEM-014",
+    "FEAT-NAV-SYSTEM-015",
+    "FEAT-NAV-SYSTEM-016",
+    "FEAT-NAV-SYSTEM-018",
+    "FEAT-NAV-SYSTEM-019",
+    "FEAT-NAV-SYSTEM-020",
+    "FEAT-NAV-SYSTEM-021",
+    "FEAT-NAV-SYSTEM-022",
+    "FEAT-NAV-SYSTEM-024"
+  ],
+  "rates": {
+    "modules_claimed": 0.0122,
+    "modules_reversed": 0.0122,
+    "modules_verified": 0.0,
+    "classified": 0.0,
+    "core_linked": null,
+    "inventory": 0.0122,
+    "executable": null
+  },
+  "progress": {
+    "total": 18,
+    "done": 12,
+    "percent": 67,
+    "current_phase": 2,
+    "current_phase_label": "Phase 1B/2：系统技术架构规约收口与全局功能图",
+    "blocked_tasks": [],
+    "next_task": {
+      "id": "P4-COV",
+      "title": "覆盖率审计 coverage_audit"
+    },
+    "current_task": {
+      "id": "P2-FRAMEWORK",
+      "title": "[1A 系统技术架构] 前端路由菜单 / visual-baseline / 组件测量 / 登录页基线（spec/architecture/frontend/）"
+    },
+    "modules_claimed": 1,
+    "modules_total": 82,
+    "modules_reversed": 1,
+    "modules_verified": 0,
+    "module_stages": {
+      "FEAT-NAV-OBJECT-001": {
+        "collection": true,
+        "specification": true,
+        "validation": true,
+        "acceptance": false
+      }
+    }
+  },
+  "modules": {
+    "FEAT-NAV-NETWORK-001": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-002": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-004": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-005": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-006": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-007": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-008": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-009": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-010": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-011": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-012": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-013": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-014": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-016": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-017": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-018": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-020": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-021": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-022": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-024": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-025": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-026": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-027": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-028": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-029": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-030": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-031": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-032": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-033": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-034": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-035": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-001": {
+      "status": "reversed",
+      "owner": "Gary",
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-002": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-003": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-005": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-006": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-007": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-008": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-010": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-011": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-013": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-014": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-015": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-016": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-017": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-002": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-003": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-004": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-005": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-006": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-008": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-009": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-010": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-012": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-013": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-016": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-017": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-018": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-020": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-021": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-022": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-POLICY-023": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-002": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-003": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-004": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-005": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-006": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-007": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-008": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-009": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-010": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-012": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-013": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-014": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-015": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-016": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-018": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-019": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-020": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-021": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-022": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-SYSTEM-024": {
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    }
+  },
+  "consistency": {
+    "conflicts": [
+      {
+        "kind": "id_prefix",
+        "value": "N0",
+        "nodes": [
+          "FEAT-NAV-NETWORK-001",
+          "FEAT-NAV-NETWORK-002",
+          "FEAT-NAV-NETWORK-004",
+          "FEAT-NAV-NETWORK-005",
+          "FEAT-NAV-NETWORK-006",
+          "FEAT-NAV-NETWORK-007",
+          "FEAT-NAV-NETWORK-008",
+          "FEAT-NAV-NETWORK-009",
+          "FEAT-NAV-NETWORK-010",
+          "FEAT-NAV-NETWORK-011",
+          "FEAT-NAV-NETWORK-012",
+          "FEAT-NAV-NETWORK-013",
+          "FEAT-NAV-NETWORK-014",
+          "FEAT-NAV-NETWORK-016",
+          "FEAT-NAV-NETWORK-017",
+          "FEAT-NAV-NETWORK-018",
+          "FEAT-NAV-NETWORK-020",
+          "FEAT-NAV-NETWORK-021",
+          "FEAT-NAV-NETWORK-022",
+          "FEAT-NAV-NETWORK-024",
+          "FEAT-NAV-NETWORK-025",
+          "FEAT-NAV-NETWORK-026",
+          "FEAT-NAV-NETWORK-027",
+          "FEAT-NAV-NETWORK-028",
+          "FEAT-NAV-NETWORK-029",
+          "FEAT-NAV-NETWORK-030",
+          "FEAT-NAV-NETWORK-031",
+          "FEAT-NAV-NETWORK-032",
+          "FEAT-NAV-NETWORK-033",
+          "FEAT-NAV-NETWORK-034",
+          "FEAT-NAV-NETWORK-035"
+        ]
+      },
+      {
+        "kind": "id_prefix",
+        "value": "O0",
+        "nodes": [
+          "FEAT-NAV-OBJECT-001",
+          "FEAT-NAV-OBJECT-002",
+          "FEAT-NAV-OBJECT-003",
+          "FEAT-NAV-OBJECT-005",
+          "FEAT-NAV-OBJECT-006",
+          "FEAT-NAV-OBJECT-007",
+          "FEAT-NAV-OBJECT-008",
+          "FEAT-NAV-OBJECT-010",
+          "FEAT-NAV-OBJECT-011",
+          "FEAT-NAV-OBJECT-013",
+          "FEAT-NAV-OBJECT-014",
+          "FEAT-NAV-OBJECT-015",
+          "FEAT-NAV-OBJECT-016",
+          "FEAT-NAV-OBJECT-017"
+        ]
+      },
+      {
+        "kind": "id_prefix",
+        "value": "P0",
+        "nodes": [
+          "FEAT-NAV-POLICY-002",
+          "FEAT-NAV-POLICY-003",
+          "FEAT-NAV-POLICY-004",
+          "FEAT-NAV-POLICY-005",
+          "FEAT-NAV-POLICY-006",
+          "FEAT-NAV-POLICY-008",
+          "FEAT-NAV-POLICY-009",
+          "FEAT-NAV-POLICY-010",
+          "FEAT-NAV-POLICY-012",
+          "FEAT-NAV-POLICY-013",
+          "FEAT-NAV-POLICY-016",
+          "FEAT-NAV-POLICY-017",
+          "FEAT-NAV-POLICY-018",
+          "FEAT-NAV-POLICY-020",
+          "FEAT-NAV-POLICY-021",
+          "FEAT-NAV-POLICY-022",
+          "FEAT-NAV-POLICY-023"
+        ]
+      },
+      {
+        "kind": "id_prefix",
+        "value": "S0",
+        "nodes": [
+          "FEAT-NAV-SYSTEM-002",
+          "FEAT-NAV-SYSTEM-003",
+          "FEAT-NAV-SYSTEM-004",
+          "FEAT-NAV-SYSTEM-005",
+          "FEAT-NAV-SYSTEM-006",
+          "FEAT-NAV-SYSTEM-007",
+          "FEAT-NAV-SYSTEM-008",
+          "FEAT-NAV-SYSTEM-009",
+          "FEAT-NAV-SYSTEM-010",
+          "FEAT-NAV-SYSTEM-012",
+          "FEAT-NAV-SYSTEM-013",
+          "FEAT-NAV-SYSTEM-014",
+          "FEAT-NAV-SYSTEM-015",
+          "FEAT-NAV-SYSTEM-016",
+          "FEAT-NAV-SYSTEM-018",
+          "FEAT-NAV-SYSTEM-019",
+          "FEAT-NAV-SYSTEM-020",
+          "FEAT-NAV-SYSTEM-021",
+          "FEAT-NAV-SYSTEM-022",
+          "FEAT-NAV-SYSTEM-024"
+        ]
+      }
+    ],
+    "shared": [],
+    "dependencies_to_review": []
+  },
+  "lint_counts": {
+    "错误": 81,
+    "警告": 0,
+    "提示": 0
+  },
+  "trial_export": {
+    "ok": false,
+    "skipped": true
+  },
+  "heldout_status": "stale",
+  "spec_digest": "07f72d0f00da1a6cbfb65e3298838ad55ae214e9a2f995c287cfbc8933f31491",
+  "coverage": {
+    "business_actions": [],
+    "unclassified_leaves": [
+      "FEAT-NAV-NETWORK-001",
+      "FEAT-NAV-NETWORK-002",
+      "FEAT-NAV-NETWORK-004",
+      "FEAT-NAV-NETWORK-005",
+      "FEAT-NAV-NETWORK-006",
+      "FEAT-NAV-NETWORK-007",
+      "FEAT-NAV-NETWORK-008",
+      "FEAT-NAV-NETWORK-009",
+      "FEAT-NAV-NETWORK-010",
+      "FEAT-NAV-NETWORK-011",
+      "FEAT-NAV-NETWORK-012",
+      "FEAT-NAV-NETWORK-013",
+      "FEAT-NAV-NETWORK-014",
+      "FEAT-NAV-NETWORK-016",
+      "FEAT-NAV-NETWORK-017",
+      "FEAT-NAV-NETWORK-018",
+      "FEAT-NAV-NETWORK-020",
+      "FEAT-NAV-NETWORK-021",
+      "FEAT-NAV-NETWORK-022",
+      "FEAT-NAV-NETWORK-024",
+      "FEAT-NAV-NETWORK-025",
+      "FEAT-NAV-NETWORK-026",
+      "FEAT-NAV-NETWORK-027",
+      "FEAT-NAV-NETWORK-028",
+      "FEAT-NAV-NETWORK-029",
+      "FEAT-NAV-NETWORK-030",
+      "FEAT-NAV-NETWORK-031",
+      "FEAT-NAV-NETWORK-032",
+      "FEAT-NAV-NETWORK-033",
+      "FEAT-NAV-NETWORK-034",
+      "FEAT-NAV-NETWORK-035",
+      "FEAT-NAV-OBJECT-001",
+      "FEAT-NAV-OBJECT-002",
+      "FEAT-NAV-OBJECT-003",
+      "FEAT-NAV-OBJECT-005",
+      "FEAT-NAV-OBJECT-006",
+      "FEAT-NAV-OBJECT-007",
+      "FEAT-NAV-OBJECT-008",
+      "FEAT-NAV-OBJECT-010",
+      "FEAT-NAV-OBJECT-011",
+      "FEAT-NAV-OBJECT-013",
+      "FEAT-NAV-OBJECT-014",
+      "FEAT-NAV-OBJECT-015",
+      "FEAT-NAV-OBJECT-016",
+      "FEAT-NAV-OBJECT-017",
+      "FEAT-NAV-POLICY-002",
+      "FEAT-NAV-POLICY-003",
+      "FEAT-NAV-POLICY-004",
+      "FEAT-NAV-POLICY-005",
+      "FEAT-NAV-POLICY-006",
+      "FEAT-NAV-POLICY-008",
+      "FEAT-NAV-POLICY-009",
+      "FEAT-NAV-POLICY-010",
+      "FEAT-NAV-POLICY-012",
+      "FEAT-NAV-POLICY-013",
+      "FEAT-NAV-POLICY-016",
+      "FEAT-NAV-POLICY-017",
+      "FEAT-NAV-POLICY-018",
+      "FEAT-NAV-POLICY-020",
+      "FEAT-NAV-POLICY-021",
+      "FEAT-NAV-POLICY-022",
+      "FEAT-NAV-POLICY-023",
+      "FEAT-NAV-SYSTEM-002",
+      "FEAT-NAV-SYSTEM-003",
+      "FEAT-NAV-SYSTEM-004",
+      "FEAT-NAV-SYSTEM-005",
+      "FEAT-NAV-SYSTEM-006",
+      "FEAT-NAV-SYSTEM-007",
+      "FEAT-NAV-SYSTEM-008",
+      "FEAT-NAV-SYSTEM-009",
+      "FEAT-NAV-SYSTEM-010",
+      "FEAT-NAV-SYSTEM-012",
+      "FEAT-NAV-SYSTEM-013",
+      "FEAT-NAV-SYSTEM-014",
+      "FEAT-NAV-SYSTEM-015",
+      "FEAT-NAV-SYSTEM-016",
+      "FEAT-NAV-SYSTEM-018",
+      "FEAT-NAV-SYSTEM-019",
+      "FEAT-NAV-SYSTEM-020",
+      "FEAT-NAV-SYSTEM-021",
+      "FEAT-NAV-SYSTEM-022",
+      "FEAT-NAV-SYSTEM-024"
+    ],
+    "ok": false,
+    "spec_digest": "07f72d0f00da1a6cbfb65e3298838ad55ae214e9a2f995c287cfbc8933f31491",
+    "fidelity_tiers": {
+      "L1": {
+        "steps": 0,
+        "executable_steps": 0,
+        "gaps": [
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-002",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          }
+        ],
+        "next_step": "补齐视觉、组件测量和 UI/API 正负例",
+        "coverage_rate": null
+      },
+      "L2": {
+        "steps": 5,
+        "executable_steps": 0,
+        "gaps": [
+          {
+            "path": "STEP-1.1.1",
+            "message": "编译选定 Binding 并核对清单"
+          },
+          {
+            "path": "STEP-1.2.1",
+            "message": "编译选定 Binding 并核对清单"
+          },
+          {
+            "path": "STEP-1.3.1",
+            "message": "编译选定 Binding 并核对清单"
+          },
+          {
+            "path": "STEP-1.4.1",
+            "message": "编译选定 Binding 并核对清单"
+          },
+          {
+            "path": "STEP-1.5.1",
+            "message": "编译选定 Binding 并核对清单"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-001",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-002",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-004",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-005",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-006",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-007",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-008",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-009",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-012",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-013",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-014",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-016",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-017",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-018",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-020",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-021",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-022",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-025",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-026",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-027",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-028",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-029",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-030",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-031",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-032",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-033",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-034",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-035",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-002",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-003",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-005",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-006",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-007",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-008",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-010",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-011",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-013",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-014",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-015",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-016",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-OBJECT-017",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-003",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-004",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-005",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-006",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-008",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-009",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-010",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-012",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-013",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-016",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-017",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-018",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-020",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-021",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-022",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-POLICY-023",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-002",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-003",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-004",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-005",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-006",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-007",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-008",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-009",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-010",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-012",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-013",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-015",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-016",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-018",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-019",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-020",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-021",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-022",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-024",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          }
+        ],
+        "next_step": "补齐数据契约、核心正负例和写入后置状态",
+        "coverage_rate": 0.0
+      },
+      "L3": {
+        "steps": 0,
+        "executable_steps": 0,
+        "gaps": [
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-010",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-011",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-NETWORK-024",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          },
+          {
+            "path": "/feature_graph/FEAT-NAV-SYSTEM-014",
+            "message": "缺少所属需求步骤",
+            "code": "FID-003"
+          }
+        ],
+        "next_step": "补齐页面入口、读取契约和冒烟断言",
+        "coverage_rate": null
+      }
+    },
+    "fidelity_issues": [
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-001",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-002",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-004",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-005",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-006",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-007",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-008",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-009",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-010",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-011",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-012",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-013",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-014",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-016",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-017",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-018",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-020",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-021",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-022",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-024",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-025",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-026",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-027",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-028",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-029",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-030",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-031",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-032",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-033",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-034",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-NETWORK-035",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-002",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-003",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-005",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-006",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-007",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-008",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-010",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-011",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-013",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-014",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-015",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-016",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-OBJECT-017",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-002",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-003",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-004",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-005",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-006",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-008",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-009",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-010",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-012",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-013",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-016",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-017",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-018",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-020",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-021",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-022",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-POLICY-023",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-002",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-003",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-004",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-005",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-006",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-007",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-008",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-009",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-010",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-012",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-013",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-014",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-015",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-016",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-018",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-019",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-020",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-021",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-022",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      },
+      {
+        "path": "/feature_graph/FEAT-NAV-SYSTEM-024",
+        "message": "缺少所属需求步骤",
+        "code": "FID-003"
+      }
+    ],
+    "missing_catalogs": [],
+    "heldout_required": false,
+    "inventory_total": 82,
+    "included": 82,
+    "covered": 1,
+    "coverage_rate": 0.0122,
+    "uncovered": [
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-002",
+        "name": "策略 > 访问控制 > 应用控制策略",
+        "included": "是",
+        "note": "L1，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-002",
+        "page_id": "PAGE-POLICY-002"
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-003",
+        "name": "策略 > 访问控制 > 地域访问控制",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-003",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-004",
+        "name": "策略 > 访问控制 > 本机访问控制",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-004",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-005",
+        "name": "策略 > 访问控制 > 连接数控制",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-005",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-006",
+        "name": "策略 > 地址转换",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-006",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-008",
+        "name": "策略 > 安全策略 > 安全防护策略",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-008",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-009",
+        "name": "策略 > 安全策略 > DoS/DDoS防护",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-009",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-010",
+        "name": "策略 > 解密",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-010",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-012",
+        "name": "策略 > 流控 > 物理通道配置",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-012",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-013",
+        "name": "策略 > 流控 > 虚拟线路配置",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-013",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-016",
+        "name": "策略 > 认证 > 用户管理 > 组/用户",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-016",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-017",
+        "name": "策略 > 认证 > 用户管理 > 用户导入",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-017",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-018",
+        "name": "策略 > 认证 > 用户管理 > LDAP自动同步",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-018",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-020",
+        "name": "策略 > 认证 > 用户认证 > 认证策略",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-020",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-021",
+        "name": "策略 > 认证 > 用户认证 > 认证选项",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-021",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-022",
+        "name": "策略 > 认证 > 用户认证 > 外部认证服务器",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-022",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-POLICY-023",
+        "name": "策略 > 页面定制",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-POLICY-023",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-002",
+        "name": "对象 > 链路检测",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-002",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-003",
+        "name": "对象 > 服务",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-003",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-005",
+        "name": "对象 > 安全策略模板 > 漏洞攻击防护",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-005",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-006",
+        "name": "对象 > 安全策略模板 > WEB应用防护",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-006",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-007",
+        "name": "对象 > 安全策略模板 > 僵尸网络",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-007",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-008",
+        "name": "对象 > 安全策略模板 > 内容安全",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-008",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-010",
+        "name": "对象 > 安全防护规则库 > 安全规则库",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-010",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-011",
+        "name": "对象 > 安全防护规则库 > 自定义规则库",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-011",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-013",
+        "name": "对象 > 内容识别库 > 应用识别库",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-013",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-014",
+        "name": "对象 > 内容识别库 > URL分类库",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-014",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-015",
+        "name": "对象 > 内容识别库 > 文件类型组",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-015",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-016",
+        "name": "对象 > IP地址库",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-016",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-OBJECT-017",
+        "name": "对象 > 时间计划",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-OBJECT-017",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-001",
+        "name": "网络 > 接口",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-001",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-002",
+        "name": "网络 > 区域",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-002",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-004",
+        "name": "网络 > 路由 > 静态路由",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-004",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-005",
+        "name": "网络 > 路由 > 策略路由",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-005",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-006",
+        "name": "网络 > 路由 > 多播路由",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-006",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-007",
+        "name": "网络 > 路由 > OSPF",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-007",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-008",
+        "name": "网络 > 路由 > RIP",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-008",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-009",
+        "name": "网络 > 路由 > BGP",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-009",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-010",
+        "name": "网络 > 路由 > 查看路由",
+        "included": "是",
+        "note": "L3，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-010",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-011",
+        "name": "网络 > 路由 > 路由测试",
+        "included": "是",
+        "note": "L3，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-011",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-012",
+        "name": "网络 > 路由 > 访问列表",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-012",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-013",
+        "name": "网络 > 路由 > 路由映射",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-013",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-014",
+        "name": "网络 > 虚拟网线",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-014",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-016",
+        "name": "网络 > DNS > DNS配置",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-016",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-017",
+        "name": "网络 > DNS > DNS透明代理",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-017",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-018",
+        "name": "网络 > DNS > DDNS",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-018",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-020",
+        "name": "网络 > DHCP > DHCP配置",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-020",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-021",
+        "name": "网络 > ARP",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-021",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-022",
+        "name": "网络 > 高级网络",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-022",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-024",
+        "name": "网络 > SSLVPN > 在线用户",
+        "included": "是",
+        "note": "L3，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-024",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-025",
+        "name": "网络 > SSLVPN > 部署模式",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-025",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-026",
+        "name": "网络 > SSLVPN > 用户管理",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-026",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-027",
+        "name": "网络 > SSLVPN > 资源管理",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-027",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-028",
+        "name": "网络 > SSLVPN > 角色授权",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-028",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-029",
+        "name": "网络 > SSLVPN > 接入选项",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-029",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-030",
+        "name": "网络 > SSLVPN > 虚拟IP池",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-030",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-031",
+        "name": "网络 > SSLVPN > 登录管理",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-031",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-032",
+        "name": "网络 > SSLVPN > 认证设置",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-032",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-033",
+        "name": "网络 > SSLVPN > 设备证书",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-033",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-034",
+        "name": "网络 > SSLVPN > 资源服务选项",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-034",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-NETWORK-035",
+        "name": "网络 > SSLVPN > 内网域名解析",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-NETWORK-035",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-002",
+        "name": "系统 > 通用设置 > 控制台配置",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-002",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-003",
+        "name": "系统 > 通用设置 > 网络参数",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-003",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-004",
+        "name": "系统 > 通用设置 > 邮件&短信服务器",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-004",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-005",
+        "name": "系统 > 通用设置 > 系统时间",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-005",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-006",
+        "name": "系统 > 通用设置 > NTP密钥",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-006",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-007",
+        "name": "系统 > 通用设置 > HOSTS",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-007",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-008",
+        "name": "系统 > 通用设置 > 授权管理",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-008",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-009",
+        "name": "系统 > 通用设置 > 隐私设置",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-009",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-010",
+        "name": "系统 > 安全能力更新",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-010",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-012",
+        "name": "系统 > 排障 > 故障排查",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-012",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-013",
+        "name": "系统 > 排障 > 分析工具",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-013",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-014",
+        "name": "系统 > 排障 > 系统故障日志",
+        "included": "是",
+        "note": "L3，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-014",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-015",
+        "name": "系统 > SNMP",
+        "included": "是",
+        "note": "L2，已确认菜单可达",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-015",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-016",
+        "name": "系统 > 管理员账号",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-016",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-018",
+        "name": "系统 > 系统维护 > 备份与恢复",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-018",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-019",
+        "name": "系统 > 系统维护 > 系统升级",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-019",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-020",
+        "name": "系统 > 系统维护 > 重启",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-020",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-021",
+        "name": "系统 > 系统维护 > 补丁更新",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-021",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-022",
+        "name": "系统 > 高可用性",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-022",
+        "page_id": ""
+      },
+      {
+        "type": "page",
+        "id": "ROUTE-SYSTEM-024",
+        "name": "系统 > 中台对接管理 > 集中管理",
+        "included": "是",
+        "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+        "source": "observed-menu",
+        "menu_id": "NAV-SYSTEM-024",
+        "page_id": ""
+      }
+    ],
+    "errors_total": 0,
+    "uncovered_errors": [],
+    "states_total": 3,
+    "uncovered_states": [
+      "ST-OBJECT-DELETE-CONFIRM",
+      "ST-OBJECT-DRAFT",
+      "ST-OBJECT-LIST"
+    ],
+    "leaf_requirements": 1,
+    "heldout_cases": 0,
+    "heldout_status": "stale",
+    "heldout_missing_cases": [],
+    "heldout_invalid_artifacts": [],
+    "heldout_leaf_coverage": 0.0,
+    "heldout_uncovered_leaves": [
+      "REQ-1"
+    ],
+    "executable_by_runner": {},
+    "executable_steps": 0,
+    "executable_step_coverage": null,
+    "steps_without_execution": null,
+    "critical_acceptance_required": false,
+    "critical_steps": [],
+    "critical_steps_with_manual_pass": [],
+    "critical_steps_without_acceptance": [],
+    "manual_acceptance_issues": [],
+    "todo_confirm": []
+  },
+  "lint_issues": [
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-001",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-002",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-004",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-005",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-006",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-007",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-008",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-009",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-010",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-011",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-012",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-013",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-014",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-016",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-017",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-018",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-020",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-021",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-022",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-024",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-025",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-026",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-027",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-028",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-029",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-030",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-031",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-032",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-033",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-034",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-NETWORK-035",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-002",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-003",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-005",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-006",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-007",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-008",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-010",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-011",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-013",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-014",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-015",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-016",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-OBJECT-017",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-002",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-003",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-004",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-005",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-006",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-008",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-009",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-010",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-012",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-013",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-016",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-017",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-018",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-020",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-021",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-022",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-023",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-002",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-003",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-004",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-005",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-006",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-007",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-008",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-009",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-010",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-012",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-013",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-014",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-015",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-016",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-018",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-019",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-020",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-021",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-022",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    },
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-024",
+      "msg": "缺少所属需求步骤",
+      "code": "FID-003",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    }
+  ],
+  "framework": {
+    "frontend": {
+      "file": "architecture/frontend/shared-behavior.yaml",
+      "reviewed": false,
+      "has_exceptions": false,
+      "covered": [],
+      "pending": [
+        "login",
+        "navigation",
+        "shell",
+        "list",
+        "form",
+        "errors"
+      ],
+      "exceptions": {},
+      "errors": []
+    },
+    "backend": {
+      "file": "architecture/backend/shared-behavior.yaml",
+      "reviewed": false,
+      "has_exceptions": false,
+      "covered": [],
+      "pending": [
+        "session",
+        "dispatch",
+        "response",
+        "persistence",
+        "effects",
+        "scripts"
+      ],
+      "exceptions": {},
+      "errors": []
+    }
+  }
+}

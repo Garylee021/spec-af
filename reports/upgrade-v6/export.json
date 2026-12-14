@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "output_dir": "/home/keyos/TafSpec/spec-af8.0.95/reports/upgrade-v6/public",
+  "spec_files": 47,
+  "fixtures": 0,
+  "visual_evidence": 0,
+  "binding_template": "binding.template.yaml",
+  "node": "FEAT-NAV-OBJECT-001",
+  "deps": "include"
+}

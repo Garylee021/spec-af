@@ -1,0 +1,12 @@
+version: 1
+id: COMMON-ERROR
+name: 错误反馈
+status: partial
+scope: 读取受限时的通信提示及表单错误
+sources:
+- architecture/frontend/common-interactions.yaml#feedback
+- architecture/backend/conventions.yaml#error_format
+rules:
+- 区分字段校验和通信错误。关闭通信提示后单独确认表单状态。
+pending:
+- 正常网络下的错误码、超时、重试及恢复。

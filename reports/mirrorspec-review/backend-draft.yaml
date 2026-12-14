@@ -1,0 +1,37 @@
+version: 1
+session:
+  scope: 登录、会话生命周期及权限范围
+  status: observed
+  basis: 公共补采登录及会话记录
+  rule: 成功登录后可以复用会话访问已授权页面。
+  gap: 不同角色的权限与超时行为待核实。
+dispatch:
+  scope: 业务操作、请求契约与处理职责
+  status: static_confirmed
+  basis: operation-tracing
+  rule: 网络对象读取与变更分开处理，变更按动作校验。
+  gap: 处理分支以网络对象样本为限。
+response:
+  scope: 成功响应、分页、字段转换及错误语义
+  status: observed
+  basis: 两个列表读取契约和页面样本
+  rule: 读取结果提供总数，空集合仍可返回成功。
+  gap: 不同模块的分页默认值有差异。
+persistence:
+  scope: 业务实体、字段关系、持久化边界和一致性
+  status: static_confirmed
+  basis: common_persistence、network-object-writes
+  rule: 对象与组保留成员引用，修改时需保持关联完整。
+  gap: 未验证实际写入方及事务时序。
+effects:
+  scope: 写入校验、关联影响、异步执行及失败反馈
+  status: observed
+  basis: 网络对象页面验收中的组成员样本
+  rule: 加入组后成员受引用约束，解除引用后可删除。
+  gap: 只确认页面状态。
+scripts:
+  scope: 脚本或服务分工、配置生效与缓存刷新
+  status: static_confirmed
+  basis: toolchain_skeleton
+  rule: 配置校验、变更通知和组件加载分属不同处理环节。
+  gap: 实际通知、重试和生效时间未验证。

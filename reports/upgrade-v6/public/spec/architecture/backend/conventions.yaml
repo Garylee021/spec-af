@@ -1,0 +1,80 @@
+version: 2
+mode: mounted_backend
+status: unconfirmed
+scope: 管理控制台的公共行为。列表样本来自网络对象及服务器识别，其他模块按各自契约核实。
+auth:
+  mechanism: 登录后使用浏览器会话。管理页面初始化时关联当前用户、租户、语言和时区。
+  lifecycle: 已观察到登录后访问、会话复用和失效后返回登录页。注销和保活有服务声明，超时时长待测。
+  authorization: 已采菜单仅代表当前用户可见范围。网络对象支持虚拟系统作用域，自动备份策略声明为设备级。按操作分别确认权限和作用域。
+  csrf_policy: unconfirmed
+  pending: 尚无足够证据确定各类变更请求的跨站请求防护要求。
+envelope:
+  success_fields:
+  - code
+  - message
+  - data
+  field_types: 只读样本中结果码为整数，消息为字符串，结果可以是数组或分页对象。
+  pagination_fields:
+  - totalItems
+  - totalPages
+  - pageNumber
+  - pageSize
+  - itemsOffset
+  - itemLength
+  - items
+  pagination: 总条数和总页数描述结果集。页码从 1 开始，偏移从 0 开始。区分页容量、实际条数和当前条目集合。
+  empty_result: 已观察到空列表保留分页字段，条目数组为空。
+  continuation: 公共读取逻辑按本次实际条数推进偏移，缺少条数时取条目数组长度。
+query_defaults:
+  scope: 仅适用于采用公共查询模板对应字段的操作，模块可以另行限定。
+  offset: 默认 0，范围 0 至 2000000。
+  limit: 默认 100，范围 1 至 200。
+  search: 关键词长度上限 95，计量单位待核实。
+  projection: 支持选择返回字段和指定排序字段，排序方向默认升序。
+error_format:
+  fields:
+  - code
+  - message
+  http_statuses: []
+  evidence_level: 批量处理与界面提示逻辑，尚未捕获失败响应体。
+  interpretation: 分别记录传输状态、业务结果和界面提示。批量子项按零码成功、非零码失败处理。
+  presentation: 公共界面响应分支在结果码为零或成功标志为真时显示成功状态，两者缺省分别按零和真处理。异常分支标为失败。
+  feedback: 启用消息提示时，依次尝试主消息、备用消息及默认提示。
+transactions:
+  mode: 批量执行支持事务和逐项处理两种路径。具体操作使用哪条路径须由模块证据确定。
+  atomic_batch: 显式指定的租户归一后须一致。子项共用事务，首个失败触发取消流程，全部成功后请求提交。
+  independent_batch: 子项失败后可以继续执行。按请求顺序关联各项的结果码、消息和数据。
+  boundary: 取消后的数据可见性、提交失败时的恢复和外部副作用均待验证。
+observations:
+  source: 已有菜单读取记录、页面响应结构、公共模型和处理代码
+  menu_pages: 82
+  menu_read_groups: 145
+  distinct_read_paths: 97
+  sample_count: 3
+  paged_samples: 2
+  http_statuses:
+  - 200
+  http_2xx_fields:
+  - code
+  - message
+  - data
+  http_error_fields: []
+  error_statuses: []
+  sample_scope: 菜单统计按页面内分组计数。只有另行保存的三份响应结构用于字段归纳，未将菜单状态码计作业务成功样本。
+review_pending:
+- 按角色核实只读和可写范围、会话失效提示及重新登录后的去向。
+- 采集重复名称、引用冲突和参数校验失败的业务码、提示、传输状态及读回结果。
+- 对照部分失败时的逐项结果与最终数据，核实事务范围及重试是否重复执行。
+console_initialization:
+  evidence_level: 登录及管理页面初始化代码，中文界面已有样本。
+  identity: 页面装配设备名称、版本、虚拟化环境标志和标题。登录页协议展示取决于配置。
+  locale: 管理页面默认简体中文，设置英文时选择美国英语。语言资源依清单顺序装入，文件缺失或无法读取时提前返回已收集部分。
+  timezone: 初始化逻辑先取上海时区作为回退，再尝试映射设备时区设置。仅凭回退值无法确定当前运行时区。
+log_queries:
+  evidence_level: 日志查询公共表单和操作记录查询代码，覆盖采用这些处理规则的页面。
+  pagination: 日志公共表单默认每页 50 条，起始偏移 0。整页边界上页码等于偏移除以容量后加一。负容量校验失败。
+  distinction: 管理列表模板默认每页 100 条。日志查询的默认容量需独立应用。
+  search: 首尾空白被去除，非空时保留修剪后的关键词并尝试识别地址条件。
+  time_range: 校验起止时间格式和先后关系，再分别处理日期与时间。校验失败返回表单错误。
+  operations: 操作记录查询先校验请求、查询标识和时间范围，再处理用户条件。表单失败时终止本次查询。
+  pending: 实际页面的时间精度、查询范围上下限、字段权限与空结果提示待验。

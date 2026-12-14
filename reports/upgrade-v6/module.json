@@ -1,0 +1,1247 @@
+{
+  "node": "FEAT-NAV-OBJECT-001",
+  "command": "mirrorspec-cli review-module . --node FEAT-NAV-OBJECT-001",
+  "candidate_documents": [
+    "32d35758ec3fd99bea3095d0eb1f0f180e3fe1f9ddb31fcbe73977af7733bb81"
+  ],
+  "reconciliation": {
+    "states": {
+      "ACT-LIST": "modeled_unverified",
+      "ACT-SERVER": "modeled_unverified",
+      "ACT-SEARCH": "modeled_unverified",
+      "ACT-REQUIRED": "modeled_unverified",
+      "ACT-CANCEL": "modeled_unverified",
+      "ACT-ADD": "modeled_unverified",
+      "ACT-EDIT": "modeled_unverified",
+      "ACT-DELETE": "modeled_unverified",
+      "ACT-BATCH": "modeled_unverified",
+      "ACT-GROUP": "modeled_unverified",
+      "ACT-MOVE": "modeled_unverified",
+      "ACT-DOMAIN": "modeled_unverified"
+    },
+    "rows": [
+      {
+        "id": "ROW-a04525aa958cfe4e",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 37,
+        "name": "新增地址",
+        "actions": [
+          "ACT-ADD"
+        ],
+        "suggestions": []
+      },
+      {
+        "id": "ROW-63776949b30e561f",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 38,
+        "name": "同名新增",
+        "actions": [
+          "ACT-ADD"
+        ],
+        "suggestions": []
+      },
+      {
+        "id": "ROW-08a5f8073b36700c",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 39,
+        "name": "编辑地址",
+        "actions": [
+          "ACT-EDIT"
+        ],
+        "suggestions": [
+          "ACT-EDIT"
+        ]
+      },
+      {
+        "id": "ROW-4c2c121c5e946375",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 40,
+        "name": "新增或编辑地址组",
+        "actions": [
+          "ACT-GROUP"
+        ],
+        "suggestions": []
+      },
+      {
+        "id": "ROW-46604f50e73d52cd",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 41,
+        "name": "已引用对象",
+        "actions": [
+          "ACT-GROUP"
+        ],
+        "suggestions": []
+      },
+      {
+        "id": "ROW-e7ef10f0612096f0",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 42,
+        "name": "单条删除",
+        "actions": [
+          "ACT-DELETE"
+        ],
+        "suggestions": [
+          "ACT-DELETE"
+        ]
+      },
+      {
+        "id": "ROW-fcbce7b89e0e3b2f",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 43,
+        "name": "批量删除",
+        "actions": [
+          "ACT-BATCH"
+        ],
+        "suggestions": [
+          "ACT-BATCH"
+        ]
+      },
+      {
+        "id": "ROW-92bb1d6701c2ff2e",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 44,
+        "name": "修改所属地址组",
+        "actions": [
+          "ACT-MOVE"
+        ],
+        "suggestions": []
+      },
+      {
+        "id": "ROW-d146066689143323",
+        "file": "pages/PAGE-OBJECT-001.md",
+        "line": 45,
+        "name": "新增或编辑域名",
+        "actions": [
+          "ACT-DOMAIN"
+        ],
+        "suggestions": []
+      }
+    ],
+    "unlinked_rows": [],
+    "stale_links": []
+  },
+  "name": "网络对象",
+  "tier": "L2",
+  "pages": [
+    "pages/PAGE-OBJECT-001.yaml"
+  ],
+  "ok": true,
+  "issues": [],
+  "needs_action_inventory": false,
+  "actions": [
+    {
+      "id": "ACT-LIST",
+      "name": "网络对象列表",
+      "importance": "core",
+      "steps": [
+        "STEP-1.1.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-LIST.yaml",
+        "components": [
+          "网络对象列表、列头及分页"
+        ],
+        "backend_status": "documented",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-SERVER",
+      "name": "服务器识别空列表",
+      "importance": "important",
+      "steps": [
+        "STEP-1.2.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-SERVER.yaml",
+        "components": [
+          "服务器识别页签、列头和空态"
+        ],
+        "backend_status": "documented",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-SEARCH",
+      "name": "清空搜索",
+      "importance": "core",
+      "steps": [
+        "STEP-1.3.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-SEARCH.yaml",
+        "components": [
+          "关键字输入框、空态及清空条件"
+        ],
+        "backend_status": "documented",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-REQUIRED",
+      "name": "名称必填校验",
+      "importance": "important",
+      "steps": [
+        "STEP-1.4.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-REQUIRED.yaml",
+        "components": [
+          "名称输入框、必填标记"
+        ],
+        "backend_status": "not_applicable",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-CANCEL",
+      "name": "取消草稿",
+      "importance": "important",
+      "steps": [
+        "STEP-1.5.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-CANCEL.yaml",
+        "components": [
+          "新增窗口、取消按钮"
+        ],
+        "backend_status": "not_applicable",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-ADD",
+      "name": "新增地址及重名拒绝",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-a04525aa958cfe4e",
+        "ROW-63776949b30e561f"
+      ],
+      "steps": [
+        "STEP-1.6.1"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-ADD.yaml",
+        "components": [
+          "新增菜单、地址表单、提交及错误提示"
+        ],
+        "backend_status": "static_confirmed",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-EDIT",
+      "name": "编辑地址",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-08a5f8073b36700c"
+      ],
+      "steps": [
+        "STEP-1.7.1"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-EDIT.yaml",
+        "components": [
+          "行内编辑、预填表单、名称及描述"
+        ],
+        "backend_status": "static_confirmed",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-DELETE",
+      "name": "单条删除",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-e7ef10f0612096f0"
+      ],
+      "steps": [
+        "STEP-1.8.1"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-DELETE.yaml",
+        "components": [
+          "行内删除按钮、确认框"
+        ],
+        "backend_status": "static_confirmed",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-BATCH",
+      "name": "批量删除",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-fcbce7b89e0e3b2f"
+      ],
+      "steps": [
+        "STEP-1.9.1"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-BATCH.yaml",
+        "components": [
+          "多选框、工具栏删除、确认框"
+        ],
+        "backend_status": "static_confirmed",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-GROUP",
+      "name": "地址组维护与引用限制",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-4c2c121c5e946375",
+        "ROW-46604f50e73d52cd"
+      ],
+      "steps": [
+        "STEP-1.10.1",
+        "STEP-1.11.1"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-GROUP.yaml",
+        "components": [
+          "成员选择器、组编辑框、引用提示"
+        ],
+        "backend_status": "static_confirmed",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-MOVE",
+      "name": "成员迁移与最后成员限制",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-92bb1d6701c2ff2e"
+      ],
+      "steps": [
+        "STEP-1.12.1"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-MOVE.yaml",
+        "components": [
+          "所属地址组选择器、提交提示"
+        ],
+        "backend_status": "static_confirmed",
+        "follow_up": []
+      }
+    },
+    {
+      "id": "ACT-DOMAIN",
+      "name": "域名对象维护",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-d146066689143323"
+      ],
+      "steps": [
+        "STEP-1.13.1",
+        "STEP-1.14.1",
+        "STEP-1.15.1"
+      ],
+      "issue": null,
+      "collection": {
+        "file": ".mirrorspec/modules/FEAT-NAV-OBJECT-001/ACT-DOMAIN.yaml",
+        "components": [
+          "域名文本框、探测选项、详情回显"
+        ],
+        "backend_status": "static_confirmed",
+        "follow_up": []
+      }
+    }
+  ],
+  "steps": {
+    "STEP-1.1.1": {
+      "id": "STEP-1.1.1",
+      "requirement": "REQ-1",
+      "when": "查看网络对象列表",
+      "then": "列表显示对应的列标题，读取结果包含非负的记录总数",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "network-objects-name": "网络对象列表的名称列",
+        "object-empty": "网络对象无匹配提示",
+        "object-search": "网络对象关键字搜索框"
+      },
+      "apis": {
+        "API-NETWORK-OBJECTS-LIST": "read"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @network-objects-name",
+        "api API-NETWORK-OBJECTS-LIST"
+      ],
+      "negative_cases": [
+        "隔离数据集内没有匹配 MirrorSpecAbsent891 的网络对象"
+      ],
+      "readback": [],
+      "cleanup": []
+    },
+    "STEP-1.2.1": {
+      "id": "STEP-1.2.1",
+      "requirement": "REQ-1",
+      "when": "查看服务器识别列表",
+      "then": "列表显示对应的列标题，读取结果包含非负的记录总数",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "identified-server-address": "服务器识别列表的服务器地址列",
+        "network-objects-name": "网络对象列表的名称列",
+        "server-identification-tab": "切换到服务器识别页签"
+      },
+      "apis": {
+        "API-SERVER-IDENTIFICATION-LIST": "read"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @identified-server-address",
+        "api API-SERVER-IDENTIFICATION-LIST"
+      ],
+      "negative_cases": [],
+      "readback": [],
+      "cleanup": []
+    },
+    "STEP-1.3.1": {
+      "id": "STEP-1.3.1",
+      "requirement": "REQ-1",
+      "when": "清空搜索条件并确认",
+      "then": "重新显示有数据的列表，接口返回非空分页",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "network-objects-name": "网络对象列表的名称列",
+        "object-empty": "网络对象无匹配提示",
+        "object-search": "网络对象关键字搜索框"
+      },
+      "apis": {
+        "API-NETWORK-OBJECTS-LIST": "read"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @network-objects-name",
+        "api API-NETWORK-OBJECTS-LIST"
+      ],
+      "negative_cases": [],
+      "readback": [],
+      "cleanup": []
+    },
+    "STEP-1.4.1": {
+      "id": "STEP-1.4.1",
+      "requirement": "REQ-1",
+      "when": "在新增地址草稿中填入名称后清空并移出焦点",
+      "then": "名称显示校验失败标记，列表仍可读取",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "address-invalid": "名称校验失败标记",
+        "address-name": "地址名称输入框",
+        "network-objects-name": "网络对象列表的名称列",
+        "object-add": "新增对象类型菜单",
+        "object-address": "新增地址入口"
+      },
+      "apis": {
+        "API-NETWORK-OBJECTS-LIST": "read"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @address-invalid",
+        "api API-NETWORK-OBJECTS-LIST"
+      ],
+      "negative_cases": [],
+      "readback": [],
+      "cleanup": []
+    },
+    "STEP-1.5.1": {
+      "id": "STEP-1.5.1",
+      "requirement": "REQ-1",
+      "when": "填写草稿名称后取消",
+      "then": "新增窗口关闭，列表可读取",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "address-cancel": "取消地址草稿",
+        "address-name": "地址名称输入框",
+        "network-objects-name": "网络对象列表的名称列",
+        "object-add": "新增对象类型菜单",
+        "object-address": "新增地址入口"
+      },
+      "apis": {
+        "API-NETWORK-OBJECTS-LIST": "read"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @address-name",
+        "ui @network-objects-name",
+        "api API-NETWORK-OBJECTS-LIST"
+      ],
+      "negative_cases": [],
+      "readback": [],
+      "cleanup": []
+    },
+    "STEP-1.6.1": {
+      "id": "STEP-1.6.1",
+      "requirement": "REQ-1",
+      "when": "选择新增地址，填写独立名称、描述和地址范围，选择协议类型后确定。",
+      "then": "刷新后精确匹配新名称，行内包含提交的地址。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "address-cancel": "取消地址草稿",
+        "object-6": "新增地址的入口及当前测试对象表单或选中行",
+        "object-6-result-1": "名称和地址均匹配的新行",
+        "object-conflict": "当前表单提交错误的详情",
+        "object-dialog": "当前对象编辑窗口",
+        "object-one-match": "取消错误表单后按原名称查询的精确匹配条数",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。",
+        "object-submit": "当前对象表单的确定按钮"
+      },
+      "apis": {
+        "API-OBJECT-ADD": "create",
+        "API-OBJECT-DELETE": "delete"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-dialog"
+      ],
+      "negative_cases": [
+        "已有同名地址。使用另一个有效地址范围，避免先触发地址必填校验。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": [
+        "API-OBJECT-DELETE"
+      ]
+    },
+    "STEP-1.7.1": {
+      "id": "STEP-1.7.1",
+      "requirement": "REQ-1",
+      "when": "从行内编辑修改名称和描述为本例的新值并保存。",
+      "then": "新名称和描述可见，原名称不再匹配。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-7": "编辑地址的入口及当前测试对象表单或选中行",
+        "object-7-result-1": "匹配新名称和新描述的记录",
+        "object-7-result-2": "原名称精确匹配行",
+        "object-7-unchanged": "取消编辑地址后复查，初始测试集合及字段与操作前一致的记录",
+        "object-dialog": "当前对象编辑窗口",
+        "object-edit-cancel": "放弃当前草稿的取消按钮",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。",
+        "object-submit": "当前对象表单的确定按钮"
+      },
+      "apis": {
+        "API-OBJECT-EDIT": "update"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-dialog"
+      ],
+      "negative_cases": [
+        "准备独立的同类样本，记录操作前状态。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": []
+    },
+    "STEP-1.8.1": {
+      "id": "STEP-1.8.1",
+      "requirement": "REQ-1",
+      "when": "点击测试行的删除按钮并确认。",
+      "then": "重新查询后该行消失。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-8": "单条删除的入口及当前测试对象表单或选中行",
+        "object-8-result-1": "精确匹配被删除地址的行",
+        "object-confirm": "当前删除确认框的确定按钮",
+        "object-confirmation": "当前删除确认框",
+        "object-referenced": "当前测试成员行的删除禁用提示",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。"
+      },
+      "apis": {
+        "API-OBJECT-DELETE": "delete"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-confirmation"
+      ],
+      "negative_cases": [
+        "地址已经被测试组引用。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": []
+    },
+    "STEP-1.9.1": {
+      "id": "STEP-1.9.1",
+      "requirement": "REQ-1",
+      "when": "勾选两条测试地址，点击工具栏删除并确认。",
+      "then": "重新查询两条地址，均无匹配。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-9": "批量删除的入口及当前测试对象表单或选中行",
+        "object-9-result-1": "首条被删除地址",
+        "object-9-result-2": "第二条被删除地址",
+        "object-9-unchanged": "取消批量删除后复查，初始测试集合及字段与操作前一致的记录",
+        "object-confirm": "当前删除确认框的确定按钮",
+        "object-confirmation": "当前删除确认框",
+        "object-delete-cancel": "放弃当前删除的取消按钮",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。"
+      },
+      "apis": {
+        "API-OBJECT-BATCH": "delete"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-confirmation"
+      ],
+      "negative_cases": [
+        "准备独立的同类样本，记录操作前状态。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": []
+    },
+    "STEP-1.10.1": {
+      "id": "STEP-1.10.1",
+      "requirement": "REQ-1",
+      "when": "新增地址组，填写名称并将测试成员从待选区移入选中区后保存。",
+      "then": "刷新后组可见，重新打开可读到该成员。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-10": "新增地址组的入口及当前测试对象表单或选中行",
+        "object-10-result-1": "含所选成员的测试组",
+        "object-dialog": "当前对象编辑窗口",
+        "object-referenced": "当前测试成员行的删除禁用提示",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。",
+        "object-submit": "当前对象表单的确定按钮"
+      },
+      "apis": {
+        "API-OBJECT-DELETE": "delete",
+        "API-OBJECT-GROUP": "create"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-dialog"
+      ],
+      "negative_cases": [
+        "地址已经被测试组引用。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": [
+        "API-OBJECT-DELETE"
+      ]
+    },
+    "STEP-1.11.1": {
+      "id": "STEP-1.11.1",
+      "requirement": "REQ-1",
+      "when": "编辑测试组，加入第二个成员并修改描述后保存。",
+      "then": "新描述可见，新增成员显示被引用。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-11": "编辑地址组的入口及当前测试对象表单或选中行",
+        "object-11-result-1": "更新描述后的组记录",
+        "object-11-result-2": "第二个成员的已引用状态",
+        "object-dialog": "当前对象编辑窗口",
+        "object-referenced": "当前测试成员行的删除禁用提示",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。",
+        "object-submit": "当前对象表单的确定按钮"
+      },
+      "apis": {
+        "API-OBJECT-GROUP-EDIT": "update"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-dialog"
+      ],
+      "negative_cases": [
+        "地址已经被测试组引用。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": []
+    },
+    "STEP-1.12.1": {
+      "id": "STEP-1.12.1",
+      "requirement": "REQ-1",
+      "when": "编辑地址所属组，取消原组并选中目标组后提交。",
+      "then": "重开所属组列表，原组未选中，目标组已选中。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-12": "修改所属组的入口及当前测试对象表单或选中行",
+        "object-12-result-1": "已选集合中的原组",
+        "object-12-result-2": "已选集合中的目标组",
+        "object-conflict": "当前表单提交错误的详情",
+        "object-dialog": "当前对象编辑窗口",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。",
+        "object-submit": "当前对象表单的确定按钮"
+      },
+      "apis": {
+        "API-OBJECT-MOVE": "update"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-dialog"
+      ],
+      "negative_cases": [
+        "原组只剩当前成员，另有目标组。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": []
+    },
+    "STEP-1.13.1": {
+      "id": "STEP-1.13.1",
+      "requirement": "REQ-1",
+      "when": "选择新增域名，输入 sample.invalid，选用被动监听并保存。",
+      "then": "刷新后新名称和输入的域名可见。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-13": "新增域名对象的入口及当前测试对象表单或选中行",
+        "object-13-result-1": "新域名对象行",
+        "object-13-unchanged": "取消新增域名对象后复查，初始测试集合及字段与操作前一致的记录",
+        "object-dialog": "当前对象编辑窗口",
+        "object-edit-cancel": "放弃当前草稿的取消按钮",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。",
+        "object-submit": "当前对象表单的确定按钮"
+      },
+      "apis": {
+        "API-OBJECT-DELETE": "delete",
+        "API-OBJECT-DOMAIN": "create"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-dialog"
+      ],
+      "negative_cases": [
+        "准备独立的同类样本，记录操作前状态。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": [
+        "API-OBJECT-DELETE"
+      ]
+    },
+    "STEP-1.14.1": {
+      "id": "STEP-1.14.1",
+      "requirement": "REQ-1",
+      "when": "更新名称并将域名替换为 mirrorspec-edited.invalid 后保存。",
+      "then": "刷新后新名称可见，重新打开显示更新后的域名。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-14": "编辑域名对象的入口及当前测试对象表单或选中行",
+        "object-14-result-1": "重开后显示的域名内容",
+        "object-14-unchanged": "取消编辑域名对象后复查，初始测试集合及字段与操作前一致的记录",
+        "object-dialog": "当前对象编辑窗口",
+        "object-edit-cancel": "放弃当前草稿的取消按钮",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。",
+        "object-submit": "当前对象表单的确定按钮"
+      },
+      "apis": {
+        "API-OBJECT-DOMAIN-EDIT": "update"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-dialog"
+      ],
+      "negative_cases": [
+        "准备独立的同类样本，记录操作前状态。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": []
+    },
+    "STEP-1.15.1": {
+      "id": "STEP-1.15.1",
+      "requirement": "REQ-1",
+      "when": "从域名对象所在行删除并确认。",
+      "then": "列表加载完成后域名对象消失。",
+      "routes": [
+        "ROUTE-OBJECT-001"
+      ],
+      "anchors": {
+        "object-15": "删除域名对象的入口及当前测试对象表单或选中行",
+        "object-15-result-1": "精确匹配删除名称的域名对象行",
+        "object-15-unchanged": "取消删除域名对象后复查，初始测试集合及字段与操作前一致的记录",
+        "object-confirm": "当前删除确认框的确定按钮",
+        "object-confirmation": "当前删除确认框",
+        "object-delete-cancel": "放弃当前删除的取消按钮",
+        "object-reload": "重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。"
+      },
+      "apis": {
+        "API-OBJECT-DELETE": "delete"
+      },
+      "declared_contracts": [
+        "API-NETWORK-OBJECTS-LIST",
+        "API-SERVER-IDENTIFICATION-LIST",
+        "API-OBJECT-ADD",
+        "API-OBJECT-EDIT",
+        "API-OBJECT-DELETE",
+        "API-OBJECT-BATCH",
+        "API-OBJECT-GROUP",
+        "API-OBJECT-GROUP-EDIT",
+        "API-OBJECT-MOVE",
+        "API-OBJECT-DOMAIN",
+        "API-OBJECT-DOMAIN-EDIT"
+      ],
+      "entities": [
+        "NetworkObject"
+      ],
+      "common": [
+        "COMMON-AUTH",
+        "COMMON-PAGINATION",
+        "COMMON-LIST",
+        "COMMON-FORM",
+        "COMMON-DIALOG",
+        "COMMON-COMPONENTS",
+        "COMMON-CRUD"
+      ],
+      "side_effects": [],
+      "feedback": [
+        "ui @object-confirmation"
+      ],
+      "negative_cases": [
+        "准备独立的同类样本，记录操作前状态。"
+      ],
+      "readback": [
+        "ui"
+      ],
+      "cleanup": []
+    }
+  },
+  "unassigned_steps": [],
+  "follow_up": []
+}

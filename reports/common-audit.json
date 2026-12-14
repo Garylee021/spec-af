@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-13",
+  "baseline_sha256": {
+    "architecture/frontend/login-baseline.yaml": "33bbab77dfe4c89688946b8ffa2b0302ad26ba12864239fbd90629ec28744466",
+    "architecture/frontend/visual-baseline.yaml": "b3d8e013414c50ae2214d1ce7953dd3a2e88617593a88590e480b48728c46c80",
+    "architecture/frontend/common-interactions.yaml": "439ab513eaacbcbbf8a7fc8880dd7c35f2d4ccd2e778471c6d97d069c6224d02",
+    "architecture/backend/conventions.yaml": "8206204049ce87b6bc27f0f5a75b6a1f778285f491ead365de89bd4304e1763f",
+    "architecture/backend/common_persistence.yaml": "5cbba6e57af2fd392eb09489b6e6e6c7eed75555e63109f11199e7ed216d0ec0",
+    "architecture/backend/toolchain_skeleton.yaml": "c2c7bd7ee10ba59de182336a2bd5f460ff6c5b0a2e54059a8f3593e0ac06f4da",
+    "architecture/frontend/component-states.yaml": "c1a385913de80b70d33274de759143d037a4d9cf78147f5541d17317180ca6af"
+  },
+  "counts": {
+    "menus": 82,
+    "tabs": 53,
+    "read_shapes": 3,
+    "inherited_steps": 2
+  },
+  "catalog": {
+    "COMMON-AUTH": {
+      "file": "authentication.yaml",
+      "status": "observed",
+      "pending": [
+        "注销、失效时限和其他角色的可见范围。"
+      ]
+    },
+    "COMMON-NAVIGATION": {
+      "file": "navigation.yaml",
+      "status": "observed",
+      "pending": [
+        "不同权限、刷新后恢复和深层导航。"
+      ]
+    },
+    "COMMON-COMPONENTS": {
+      "file": "components.yaml",
+      "status": "partial",
+      "pending": [
+        "跨页面验证加载持续时间与失败、重试、空数据的区分。",
+        "验证下拉键盘导航、标签页、抽屉、悬停提示及屏幕宽度变化。",
+        "补齐权限差异、只读输入、完整禁用控件和其他日期字段的行为。",
+        "补齐组件全量测量槽位。当前记录是覆盖性样本，不是完整主题快照。"
+      ]
+    },
+    "COMMON-LIST": {
+      "file": "list.yaml",
+      "status": "observed",
+      "pending": [
+        "多条可选行、跨页选择与实际排序次序。"
+      ]
+    },
+    "COMMON-PAGINATION": {
+      "file": "pagination.yaml",
+      "status": "observed",
+      "pending": [
+        "真实跨页、最后一页及改变容量后的行为。"
+      ]
+    },
+    "COMMON-FORM": {
+      "file": "form.yaml",
+      "status": "observed",
+      "pending": [
+        "字段联动、长度计量、提交失败与纠正。"
+      ]
+    },
+    "COMMON-DIALOG": {
+      "file": "dialog.yaml",
+      "status": "observed",
+      "pending": [
+        "关闭按钮、未保存提示、多层确认和键盘操作。"
+      ]
+    },
+    "COMMON-ERROR": {
+      "file": "feedback.yaml",
+      "status": "partial",
+      "pending": [
+        "正常网络下的错误码、超时、重试及恢复。"
+      ]
+    },
+    "COMMON-CRUD": {
+      "file": "crud.yaml",
+      "status": "partial",
+      "pending": [
+        "新增、修改、删除、引用冲突和部分失败时的最终值。"
+      ]
+    },
+    "COMMON-PERSISTENCE": {
+      "file": "persistence.yaml",
+      "status": "declared",
+      "pending": [
+        "实际写入方、恢复点、故障一致性及持久化时机。"
+      ]
+    },
+    "COMMON-IMPORT": {
+      "file": "import.yaml",
+      "status": "partial",
+      "pending": [
+        "文件校验、冲突明细、部分成功与读回。"
+      ]
+    },
+    "COMMON-EXPORT": {
+      "file": "export.yaml",
+      "status": "declared",
+      "pending": [
+        "文件名、格式、导出筛选范围与下载失败。"
+      ]
+    },
+    "COMMON-TASK": {
+      "file": "async-task.yaml",
+      "status": "declared",
+      "pending": [
+        "实际轮询、失败、取消和重试。"
+      ]
+    },
+    "COMMON-REPORT": {
+      "file": "reporting.yaml",
+      "status": "declared",
+      "pending": [
+        "前端图表交互、跨时区和周期边界。"
+      ]
+    },
+    "COMMON-AUDIT": {
+      "file": "audit.yaml",
+      "status": "pending",
+      "pending": [
+        "无已配对的业务操作与审计记录，成功和失败均待观察。"
+      ]
+    }
+  },
+  "parity": true,
+  "lint_counts": {
+    "SYS-006": 1,
+    "FID-003": 81,
+    "FID-006": 1
+  },
+  "component_state_coverage": {
+    "pages": [
+      "登录",
+      "网络对象",
+      "时间计划",
+      "应用控制策略"
+    ],
+    "slots": {
+      "login": 4,
+      "network_objects": 18
+    },
+    "spinner_states": 1,
+    "full_theme": false,
+    "slot_total": 22,
+    "public_export": "blocked_by_existing_PAGE-005_and_FID-003_coverage_gaps"
+  }
+}

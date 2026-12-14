@@ -1,0 +1,2230 @@
+{
+  "business_actions": [
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-LIST",
+      "name": "网络对象列表",
+      "importance": "core",
+      "steps": [
+        "STEP-1.1.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-SERVER",
+      "name": "服务器识别空列表",
+      "importance": "important",
+      "steps": [
+        "STEP-1.2.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-SEARCH",
+      "name": "清空搜索",
+      "importance": "core",
+      "steps": [
+        "STEP-1.3.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-REQUIRED",
+      "name": "名称必填校验",
+      "importance": "important",
+      "steps": [
+        "STEP-1.4.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-CANCEL",
+      "name": "取消草稿",
+      "importance": "important",
+      "steps": [
+        "STEP-1.5.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-ADD",
+      "name": "新增地址及重名拒绝",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-a04525aa958cfe4e",
+        "ROW-63776949b30e561f"
+      ],
+      "steps": [
+        "STEP-1.6.1"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-EDIT",
+      "name": "编辑地址",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-08a5f8073b36700c"
+      ],
+      "steps": [
+        "STEP-1.7.1"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-DELETE",
+      "name": "单条删除",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-e7ef10f0612096f0"
+      ],
+      "steps": [
+        "STEP-1.8.1"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-BATCH",
+      "name": "批量删除",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-fcbce7b89e0e3b2f"
+      ],
+      "steps": [
+        "STEP-1.9.1"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-GROUP",
+      "name": "地址组维护与引用限制",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-4c2c121c5e946375",
+        "ROW-46604f50e73d52cd"
+      ],
+      "steps": [
+        "STEP-1.10.1",
+        "STEP-1.11.1"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-MOVE",
+      "name": "成员迁移与最后成员限制",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-92bb1d6701c2ff2e"
+      ],
+      "steps": [
+        "STEP-1.12.1"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-001",
+      "id": "ACT-DOMAIN",
+      "name": "域名对象维护",
+      "importance": "core",
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-d146066689143323"
+      ],
+      "steps": [
+        "STEP-1.13.1",
+        "STEP-1.14.1",
+        "STEP-1.15.1"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-017",
+      "id": "ACT-TIME-PLAN-LIST",
+      "name": "单次与循环计划列表",
+      "importance": "core",
+      "steps": [
+        "STEP-17.1"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "evidence_rows": [
+        "ROW-3eb91272b9d64c25"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-017",
+      "id": "ACT-TIME-PLAN-CREATE-DELETE-SINGLE",
+      "name": "新增、读回及删除单次计划",
+      "importance": "core",
+      "steps": [
+        "STEP-17.2",
+        "STEP-17.3"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "evidence_rows": [
+        "ROW-dd86f3abd3c87298",
+        "ROW-1d53ae7210027fff",
+        "ROW-5ab9ae9a6f881aa8"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-017",
+      "id": "ACT-TIME-PLAN-CANCEL",
+      "name": "取消新增草稿",
+      "importance": "important",
+      "steps": [
+        "STEP-17.4"
+      ],
+      "evidence_types": [
+        "observed"
+      ],
+      "evidence_rows": [
+        "ROW-1d53ae7210027fff",
+        "ROW-bbcce739cba7176a"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-017",
+      "id": "ACT-TIME-PLAN-RECURRING-CRUD",
+      "name": "新增、读回及删除循环计划",
+      "importance": "core",
+      "steps": [
+        "STEP-17.5",
+        "STEP-17.6"
+      ],
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-4a43621f5022ec4d",
+        "ROW-bbcce739cba7176a",
+        "ROW-37571edeb1e55656"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-017",
+      "id": "ACT-TIME-PLAN-EDIT",
+      "name": "循环计划编辑与取消编辑",
+      "importance": "important",
+      "steps": [
+        "STEP-17.7",
+        "STEP-17.8"
+      ],
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-43bf6abfa7ca69c1",
+        "ROW-6aec6ccd6eaa2a5e"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    },
+    {
+      "node": "FEAT-NAV-OBJECT-017",
+      "id": "ACT-TIME-PLAN-REFERENCE",
+      "name": "被引用计划的删除保护",
+      "importance": "important",
+      "steps": [
+        "STEP-17.9",
+        "STEP-17.10"
+      ],
+      "evidence_types": [
+        "observed",
+        "static_confirmed"
+      ],
+      "evidence_rows": [
+        "ROW-510e28621754f2c3",
+        "ROW-8685f992655475b4"
+      ],
+      "issue": null,
+      "executable": false,
+      "manual_passed": false
+    }
+  ],
+  "unclassified_leaves": [
+    "FEAT-NAV-NETWORK-001",
+    "FEAT-NAV-NETWORK-002",
+    "FEAT-NAV-NETWORK-004",
+    "FEAT-NAV-NETWORK-005",
+    "FEAT-NAV-NETWORK-006",
+    "FEAT-NAV-NETWORK-007",
+    "FEAT-NAV-NETWORK-008",
+    "FEAT-NAV-NETWORK-009",
+    "FEAT-NAV-NETWORK-010",
+    "FEAT-NAV-NETWORK-011",
+    "FEAT-NAV-NETWORK-012",
+    "FEAT-NAV-NETWORK-013",
+    "FEAT-NAV-NETWORK-014",
+    "FEAT-NAV-NETWORK-016",
+    "FEAT-NAV-NETWORK-017",
+    "FEAT-NAV-NETWORK-018",
+    "FEAT-NAV-NETWORK-020",
+    "FEAT-NAV-NETWORK-021",
+    "FEAT-NAV-NETWORK-022",
+    "FEAT-NAV-NETWORK-024",
+    "FEAT-NAV-NETWORK-025",
+    "FEAT-NAV-NETWORK-026",
+    "FEAT-NAV-NETWORK-027",
+    "FEAT-NAV-NETWORK-028",
+    "FEAT-NAV-NETWORK-029",
+    "FEAT-NAV-NETWORK-030",
+    "FEAT-NAV-NETWORK-031",
+    "FEAT-NAV-NETWORK-032",
+    "FEAT-NAV-NETWORK-033",
+    "FEAT-NAV-NETWORK-034",
+    "FEAT-NAV-NETWORK-035",
+    "FEAT-NAV-OBJECT-002",
+    "FEAT-NAV-OBJECT-003",
+    "FEAT-NAV-OBJECT-005",
+    "FEAT-NAV-OBJECT-006",
+    "FEAT-NAV-OBJECT-007",
+    "FEAT-NAV-OBJECT-008",
+    "FEAT-NAV-OBJECT-010",
+    "FEAT-NAV-OBJECT-011",
+    "FEAT-NAV-OBJECT-013",
+    "FEAT-NAV-OBJECT-014",
+    "FEAT-NAV-OBJECT-015",
+    "FEAT-NAV-OBJECT-016",
+    "FEAT-NAV-POLICY-002",
+    "FEAT-NAV-POLICY-003",
+    "FEAT-NAV-POLICY-004",
+    "FEAT-NAV-POLICY-005",
+    "FEAT-NAV-POLICY-006",
+    "FEAT-NAV-POLICY-008",
+    "FEAT-NAV-POLICY-009",
+    "FEAT-NAV-POLICY-010",
+    "FEAT-NAV-POLICY-012",
+    "FEAT-NAV-POLICY-013",
+    "FEAT-NAV-POLICY-016",
+    "FEAT-NAV-POLICY-017",
+    "FEAT-NAV-POLICY-018",
+    "FEAT-NAV-POLICY-020",
+    "FEAT-NAV-POLICY-021",
+    "FEAT-NAV-POLICY-022",
+    "FEAT-NAV-POLICY-023",
+    "FEAT-NAV-SYSTEM-002",
+    "FEAT-NAV-SYSTEM-003",
+    "FEAT-NAV-SYSTEM-004",
+    "FEAT-NAV-SYSTEM-005",
+    "FEAT-NAV-SYSTEM-006",
+    "FEAT-NAV-SYSTEM-007",
+    "FEAT-NAV-SYSTEM-008",
+    "FEAT-NAV-SYSTEM-009",
+    "FEAT-NAV-SYSTEM-010",
+    "FEAT-NAV-SYSTEM-012",
+    "FEAT-NAV-SYSTEM-013",
+    "FEAT-NAV-SYSTEM-014",
+    "FEAT-NAV-SYSTEM-015",
+    "FEAT-NAV-SYSTEM-016",
+    "FEAT-NAV-SYSTEM-018",
+    "FEAT-NAV-SYSTEM-019",
+    "FEAT-NAV-SYSTEM-020",
+    "FEAT-NAV-SYSTEM-021",
+    "FEAT-NAV-SYSTEM-022",
+    "FEAT-NAV-SYSTEM-024"
+  ],
+  "ok": false,
+  "spec_digest": "a9c587c0f9d8d9b6a54e7258f25b718ea113c3718c18528dbe77d8bee219fac4",
+  "fidelity_tiers": {
+    "L1": {
+      "steps": 0,
+      "executable_steps": 0,
+      "gaps": [
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-002",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        }
+      ],
+      "next_step": "补齐视觉、组件测量和 UI/API 正负例",
+      "coverage_rate": null
+    },
+    "L2": {
+      "steps": 25,
+      "executable_steps": 0,
+      "gaps": [
+        {
+          "path": "STEP-1.1.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.2.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.3.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.4.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.5.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.6.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.7.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.8.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.9.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.10.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.11.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.12.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.13.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.14.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-1.15.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.1",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.2",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.3",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.4",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.5",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.6",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.7",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.8",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.9",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "STEP-17.10",
+          "message": "编译选定 Binding 并核对清单"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-001",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-002",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-004",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-005",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-006",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-007",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-008",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-009",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-012",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-013",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-014",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-016",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-017",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-018",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-020",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-021",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-022",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-025",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-026",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-027",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-028",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-029",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-030",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-031",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-032",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-033",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-034",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-035",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-002",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-003",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-005",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-006",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-007",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-008",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-010",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-011",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-013",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-014",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-015",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-OBJECT-016",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-003",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-004",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-005",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-006",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-008",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-009",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-010",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-012",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-013",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-016",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-017",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-018",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-020",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-021",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-022",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-POLICY-023",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-002",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-003",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-004",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-005",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-006",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-007",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-008",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-009",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-010",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-012",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-013",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-015",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-016",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-018",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-019",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-020",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-021",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-022",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-024",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        }
+      ],
+      "next_step": "补齐数据契约、核心正负例和写入后置状态",
+      "coverage_rate": 0.0
+    },
+    "L3": {
+      "steps": 0,
+      "executable_steps": 0,
+      "gaps": [
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-010",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-011",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-NETWORK-024",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        },
+        {
+          "path": "/feature_graph/FEAT-NAV-SYSTEM-014",
+          "message": "缺少所属需求步骤",
+          "code": "FID-003"
+        }
+      ],
+      "next_step": "补齐页面入口、读取契约和冒烟断言",
+      "coverage_rate": null
+    }
+  },
+  "fidelity_issues": [
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-001",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-002",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-004",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-005",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-006",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-007",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-008",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-009",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-010",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-011",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-012",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-013",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-014",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-016",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-017",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-018",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-020",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-021",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-022",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-024",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-025",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-026",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-027",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-028",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-029",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-030",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-031",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-032",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-033",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-034",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-NETWORK-035",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-002",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-003",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-005",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-006",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-007",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-008",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-010",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-011",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-013",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-014",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-015",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-OBJECT-016",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-002",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-003",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-004",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-005",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-006",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-008",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-009",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-010",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-012",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-013",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-016",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-017",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-018",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-020",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-021",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-022",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-POLICY-023",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-002",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-003",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-004",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-005",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-006",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-007",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-008",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-009",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-010",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-012",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-013",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-014",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-015",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-016",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-018",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-019",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-020",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-021",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-022",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    },
+    {
+      "path": "/feature_graph/FEAT-NAV-SYSTEM-024",
+      "message": "缺少所属需求步骤",
+      "code": "FID-003"
+    }
+  ],
+  "missing_catalogs": [],
+  "heldout_required": true,
+  "inventory_total": 82,
+  "included": 82,
+  "covered": 2,
+  "coverage_rate": 0.0244,
+  "uncovered": [
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-002",
+      "name": "策略 > 访问控制 > 应用控制策略",
+      "included": "是",
+      "note": "L1，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-002",
+      "page_id": "PAGE-POLICY-002"
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-003",
+      "name": "策略 > 访问控制 > 地域访问控制",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-003",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-004",
+      "name": "策略 > 访问控制 > 本机访问控制",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-004",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-005",
+      "name": "策略 > 访问控制 > 连接数控制",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-005",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-006",
+      "name": "策略 > 地址转换",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-006",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-008",
+      "name": "策略 > 安全策略 > 安全防护策略",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-008",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-009",
+      "name": "策略 > 安全策略 > DoS/DDoS防护",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-009",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-010",
+      "name": "策略 > 解密",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-010",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-012",
+      "name": "策略 > 流控 > 物理通道配置",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-012",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-013",
+      "name": "策略 > 流控 > 虚拟线路配置",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-013",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-016",
+      "name": "策略 > 认证 > 用户管理 > 组/用户",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-016",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-017",
+      "name": "策略 > 认证 > 用户管理 > 用户导入",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-017",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-018",
+      "name": "策略 > 认证 > 用户管理 > LDAP自动同步",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-018",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-020",
+      "name": "策略 > 认证 > 用户认证 > 认证策略",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-020",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-021",
+      "name": "策略 > 认证 > 用户认证 > 认证选项",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-021",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-022",
+      "name": "策略 > 认证 > 用户认证 > 外部认证服务器",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-022",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-POLICY-023",
+      "name": "策略 > 页面定制",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-POLICY-023",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-002",
+      "name": "对象 > 链路检测",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-002",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-003",
+      "name": "对象 > 服务",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-003",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-005",
+      "name": "对象 > 安全策略模板 > 漏洞攻击防护",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-005",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-006",
+      "name": "对象 > 安全策略模板 > WEB应用防护",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-006",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-007",
+      "name": "对象 > 安全策略模板 > 僵尸网络",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-007",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-008",
+      "name": "对象 > 安全策略模板 > 内容安全",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-008",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-010",
+      "name": "对象 > 安全防护规则库 > 安全规则库",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-010",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-011",
+      "name": "对象 > 安全防护规则库 > 自定义规则库",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-011",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-013",
+      "name": "对象 > 内容识别库 > 应用识别库",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-013",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-014",
+      "name": "对象 > 内容识别库 > URL分类库",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-014",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-015",
+      "name": "对象 > 内容识别库 > 文件类型组",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-015",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-OBJECT-016",
+      "name": "对象 > IP地址库",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-OBJECT-016",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-001",
+      "name": "网络 > 接口",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-001",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-002",
+      "name": "网络 > 区域",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-002",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-004",
+      "name": "网络 > 路由 > 静态路由",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-004",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-005",
+      "name": "网络 > 路由 > 策略路由",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-005",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-006",
+      "name": "网络 > 路由 > 多播路由",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-006",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-007",
+      "name": "网络 > 路由 > OSPF",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-007",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-008",
+      "name": "网络 > 路由 > RIP",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-008",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-009",
+      "name": "网络 > 路由 > BGP",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-009",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-010",
+      "name": "网络 > 路由 > 查看路由",
+      "included": "是",
+      "note": "L3，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-010",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-011",
+      "name": "网络 > 路由 > 路由测试",
+      "included": "是",
+      "note": "L3，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-011",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-012",
+      "name": "网络 > 路由 > 访问列表",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-012",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-013",
+      "name": "网络 > 路由 > 路由映射",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-013",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-014",
+      "name": "网络 > 虚拟网线",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-014",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-016",
+      "name": "网络 > DNS > DNS配置",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-016",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-017",
+      "name": "网络 > DNS > DNS透明代理",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-017",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-018",
+      "name": "网络 > DNS > DDNS",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-018",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-020",
+      "name": "网络 > DHCP > DHCP配置",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-020",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-021",
+      "name": "网络 > ARP",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-021",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-022",
+      "name": "网络 > 高级网络",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-022",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-024",
+      "name": "网络 > SSLVPN > 在线用户",
+      "included": "是",
+      "note": "L3，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-024",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-025",
+      "name": "网络 > SSLVPN > 部署模式",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-025",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-026",
+      "name": "网络 > SSLVPN > 用户管理",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-026",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-027",
+      "name": "网络 > SSLVPN > 资源管理",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-027",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-028",
+      "name": "网络 > SSLVPN > 角色授权",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-028",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-029",
+      "name": "网络 > SSLVPN > 接入选项",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-029",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-030",
+      "name": "网络 > SSLVPN > 虚拟IP池",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-030",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-031",
+      "name": "网络 > SSLVPN > 登录管理",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-031",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-032",
+      "name": "网络 > SSLVPN > 认证设置",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-032",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-033",
+      "name": "网络 > SSLVPN > 设备证书",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-033",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-034",
+      "name": "网络 > SSLVPN > 资源服务选项",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-034",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-NETWORK-035",
+      "name": "网络 > SSLVPN > 内网域名解析",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-NETWORK-035",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-002",
+      "name": "系统 > 通用设置 > 控制台配置",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-002",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-003",
+      "name": "系统 > 通用设置 > 网络参数",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-003",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-004",
+      "name": "系统 > 通用设置 > 邮件&短信服务器",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-004",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-005",
+      "name": "系统 > 通用设置 > 系统时间",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-005",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-006",
+      "name": "系统 > 通用设置 > NTP密钥",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-006",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-007",
+      "name": "系统 > 通用设置 > HOSTS",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-007",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-008",
+      "name": "系统 > 通用设置 > 授权管理",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-008",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-009",
+      "name": "系统 > 通用设置 > 隐私设置",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-009",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-010",
+      "name": "系统 > 安全能力更新",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-010",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-012",
+      "name": "系统 > 排障 > 故障排查",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-012",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-013",
+      "name": "系统 > 排障 > 分析工具",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-013",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-014",
+      "name": "系统 > 排障 > 系统故障日志",
+      "included": "是",
+      "note": "L3，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-014",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-015",
+      "name": "系统 > SNMP",
+      "included": "是",
+      "note": "L2，已确认菜单可达",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-015",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-016",
+      "name": "系统 > 管理员账号",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-016",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-018",
+      "name": "系统 > 系统维护 > 备份与恢复",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-018",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-019",
+      "name": "系统 > 系统维护 > 系统升级",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-019",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-020",
+      "name": "系统 > 系统维护 > 重启",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-020",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-021",
+      "name": "系统 > 系统维护 > 补丁更新",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-021",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-022",
+      "name": "系统 > 高可用性",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-022",
+      "page_id": ""
+    },
+    {
+      "type": "page",
+      "id": "ROUTE-SYSTEM-024",
+      "name": "系统 > 中台对接管理 > 集中管理",
+      "included": "是",
+      "note": "L2，已确认菜单可达；TODO(confirm) 核实被拦截请求涉及的数据",
+      "source": "observed-menu",
+      "menu_id": "NAV-SYSTEM-024",
+      "page_id": ""
+    }
+  ],
+  "errors_total": 0,
+  "uncovered_errors": [],
+  "states_total": 6,
+  "uncovered_states": [
+    "ST-OBJECT-DELETE-CONFIRM",
+    "ST-OBJECT-DRAFT",
+    "ST-OBJECT-LIST",
+    "ST-TIME-PLAN-DELETE-CONFIRM",
+    "ST-TIME-PLAN-DRAFT",
+    "ST-TIME-PLAN-LIST"
+  ],
+  "leaf_requirements": 2,
+  "heldout_cases": 0,
+  "heldout_status": "stale",
+  "heldout_missing_cases": [],
+  "heldout_invalid_artifacts": [],
+  "heldout_leaf_coverage": 0.0,
+  "heldout_uncovered_leaves": [
+    "REQ-1",
+    "REQ-17"
+  ],
+  "executable_by_runner": {},
+  "executable_steps": 0,
+  "executable_step_coverage": null,
+  "steps_without_execution": null,
+  "critical_acceptance_required": true,
+  "critical_steps": [
+    "STEP-1.1.1",
+    "STEP-1.10.1",
+    "STEP-1.11.1",
+    "STEP-1.12.1",
+    "STEP-1.13.1",
+    "STEP-1.14.1",
+    "STEP-1.15.1",
+    "STEP-1.3.1",
+    "STEP-1.6.1",
+    "STEP-1.7.1",
+    "STEP-1.8.1",
+    "STEP-1.9.1",
+    "STEP-17.1",
+    "STEP-17.2",
+    "STEP-17.3",
+    "STEP-17.5",
+    "STEP-17.6",
+    "STEP-17.7",
+    "STEP-17.8"
+  ],
+  "critical_steps_with_manual_pass": [],
+  "critical_steps_without_acceptance": [
+    "STEP-1.1.1",
+    "STEP-1.10.1",
+    "STEP-1.11.1",
+    "STEP-1.12.1",
+    "STEP-1.13.1",
+    "STEP-1.14.1",
+    "STEP-1.15.1",
+    "STEP-1.3.1",
+    "STEP-1.6.1",
+    "STEP-1.7.1",
+    "STEP-1.8.1",
+    "STEP-1.9.1",
+    "STEP-17.1",
+    "STEP-17.2",
+    "STEP-17.3",
+    "STEP-17.5",
+    "STEP-17.6",
+    "STEP-17.7",
+    "STEP-17.8"
+  ],
+  "manual_acceptance_issues": [],
+  "todo_confirm": []
+}

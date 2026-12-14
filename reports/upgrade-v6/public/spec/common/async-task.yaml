@@ -1,0 +1,12 @@
+version: 1
+id: COMMON-TASK
+name: 异步进度
+status: declared
+scope: 自定义报表任务
+sources:
+- architecture/backend/toolchain_skeleton.yaml#data_processing
+- architecture/backend/toolchain_skeleton.yaml#concurrency_and_queue
+rules:
+- 进度读取失败时可回退到会话进度，均缺失时以零开始。
+pending:
+- 实际轮询、失败、取消和重试。

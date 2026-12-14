@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "strict": true,
+  "counts": {
+    "错误": 0,
+    "警告": 0,
+    "提示": 0
+  },
+  "stats": {
+    "requirements": 1,
+    "scenarios": 15,
+    "steps": 15,
+    "entities": 1,
+    "contracts": 11,
+    "errors": 0,
+    "states": 3,
+    "avg_score": 4.73,
+    "min_score": 4
+  },
+  "audit": {
+    "ui_fields": [],
+    "api_fields": [
+      "code",
+      "itemLength",
+      "totalItems"
+    ],
+    "entity_count": 10,
+    "contract_count": 11
+  },
+  "issues": [],
+  "issue_total": 0,
+  "files": [
+    "_manifest.yaml",
+    "_glossary.yaml",
+    "_entities.yaml",
+    "_contracts.yaml",
+    "_errors.yaml",
+    "_states.yaml",
+    "_side_effects.yaml",
+    "_normalization.yaml",
+    "_freedom.yaml",
+    "entities/object-001.yaml",
+    "contracts/object-001.yaml",
+    "errors/object-001.yaml",
+    "states/object-001.yaml",
+    "pages/PAGE-OBJECT-001.md",
+    "pages/PAGE-OBJECT-001.yaml",
+    "pages/PAGE-POLICY-002.components.json",
+    "pages/PAGE-POLICY-002.yaml",
+    "architecture/backend/common_persistence.yaml",
+    "architecture/backend/conventions.yaml",
+    "architecture/backend/network-object-writes.yaml",
+    "… 省略 29 项"
+  ],
+  "digest": "a52e173a78940d9f",
+  "max_retries": 3,
+  "progress_summary": {
+    "total": 19,
+    "done": 14,
+    "percent": 74,
+    "current_phase": 4,
+    "current_phase_label": "Phase 4：人工消缺与覆盖审计",
+    "blocked_tasks": [],
+    "next_task": {
+      "id": "P4-COV",
+      "title": "覆盖率审计 coverage_audit"
+    },
+    "current_task": {
+      "id": "P4-TODO",
+      "title": "清理 TODO(confirm)"
+    },
+    "modules_claimed": 1,
+    "modules_total": 82,
+    "modules_reversed": 1,
+    "modules_verified": 0,
+    "module_stages": {
+      "FEAT-NAV-OBJECT-001": {
+        "collection": true,
+        "specification": true,
+        "validation": true,
+        "acceptance": false
+      }
+    }
+  }
+}

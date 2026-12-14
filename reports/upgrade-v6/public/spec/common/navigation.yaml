@@ -1,0 +1,15 @@
+version: 1
+id: COMMON-NAVIGATION
+name: 菜单与导航
+status: observed
+scope: 已登录用户的管理框架
+sources:
+- architecture/frontend/menu-visibility.yaml#selection
+- architecture/backend/operation-tracing.yaml#dispatch
+- architecture/frontend/visual-baseline.yaml#navigation_behavior
+- architecture/frontend/visual-baseline.yaml#shell_sample
+rules:
+- 区分静态声明、菜单树允许、最终渲染和页面到达。缺少菜单记录时保留原因未确认。
+- 折叠再展开保留选中项，清空菜单搜索后结果消失，当前菜单仍选中。
+pending:
+- 不同权限、刷新后恢复和深层导航。

@@ -1,0 +1,79 @@
+node: FEAT-NAV-OBJECT-001
+business_actions:
+- id: ACT-LIST
+  name: 网络对象列表
+  importance: core
+  steps:
+  - STEP-1.1.1
+  evidence_types:
+  - observed
+- id: ACT-SERVER
+  name: 服务器识别空列表
+  importance: important
+  steps:
+  - STEP-1.2.1
+  evidence_types:
+  - observed
+- id: ACT-SEARCH
+  name: 清空搜索
+  importance: core
+  steps:
+  - STEP-1.3.1
+  evidence_types:
+  - observed
+- id: ACT-REQUIRED
+  name: 名称必填校验
+  importance: important
+  steps:
+  - STEP-1.4.1
+  evidence_types:
+  - observed
+- id: ACT-CANCEL
+  name: 取消草稿
+  importance: important
+  steps:
+  - STEP-1.5.1
+  evidence_types:
+  - observed
+- id: ACT-ADD
+  name: 新增地址及重名拒绝
+  importance: core
+  evidence_types:
+  - observed
+  gap: 已有页面验收记录，缺少对应需求步骤和写入契约
+- id: ACT-EDIT
+  name: 编辑地址
+  importance: core
+  evidence_types:
+  - observed
+  gap: 已有页面验收记录，缺少对应需求步骤和写入契约
+- id: ACT-DELETE
+  name: 单条删除
+  importance: core
+  evidence_types:
+  - observed
+  gap: 已有页面验收记录，缺少对应需求步骤和写入契约
+- id: ACT-BATCH
+  name: 批量删除
+  importance: core
+  evidence_types:
+  - observed
+  gap: 已有页面验收记录，缺少对应需求步骤和写入契约
+- id: ACT-GROUP
+  name: 地址组维护与引用限制
+  importance: core
+  evidence_types:
+  - observed
+  gap: 已有页面验收记录，缺少对应需求步骤和写入契约
+- id: ACT-MOVE
+  name: 成员迁移与最后成员限制
+  importance: core
+  evidence_types:
+  - observed
+  gap: 已有页面验收记录，缺少对应需求步骤和写入契约
+- id: ACT-DOMAIN
+  name: 域名对象维护
+  importance: core
+  evidence_types:
+  - observed
+  gap: 已有页面验收记录，缺少对应需求步骤和写入契约

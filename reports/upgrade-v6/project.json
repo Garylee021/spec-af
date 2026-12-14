@@ -1,0 +1,477 @@
+{
+  "stages": {
+    "no_record": 81,
+    "modeled_unverified": 1
+  },
+  "api_help": {
+    "status": "partial",
+    "leaf_nodes": 1286,
+    "toc_nodes": 1523,
+    "verified_entries": 1,
+    "invalid_files": [],
+    "document_version": "1.0",
+    "coverage": 0.000778
+  },
+  "ok": false,
+  "require": "acceptance",
+  "gates": {
+    "handoff": [
+      "全量校验未通过",
+      "存在覆盖缺口",
+      "模块尚未登记业务操作"
+    ],
+    "acceptance": [
+      "全量校验未通过",
+      "存在覆盖缺口",
+      "模块尚未登记业务操作",
+      "关键步骤缺少验收途径"
+    ]
+  },
+  "created": "2026-12-13T07:40:08.464868+00:00",
+  "reports": [
+    ".mirrorspec/reports/quality.md",
+    ".mirrorspec/reports/quality.json"
+  ],
+  "unclassified": [
+    "FEAT-NAV-NETWORK-001",
+    "FEAT-NAV-NETWORK-002",
+    "FEAT-NAV-NETWORK-004",
+    "FEAT-NAV-NETWORK-005",
+    "FEAT-NAV-NETWORK-006",
+    "FEAT-NAV-NETWORK-007",
+    "FEAT-NAV-NETWORK-008",
+    "FEAT-NAV-NETWORK-009",
+    "FEAT-NAV-NETWORK-010",
+    "FEAT-NAV-NETWORK-011",
+    "FEAT-NAV-NETWORK-012",
+    "FEAT-NAV-NETWORK-013",
+    "FEAT-NAV-NETWORK-014",
+    "FEAT-NAV-NETWORK-016",
+    "FEAT-NAV-NETWORK-017",
+    "FEAT-NAV-NETWORK-018",
+    "FEAT-NAV-NETWORK-020",
+    "FEAT-NAV-NETWORK-021",
+    "FEAT-NAV-NETWORK-022",
+    "FEAT-NAV-NETWORK-024",
+    "… 省略 61 项"
+  ],
+  "rates": {
+    "modules_claimed": 0.0122,
+    "modules_reversed": 0.0122,
+    "modules_verified": 0.0,
+    "classified": 0.0122,
+    "core_linked": 1.0,
+    "core_modeled_modules": 0.012195121951219513,
+    "manual_accepted_modules": 0.0,
+    "inventory": 0.0122,
+    "executable": 0.3333
+  },
+  "progress": {
+    "total": 19,
+    "done": 14,
+    "percent": 74,
+    "current_phase": 4,
+    "current_phase_label": "Phase 4：人工消缺与覆盖审计",
+    "blocked_tasks": [],
+    "next_task": {
+      "id": "P4-COV",
+      "title": "覆盖率审计 coverage_audit"
+    },
+    "current_task": {
+      "id": "P4-TODO",
+      "title": "清理 TODO(confirm)"
+    },
+    "modules_claimed": 1,
+    "modules_total": 82,
+    "modules_reversed": 1,
+    "modules_verified": 0,
+    "module_stages": {
+      "FEAT-NAV-OBJECT-001": {
+        "collection": true,
+        "specification": true,
+        "validation": true,
+        "acceptance": false
+      }
+    }
+  },
+  "modules": {
+    "FEAT-NAV-NETWORK-001": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-002": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-004": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-005": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-006": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-007": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-008": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-009": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-010": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-011": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-012": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-013": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-014": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-016": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-017": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-018": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-020": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-021": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-022": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-024": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-025": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-026": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-027": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-028": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-029": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-030": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-031": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-032": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-033": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-034": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-NETWORK-035": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-001": {
+      "stage": "modeled_unverified",
+      "status": "reversed",
+      "owner": "Gary",
+      "classified": true,
+      "core": 9,
+      "linked": 9,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-002": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-003": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-005": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-006": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-007": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-008": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-010": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "FEAT-NAV-OBJECT-011": {
+      "stage": "no_record",
+      "status": "skeleton",
+      "owner": null,
+      "classified": false,
+      "core": 0,
+      "linked": 0,
+      "exceptions": []
+    },
+    "…": "省略 42 个键"
+  },
+  "consistency": {
+    "conflicts": [],
+    "shared": [],
+    "dependencies_to_review": []
+  },
+  "lint_counts": {
+    "错误": 81,
+    "警告": 0,
+    "提示": 0
+  },
+  "trial_export": {
+    "ok": false,
+    "skipped": true
+  },
+  "heldout_status": "current",
+  "spec_digest": "a52e173a78940d9fa1962d354f8400625eb0306b3691ca0547d8200517379200",
+  "full_report": "/home/keyos/TafSpec/spec-af8.0.95/.mirrorspec/runs/20261213T074007363393/review_project-m0bf44rc.json"
+}
