@@ -1,0 +1,11 @@
+errors:
+- code: E_APPCON_REQUIRED
+  message: 名称：该输入项不允许为空
+  condition: name == ''
+  priority: 1
+  channel: ui
+- code: E_APPCON_DUPLICATE
+  message: 已存在
+  condition: name in existing_names
+  priority: 2
+  channel: ui

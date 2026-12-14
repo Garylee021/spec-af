@@ -1,0 +1,22 @@
+entities:
+- name: ApplicationControlPolicy
+  primary_key: uuid
+  fields:
+  - name: uuid
+    type: string
+  - name: name
+    type: string
+  - name: description
+    type: string
+  - name: position
+    type: integer
+  - name: enabled
+    type: boolean
+  - name: group
+    type: string
+  - name: source
+    type: object
+  - name: destination
+    type: object
+  - name: schedule
+    type: string

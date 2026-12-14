@@ -1,0 +1,712 @@
+id: REQ-2002
+name: 管理应用控制策略的配置与排序
+priority: P0
+description:
+  text: 支持查看和筛选应用控制策略，打开和取消编辑草稿，新增、修改、启停、删除及调整同组相邻策略的位置。配置读回覆盖网络对象和时间计划关联，删除后核对时间计划的引用释放。验收操作使用本轮命名隔离的资源。启停只核对配置状态，流量匹配和跨组排序属于后续覆盖。
+inventory_refs:
+- ROUTE-POLICY-002
+page_id: PAGE-POLICY-002
+page_spec: pages/PAGE-POLICY-002.yaml
+uses:
+  common:
+  - COMMON-AUTH
+  - COMMON-PAGINATION
+  entities:
+  - ApplicationControlPolicy
+  contracts:
+  - API-APPCON-FILTER
+  - API-APPCON-LIST
+  - API-APPCON-DETAIL
+  - API-APPCON-CREATE
+  - API-APPCON-EDIT
+  - API-APPCON-STATUS
+  - API-APPCON-DELETE
+  - API-APPCON-MOVE
+  - API-APPCON-REF
+scenario:
+- id: SCE-2002.1
+  name: 列表与筛选
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-2002.1.1
+    given: 已登录管理控制台，隔离集合含可见策略。
+    when: 查看和筛选策略列表
+    then: 列表可见；成功查询返回记录总数。输入无匹配关键字时，页面无记录且接口返回零条。
+    state_refs:
+    - ST-APPCON-LIST
+    effects:
+    - read
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-POLICY-002
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-table-title
+      intent: observe
+    expect:
+    - target: ui @policy-table-title
+      assert: visible == true
+    - target: api API-APPCON-FILTER
+      assert: status == 200 && body.code == 0 && body.data.totalItems >= 0
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      observe:
+      - API-APPCON-FILTER
+    negative:
+    - given: 隔离集合没有与测试关键字匹配的规则。
+      do:
+      - action: goto
+        target:
+          by: route
+          route: ROUTE-POLICY-002
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-table-title
+        intent: observe
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-keyword
+        intent: filter
+        value: MirrorSpecNoMatch41E8
+      expect:
+      - target: ui @policy-empty
+        assert: visible == false
+      - target: api API-APPCON-FILTER
+        assert: status == 200 && body.code == 0 && body.data.totalItems == 0 && body.data.itemLength == 0
+      execution:
+        authenticated: true
+        observe:
+        - API-APPCON-FILTER
+- id: SCE-2002.2
+  name: 策略草稿
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-2002.2.1
+    given: 已登录并可进入策略列表。
+    when: 打开并取消策略草稿
+    then: 取消后表单关闭，列表读取成功并返回记录总数。
+    state_refs:
+    - ST-APPCON-LIST
+    effects:
+    - read
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-POLICY-002
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-table-title
+      intent: observe
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-add
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-cancel
+      intent: cancel
+    expect:
+    - target: ui @policy-draft
+      assert: visible == false
+    - target: api API-APPCON-FILTER
+      assert: status == 200 && body.code == 0 && body.data.totalItems >= 0
+    acceptance:
+      critical: false
+      must_pass: true
+    execution:
+      authenticated: true
+      observe:
+      - API-APPCON-FILTER
+    negative:
+    - given: 新增草稿名称为空，同时未填写源和目的地址。
+      do:
+      - action: goto
+        target:
+          by: route
+          route: ROUTE-POLICY-002
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-table-title
+        intent: observe
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-add
+        intent: open
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-name
+        intent: set
+        value: ''
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-submit
+        intent: confirm
+      expect:
+      - target: ui @policy-notice
+        assert: visible == true && contains(text, '名称：该输入项不允许为空')
+      - target: api API-APPCON-FILTER
+        assert: status == 200 && body.code == 0 && body.data.totalItems >= 0
+      execution:
+        authenticated: true
+        observe:
+        - API-APPCON-FILTER
+      expect_error: E_APPCON_REQUIRED
+      error_target: ui @policy-notice
+- id: SCE-2002.3
+  name: 新增与重名
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-2002.3.1
+    given: 隔离验收环境中已登录。所有策略、地址和时间计划使用仅属于本例的测试数据。 名称尚未使用，时间计划尚未生效。
+    when: 新增禁用策略并读回关联
+    then: 策略提交后出现；刷新读回禁用状态、源及目的网络对象和时间计划。重名时保留原策略和草稿。
+    state_refs:
+    - ST-APPCON-DRAFT
+    effects:
+    - write
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-POLICY-002
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-add
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-name
+      intent: set
+      value: ${resources.policy}
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-description
+      intent: set
+      value: 测试策略描述
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-disabled
+      intent: select
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-source
+      intent: select
+      value: ${fixture.object}
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-destination
+      intent: select
+      value: ${fixture.object}
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-schedule
+      intent: select
+      value: ${fixture.schedule}
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-submit
+      intent: confirm
+    expect:
+    - target: ui @policy-row
+      assert: visible == true
+    - target: api API-APPCON-CREATE
+      assert: status == 200 && body.code == 0
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      observe:
+      - API-APPCON-CREATE
+    negative:
+    - given: 已有本例同名策略。
+      do:
+      - action: goto
+        target:
+          by: route
+          route: ROUTE-POLICY-002
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-add
+        intent: open
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-name
+        intent: set
+        value: ${resources.policy}
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-description
+        intent: set
+        value: 测试策略描述
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-disabled
+        intent: select
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-source
+        intent: select
+        value: ${fixture.object}
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-destination
+        intent: select
+        value: ${fixture.object}
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-schedule
+        intent: select
+        value: ${fixture.schedule}
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-submit
+        intent: confirm
+      - action: request
+        target:
+          by: api
+          api: API-APPCON-DETAIL
+        params:
+          name: ${resources.policy}
+      expect:
+      - target: ui @policy-notice
+        assert: contains(text, '已存在')
+      - target: ui @policy-draft
+        assert: visible == true
+      - target: api API-APPCON-DETAIL
+        assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.enable == false
+      execution:
+        authenticated: true
+        observe: []
+      expect_error: E_APPCON_DUPLICATE
+      error_target: ui @policy-notice
+    write_contracts:
+    - API-APPCON-CREATE
+    readback:
+    - api: API-APPCON-DETAIL
+      params:
+        name: ${resources.policy}
+      status: 200
+      assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.enable == false
+        && body.data.schedule == fixture.schedule && fixture.object in body.data.src.srcAddrs && fixture.object
+        in body.data.dst.dstAddrs
+    resources:
+    - id: policy
+      name: policy
+      cleanup:
+        api: API-APPCON-DELETE
+        params:
+          name: ${resources.policy}
+- id: SCE-2002.4
+  name: 编辑保存与取消
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-2002.4.1
+    given: 隔离验收环境中已登录。所有策略、地址和时间计划使用仅属于本例的测试数据。 有一条禁用且已关联对象和计划的测试策略。
+    when: 保存编辑并核对取消编辑
+    then: 保存新描述后刷新可读回。再次修改但取消后，已保存的描述、状态及关联保留。
+    state_refs:
+    - ST-APPCON-DRAFT
+    effects:
+    - write
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-POLICY-002
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-edit
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-description
+      intent: set
+      value: 修改后的描述
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-submit
+      intent: confirm
+    - action: request
+      target:
+        by: api
+        api: API-APPCON-DETAIL
+      params:
+        name: ${resources.policy}
+    expect:
+    - target: ui @policy-row
+      assert: visible == true
+    - target: api API-APPCON-DETAIL
+      assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.description ==
+        '修改后的描述'
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      observe:
+      - API-APPCON-EDIT
+    negative:
+    - given: 测试策略包含已保存描述，再打开编辑后改为草稿值。
+      do:
+      - action: goto
+        target:
+          by: route
+          route: ROUTE-POLICY-002
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-edit
+        intent: open
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-description
+        intent: set
+        value: 取消的草稿
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-cancel
+        intent: cancel
+      - action: request
+        target:
+          by: api
+          api: API-APPCON-DETAIL
+        params:
+          name: ${resources.policy}
+      expect:
+      - target: ui @policy-draft
+        assert: visible == false
+      - target: api API-APPCON-DETAIL
+        assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.description ==
+          '修改后的描述'
+      execution:
+        authenticated: true
+        observe: []
+    write_contracts:
+    - API-APPCON-EDIT
+    readback:
+    - api: API-APPCON-DETAIL
+      params:
+        name: ${resources.policy}
+      status: 200
+      assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.enable == false
+        && body.data.description == '修改后的描述'
+- id: SCE-2002.5
+  name: 策略启停
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-2002.5.1
+    given: 隔离验收环境中已登录。所有策略、地址和时间计划使用仅属于本例的测试数据。 启用样本的单次计划起始时间在未来。 策略初始禁用。
+    when: 切换并读回策略启停状态
+    then: 保存启用后可读回启用，恢复禁用后可读回禁用。重开编辑表单时单选状态与读取结果一致。
+    state_refs:
+    - ST-APPCON-DRAFT
+    effects:
+    - write
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-POLICY-002
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-edit
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-enabled
+      intent: select
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-submit
+      intent: confirm
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-edit
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-enabled
+      intent: observe
+    - action: request
+      target:
+        by: api
+        api: API-APPCON-DETAIL
+      params:
+        name: ${resources.policy}
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-disabled
+      intent: select
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-submit
+      intent: confirm
+    expect:
+    - target: ui @policy-row
+      assert: visible == true
+    - target: api API-APPCON-DETAIL
+      assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.enable == true
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      observe:
+      - API-APPCON-STATUS
+    negative:
+    - given: 禁用测试策略的编辑表单已打开，只选择启用后取消。
+      do:
+      - action: goto
+        target:
+          by: route
+          route: ROUTE-POLICY-002
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-edit
+        intent: open
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-enabled
+        intent: select
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-cancel
+        intent: cancel
+      - action: request
+        target:
+          by: api
+          api: API-APPCON-DETAIL
+        params:
+          name: ${resources.policy}
+      expect:
+      - target: ui @policy-draft
+        assert: visible == false
+      - target: api API-APPCON-DETAIL
+        assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.enable == false
+      execution:
+        authenticated: true
+        observe: []
+    write_contracts:
+    - API-APPCON-STATUS
+    readback:
+    - api: API-APPCON-DETAIL
+      params:
+        name: ${resources.policy}
+      status: 200
+      assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.enable == false
+- id: SCE-2002.6
+  name: 删除与引用释放
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-2002.6.1
+    given: 隔离验收环境中已登录。所有策略、地址和时间计划使用仅属于本例的测试数据。 禁用测试策略引用本例单次时间计划。
+    when: 确认或取消删除测试策略
+    then: 取消后策略仍在。确认删除并刷新后测试策略消失，计划引用数归零。
+    state_refs:
+    - ST-APPCON-DELETE-CONFIRM
+    effects:
+    - write
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-POLICY-002
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-delete
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-delete-confirm
+      intent: confirm
+    - action: request
+      target:
+        by: api
+        api: API-APPCON-LIST
+    expect:
+    - target: ui @policy-row
+      assert: visible == false
+    - target: api API-APPCON-LIST
+      assert: status == 200 && body.code == 0 && !(resources.policy in body.data.items[*].name)
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      observe:
+      - API-APPCON-DELETE
+    negative:
+    - given: 测试策略已选中且打开删除确认框。
+      do:
+      - action: goto
+        target:
+          by: route
+          route: ROUTE-POLICY-002
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-delete
+        intent: open
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-delete-confirm
+        intent: cancel
+      - action: request
+        target:
+          by: api
+          api: API-APPCON-DETAIL
+        params:
+          name: ${resources.policy}
+      expect:
+      - target: ui @policy-delete-confirm
+        assert: visible == false
+      - target: api API-APPCON-DETAIL
+        assert: status == 200 && body.code == 0 && body.data.name == resources.policy && body.data.enable == false
+      execution:
+        authenticated: true
+        observe: []
+    write_contracts:
+    - API-APPCON-DELETE
+    readback:
+    - api: API-APPCON-LIST
+      status: 200
+      assert: status == 200 && body.code == 0 && !(resources.policy in body.data.items[*].name)
+    - api: API-APPCON-REF
+      params:
+        name: ${fixture.schedule}
+      status: 200
+      assert: status == 200 && body.code == 0 && body.data.totalItems == 0
+- id: SCE-2002.7
+  name: 策略优先级
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-2002.7.1
+    given: 隔离验收环境中已登录。所有策略、地址和时间计划使用仅属于本例的测试数据。 两条测试策略均禁用，位于同一策略组列表的前两行，已记录原位置。
+    when: 移动同组相邻测试策略
+    then: 取消指定位置移动后顺序保持一致。将前一条下移后，页面与接口顺序一致，两条测试策略顺序交换。
+    state_refs:
+    - ST-APPCON-MOVE-DIALOG
+    effects:
+    - write
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-POLICY-002
+    - action: interact
+      target:
+        by: anchor
+        anchor: policy-move
+      intent: down
+    - action: request
+      target:
+        by: api
+        api: API-APPCON-LIST
+    expect:
+    - target: ui @policy-pair-order
+      assert: visible == true
+    - target: api API-APPCON-LIST
+      assert: status == 200 && body.code == 0 && body.data.items[0].name == fixture.second && body.data.items[1].name
+        == fixture.first
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      observe:
+      - API-APPCON-MOVE
+    negative:
+    - given: 打开指定位置弹窗后取消。
+      do:
+      - action: goto
+        target:
+          by: route
+          route: ROUTE-POLICY-002
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-move
+        intent: open
+      - action: interact
+        target:
+          by: anchor
+          anchor: policy-move-dialog
+        intent: cancel
+      - action: request
+        target:
+          by: api
+          api: API-APPCON-LIST
+      expect:
+      - target: ui @policy-move-dialog
+        assert: visible == false
+      - target: api API-APPCON-LIST
+        assert: status == 200 && body.code == 0 && body.data.items[0].name == fixture.first && body.data.items[1].name
+          == fixture.second
+      execution:
+        authenticated: true
+        observe: []
+    write_contracts:
+    - API-APPCON-MOVE
+    readback:
+    - api: API-APPCON-LIST
+      status: 200
+      assert: status == 200 && body.code == 0 && body.data.items[0].name == fixture.second && body.data.items[1].name
+        == fixture.first

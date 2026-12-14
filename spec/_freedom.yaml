@@ -1,0 +1,304 @@
+refactoring_allowed:
+- api_paths
+- routes
+- interaction
+- ui_framework
+- storage
+- internal_architecture
+invariants_forbidden:
+- 业务语义与可观察状态
+testability:
+  routes:
+  - ROUTE-LOGIN
+  - ROUTE-MANAGEMENT
+  - ROUTE-POLICY-002
+  - ROUTE-POLICY-003
+  - ROUTE-POLICY-004
+  - ROUTE-POLICY-005
+  - ROUTE-POLICY-006
+  - ROUTE-POLICY-008
+  - ROUTE-POLICY-009
+  - ROUTE-POLICY-010
+  - ROUTE-POLICY-012
+  - ROUTE-POLICY-013
+  - ROUTE-POLICY-016
+  - ROUTE-POLICY-017
+  - ROUTE-POLICY-018
+  - ROUTE-POLICY-020
+  - ROUTE-POLICY-021
+  - ROUTE-POLICY-022
+  - ROUTE-POLICY-023
+  - ROUTE-OBJECT-001
+  - ROUTE-OBJECT-002
+  - ROUTE-OBJECT-003
+  - ROUTE-OBJECT-005
+  - ROUTE-OBJECT-006
+  - ROUTE-OBJECT-007
+  - ROUTE-OBJECT-008
+  - ROUTE-OBJECT-010
+  - ROUTE-OBJECT-011
+  - ROUTE-OBJECT-013
+  - ROUTE-OBJECT-014
+  - ROUTE-OBJECT-015
+  - ROUTE-OBJECT-016
+  - ROUTE-OBJECT-017
+  - ROUTE-NETWORK-001
+  - ROUTE-NETWORK-002
+  - ROUTE-NETWORK-004
+  - ROUTE-NETWORK-005
+  - ROUTE-NETWORK-006
+  - ROUTE-NETWORK-007
+  - ROUTE-NETWORK-008
+  - ROUTE-NETWORK-009
+  - ROUTE-NETWORK-010
+  - ROUTE-NETWORK-011
+  - ROUTE-NETWORK-012
+  - ROUTE-NETWORK-013
+  - ROUTE-NETWORK-014
+  - ROUTE-NETWORK-016
+  - ROUTE-NETWORK-017
+  - ROUTE-NETWORK-018
+  - ROUTE-NETWORK-020
+  - ROUTE-NETWORK-021
+  - ROUTE-NETWORK-022
+  - ROUTE-NETWORK-024
+  - ROUTE-NETWORK-025
+  - ROUTE-NETWORK-026
+  - ROUTE-NETWORK-027
+  - ROUTE-NETWORK-028
+  - ROUTE-NETWORK-029
+  - ROUTE-NETWORK-030
+  - ROUTE-NETWORK-031
+  - ROUTE-NETWORK-032
+  - ROUTE-NETWORK-033
+  - ROUTE-NETWORK-034
+  - ROUTE-NETWORK-035
+  - ROUTE-SYSTEM-002
+  - ROUTE-SYSTEM-003
+  - ROUTE-SYSTEM-004
+  - ROUTE-SYSTEM-005
+  - ROUTE-SYSTEM-006
+  - ROUTE-SYSTEM-007
+  - ROUTE-SYSTEM-008
+  - ROUTE-SYSTEM-009
+  - ROUTE-SYSTEM-010
+  - ROUTE-SYSTEM-012
+  - ROUTE-SYSTEM-013
+  - ROUTE-SYSTEM-014
+  - ROUTE-SYSTEM-015
+  - ROUTE-SYSTEM-016
+  - ROUTE-SYSTEM-018
+  - ROUTE-SYSTEM-019
+  - ROUTE-SYSTEM-020
+  - ROUTE-SYSTEM-021
+  - ROUTE-SYSTEM-022
+  - ROUTE-SYSTEM-024
+  targets:
+    management-navigation:
+      description: 登录后可见的管理导航
+    login-username:
+      description: 登录界面的用户名输入
+    login-password:
+      description: 登录界面的密码输入
+    login-submit:
+      description: 登录确认操作
+    application-policy-table:
+      description: 应用控制策略列表
+    network-objects-name:
+      description: 网络对象列表的名称列
+    server-identification-tab:
+      description: 切换到服务器识别页签
+    identified-server-address:
+      description: 服务器识别列表的服务器地址列
+    object-search:
+      description: 网络对象关键字搜索框
+    object-empty:
+      description: 网络对象无匹配提示
+    object-add:
+      description: 新增对象类型菜单
+    object-address:
+      description: 新增地址入口
+    address-name:
+      description: 地址名称输入框
+    address-invalid:
+      description: 名称校验失败标记
+    address-cancel:
+      description: 取消地址草稿
+    object-reload:
+      description: 重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。
+    object-submit:
+      description: 当前对象表单的确定按钮
+    object-confirm:
+      description: 当前删除确认框的确定按钮
+    object-dialog:
+      description: 当前对象编辑窗口
+    object-confirmation:
+      description: 当前删除确认框
+    object-conflict:
+      description: 当前表单提交错误的详情
+    object-referenced:
+      description: 当前测试成员行的删除禁用提示
+    object-edit-cancel:
+      description: 放弃当前草稿的取消按钮
+    object-delete-cancel:
+      description: 放弃当前删除的取消按钮
+    object-6:
+      description: 新增地址的入口及当前测试对象表单或选中行
+    object-6-result-1:
+      description: 名称和地址均匹配的新行
+    object-one-match:
+      description: 取消错误表单后按原名称查询的精确匹配条数
+    object-7:
+      description: 编辑地址的入口及当前测试对象表单或选中行
+    object-7-result-1:
+      description: 匹配新名称和新描述的记录
+    object-7-result-2:
+      description: 原名称精确匹配行
+    object-7-unchanged:
+      description: 取消编辑地址后复查，初始测试集合及字段与操作前一致的记录
+    object-8:
+      description: 单条删除的入口及当前测试对象表单或选中行
+    object-8-result-1:
+      description: 精确匹配被删除地址的行
+    object-9:
+      description: 批量删除的入口及当前测试对象表单或选中行
+    object-9-result-1:
+      description: 首条被删除地址
+    object-9-result-2:
+      description: 第二条被删除地址
+    object-9-unchanged:
+      description: 取消批量删除后复查，初始测试集合及字段与操作前一致的记录
+    object-10:
+      description: 新增地址组的入口及当前测试对象表单或选中行
+    object-10-result-1:
+      description: 含所选成员的测试组
+    object-11:
+      description: 编辑地址组的入口及当前测试对象表单或选中行
+    object-11-result-1:
+      description: 更新描述后的组记录
+    object-11-result-2:
+      description: 第二个成员的已引用状态
+    object-12:
+      description: 修改所属组的入口及当前测试对象表单或选中行
+    object-12-result-1:
+      description: 已选集合中的原组
+    object-12-result-2:
+      description: 已选集合中的目标组
+    object-13:
+      description: 新增域名对象的入口及当前测试对象表单或选中行
+    object-13-result-1:
+      description: 新域名对象行
+    object-13-unchanged:
+      description: 取消新增域名对象后复查，初始测试集合及字段与操作前一致的记录
+    object-14:
+      description: 编辑域名对象的入口及当前测试对象表单或选中行
+    object-14-result-1:
+      description: 重开后显示的域名内容
+    object-14-unchanged:
+      description: 取消编辑域名对象后复查，初始测试集合及字段与操作前一致的记录
+    object-15:
+      description: 删除域名对象的入口及当前测试对象表单或选中行
+    object-15-result-1:
+      description: 精确匹配删除名称的域名对象行
+    object-15-unchanged:
+      description: 取消删除域名对象后复查，初始测试集合及字段与操作前一致的记录
+    time-plan-single-tab:
+      description: 单次时间计划页签
+    time-plan-recurring-tab:
+      description: 循环时间计划页签
+    time-plan-single-list:
+      description: 单次计划列表与列标题
+    time-plan-recurring-list:
+      description: 循环计划列表与列标题
+    time-plan-add:
+      description: 当前页签新增入口
+    time-plan-name:
+      description: 新增/编辑表单名称输入框
+    time-plan-description:
+      description: 新增/编辑表单描述输入框
+    time-plan-submit:
+      description: 当前计划表单确定按钮
+    time-plan-cancel:
+      description: 当前计划表单取消按钮
+    time-plan-delete-row:
+      description: 指定计划行内删除动作
+    time-plan-delete-confirm:
+      description: 删除确认框确定按钮
+    time-plan-refresh:
+      description: 刷新当前计划列表
+    time-plan-row-by-name:
+      description: 按唯一名称精确匹配计划行
+    time-plan-empty:
+      description: 列表无记录提示
+    time-plan-empty-name-feedback:
+      description: 名称为空时的提示对话框，文案为名称：该输入项不允许为空
+    time-plan-segment-add:
+      description: 循环计划表单中的时间段新增按钮
+    time-plan-week:
+      description: 时间组计划设置中的周期星期多选框
+    time-plan-segment-submit:
+      description: 时间组计划设置弹窗确定按钮
+    time-plan-empty-segment-feedback:
+      description: 循环计划缺少时间段时提示时间段不允许为空
+    time-plan-delete-cancel:
+      description: 删除确认框取消按钮
+    time-plan-edit-row:
+      description: 测试计划行内编辑动作
+    time-plan-quote-status:
+      description: 计划行的引用状态及查看引用入口
+    time-plan-quote-dialog:
+      description: 查看引用对话框中的引用方名称和来源页面
+    time-plan-disabled-delete:
+      description: 被引用计划行内禁用的删除动作
+    policy-table-title:
+      description: 策略名称列标题
+    policy-keyword:
+      description: 策略关键字筛选框
+    policy-empty:
+      description: 策略列表结果行
+    policy-add:
+      description: 新增策略入口
+    policy-draft:
+      description: 策略新增或编辑表单
+    policy-name:
+      description: 策略名称输入框
+      field: name
+    policy-description:
+      description: 策略描述输入框
+      field: description
+    policy-schedule:
+      description: 策略的生效时间选择器
+      field: schedule
+    policy-source:
+      description: 源网络对象选择器
+      field: src
+    policy-destination:
+      description: 目的网络对象选择器
+      field: dst
+    policy-disabled:
+      description: 禁用状态选项
+      field: enable
+    policy-enabled:
+      description: 启用状态选项
+      field: enable
+    policy-submit:
+      description: 策略草稿提交按钮
+    policy-cancel:
+      description: 策略草稿取消按钮
+    policy-notice:
+      description: 策略校验或提交反馈
+    policy-row:
+      description: 按本例唯一名称匹配策略行
+    policy-edit:
+      description: 本例策略行的编辑入口
+    policy-delete:
+      description: 选中本例策略后的删除入口
+    policy-delete-confirm:
+      description: 删除确认对话框
+    policy-move:
+      description: 选中本例策略后的移动菜单
+    policy-move-dialog:
+      description: 指定位置移动对话框
+    policy-pair-order:
+      description: 两条相邻测试策略的列表顺序
+      field: position

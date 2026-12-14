@@ -1,0 +1,75 @@
+{
+  "step_id": "STEP-1.5.1",
+  "requirement": "REQ-1",
+  "scenario": "SCE-1.5",
+  "feature": "FEAT-NAV-OBJECT-001",
+  "step": {
+    "id": "STEP-1.5.1",
+    "given": "已登录且隔离集合中有可见网络对象",
+    "when": "填写草稿名称后取消",
+    "then": "新增窗口关闭，列表可读取",
+    "execution": {
+      "start_route": "ROUTE-OBJECT-001",
+      "authenticated": true
+    },
+    "do": [
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "object-add"
+        },
+        "intent": "open"
+      },
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "object-address"
+        },
+        "intent": "open"
+      },
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "address-name"
+        },
+        "intent": "set",
+        "value": "SampleName"
+      },
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "address-cancel"
+        },
+        "intent": "cancel"
+      },
+      {
+        "action": "request",
+        "target": {
+          "by": "api",
+          "api": "API-NETWORK-OBJECTS-LIST"
+        }
+      }
+    ],
+    "expect": [
+      {
+        "target": "ui @address-name",
+        "assert": "visible == false"
+      },
+      {
+        "target": "ui @network-objects-name",
+        "assert": "visible == true"
+      },
+      {
+        "target": "api API-NETWORK-OBJECTS-LIST",
+        "assert": "status == 200 && body.code == 0"
+      }
+    ],
+    "effects": [
+      "read"
+    ]
+  }
+}

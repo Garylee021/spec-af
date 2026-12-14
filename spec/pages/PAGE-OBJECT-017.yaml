@@ -1,0 +1,54 @@
+version: 1
+page_id: PAGE-OBJECT-017
+menu_id: NAV-OBJECT-017
+requirement_id: REQ-17
+anchors:
+  time-plan-single-tab:
+    description: 单次时间计划页签
+  time-plan-recurring-tab:
+    description: 循环时间计划页签
+  time-plan-single-list:
+    description: 单次计划列表与列标题
+  time-plan-recurring-list:
+    description: 循环计划列表与列标题
+  time-plan-add:
+    description: 当前页签新增入口
+  time-plan-name:
+    description: 新增/编辑表单名称输入框
+  time-plan-description:
+    description: 新增/编辑表单描述输入框
+  time-plan-submit:
+    description: 当前计划表单确定按钮
+  time-plan-cancel:
+    description: 当前计划表单取消按钮
+  time-plan-delete-row:
+    description: 指定计划行内删除动作
+  time-plan-delete-confirm:
+    description: 删除确认框确定按钮
+  time-plan-refresh:
+    description: 刷新当前计划列表
+  time-plan-row-by-name:
+    description: 按唯一名称精确匹配计划行
+  time-plan-empty:
+    description: 列表无记录提示
+  time-plan-empty-name-feedback:
+    description: 名称为空时的提示对话框，文案为名称：该输入项不允许为空
+  time-plan-segment-add:
+    description: 循环计划表单中的时间段新增按钮
+  time-plan-week:
+    description: 时间组计划设置中的周期星期多选框
+  time-plan-segment-submit:
+    description: 时间组计划设置弹窗确定按钮
+  time-plan-empty-segment-feedback:
+    description: 循环计划缺少时间段时提示时间段不允许为空
+  time-plan-delete-cancel:
+    description: 删除确认框取消按钮
+  time-plan-edit-row:
+    description: 测试计划行内编辑动作
+  time-plan-quote-status:
+    description: 计划行的引用状态及查看引用入口
+  time-plan-quote-dialog:
+    description: 查看引用对话框中的引用方名称和来源页面
+  time-plan-disabled-delete:
+    description: 被引用计划行内禁用的删除动作
+document: pages/PAGE-OBJECT-017.md

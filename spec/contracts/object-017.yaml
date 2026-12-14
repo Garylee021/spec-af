@@ -1,0 +1,286 @@
+contracts:
+- id: API-TIME-PLAN-REF-SINGLE
+  operation: read
+  description: 按单次时间计划名称读取跨模块引用；前端「查看引用」对话框及同源 GET 实测。
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: TimePlan.name
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        const: 0
+        computed: true
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true
+          items:
+            type: array
+            item_fields:
+              name:
+                type: string
+                computed: true
+                description: 引用方策略名称
+              moduleId:
+                type: string
+                const: TYPE_APPCON
+                computed: true
+              moduleName:
+                type: string
+                const: 应用控制策略
+                computed: true
+- id: API-TIME-PLAN-REF-RECURRING
+  operation: read
+  description: 按循环时间计划名称读取跨模块引用；前端「查看引用」对话框及同源 GET 实测。
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: TimePlan.name
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        const: 0
+        computed: true
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true
+          items:
+            type: array
+            item_fields:
+              name:
+                type: string
+                computed: true
+                description: 引用方策略名称
+              moduleId:
+                type: string
+                const: TYPE_APPCON
+                computed: true
+              moduleName:
+                type: string
+                const: 应用控制策略
+                computed: true
+- id: API-TIME-PLAN-SINGLE-LIST
+  operation: read
+  request:
+    fields:
+      scheduleType:
+        type: string
+        const: SINGLE
+      _start:
+        type: integer
+      _length:
+        type: integer
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true
+          items:
+            type: array
+            item_fields:
+              uuid:
+                type: string
+                maps_to: TimePlan.uuid
+              name:
+                type: string
+                maps_to: TimePlan.name
+              description:
+                type: string
+                maps_to: TimePlan.description
+              scheduleType:
+                type: string
+                maps_to: TimePlan.schedule_type
+              singleSchedule:
+                type: object
+                maps_to: TimePlan.single_schedule
+              hasref:
+                type: boolean
+                maps_to: TimePlan.is_referenced
+              isdefault:
+                type: boolean
+                maps_to: TimePlan.is_default
+- id: API-TIME-PLAN-RECURRING-LIST
+  operation: read
+  request:
+    fields:
+      scheduleType:
+        type: string
+        const: PERIODICAL
+      _start:
+        type: integer
+      _length:
+        type: integer
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true
+          items:
+            type: array
+            item_fields:
+              uuid:
+                type: string
+                maps_to: TimePlan.uuid
+              name:
+                type: string
+                maps_to: TimePlan.name
+              description:
+                type: string
+                maps_to: TimePlan.description
+              scheduleType:
+                type: string
+                maps_to: TimePlan.schedule_type
+              periodicalSchedule:
+                type: object
+                maps_to: TimePlan.periodical_schedule
+              singleSchedule:
+                type: object
+                maps_to: TimePlan.single_schedule
+              hasref:
+                type: boolean
+                maps_to: TimePlan.is_referenced
+              isdefault:
+                type: boolean
+                maps_to: TimePlan.is_default
+- id: API-TIME-PLAN-CREATE-SINGLE
+  operation: create
+  description: 通过单次计划表单保存名称、描述和起止时间；页面验证新增后列表读回。
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: TimePlan.name
+      description:
+        type: string
+        maps_to: TimePlan.description
+      scheduleType:
+        type: string
+        const: SINGLE
+        maps_to: TimePlan.schedule_type
+      singleSchedule:
+        type: object
+        maps_to: TimePlan.single_schedule
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        const: 0
+        computed: true
+  idempotency:
+    status: unobserved
+    reason: 未验证重复提交的幂等策略。
+  concurrency:
+    status: unobserved
+    reason: 未验证并发编辑策略。
+- id: API-TIME-PLAN-DELETE
+  operation: delete
+  description: 删除测试创建的未引用计划；通过页面确认后刷新列表读回。
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: TimePlan.name
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        const: 0
+        computed: true
+  idempotency:
+    status: unobserved
+    reason: 未验证重复删除的幂等策略。
+  concurrency:
+    status: unobserved
+    reason: 未验证并发删除策略。
+- id: API-TIME-PLAN-CREATE-RECURRING
+  operation: create
+  description: 通过循环计划表单保存生效范围和周期时段；页面验证提交后的周期字段读回。
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: TimePlan.name
+      description:
+        type: string
+        maps_to: TimePlan.description
+      scheduleType:
+        type: string
+        const: PERIODICAL
+        maps_to: TimePlan.schedule_type
+      periodicalSchedule:
+        type: object
+        maps_to: TimePlan.periodical_schedule
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        const: 0
+        computed: true
+  idempotency:
+    status: unobserved
+    reason: 未验证重复提交幂等性。
+  concurrency:
+    status: unobserved
+    reason: 未验证并发编辑策略。
+- id: API-TIME-PLAN-UPDATE
+  operation: update
+  description: 编辑现有循环计划的描述与周期配置；以页面刷新读回验证。
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: TimePlan.name
+      description:
+        type: string
+        maps_to: TimePlan.description
+      scheduleType:
+        type: string
+        enum:
+        - SINGLE
+        - PERIODICAL
+        maps_to: TimePlan.schedule_type
+      periodicalSchedule:
+        type: object
+        maps_to: TimePlan.periodical_schedule
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        const: 0
+        computed: true
+  idempotency:
+    status: unobserved
+    reason: 未验证重复PATCH幂等性。
+  concurrency:
+    status: unobserved
+    reason: 未验证并发编辑策略。

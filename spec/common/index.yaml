@@ -1,0 +1,17 @@
+version: 1
+capabilities:
+  COMMON-AUTH: authentication.yaml
+  COMMON-NAVIGATION: navigation.yaml
+  COMMON-COMPONENTS: components.yaml
+  COMMON-LIST: list.yaml
+  COMMON-PAGINATION: pagination.yaml
+  COMMON-FORM: form.yaml
+  COMMON-DIALOG: dialog.yaml
+  COMMON-ERROR: feedback.yaml
+  COMMON-CRUD: crud.yaml
+  COMMON-PERSISTENCE: persistence.yaml
+  COMMON-IMPORT: import.yaml
+  COMMON-EXPORT: export.yaml
+  COMMON-TASK: async-task.yaml
+  COMMON-REPORT: reporting.yaml
+  COMMON-AUDIT: audit.yaml

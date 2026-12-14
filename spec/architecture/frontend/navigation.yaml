@@ -1,0 +1,314 @@
+version: 1
+roots:
+- id: NAV-POLICY
+  label: 策略
+  children:
+  - id: NAV-POLICY-001
+    label: 访问控制
+    children:
+    - id: NAV-POLICY-002
+      label: 应用控制策略
+      page_id: PAGE-POLICY-002
+      fidelity_tier: L1
+    - id: NAV-POLICY-003
+      label: 地域访问控制
+      fidelity_tier: L2
+    - id: NAV-POLICY-004
+      label: 本机访问控制
+      fidelity_tier: L2
+    - id: NAV-POLICY-005
+      label: 连接数控制
+      fidelity_tier: L2
+  - id: NAV-POLICY-006
+    label: 地址转换
+    fidelity_tier: L2
+  - id: NAV-POLICY-007
+    label: 安全策略
+    children:
+    - id: NAV-POLICY-008
+      label: 安全防护策略
+      fidelity_tier: L2
+    - id: NAV-POLICY-009
+      label: DoS/DDoS防护
+      fidelity_tier: L2
+  - id: NAV-POLICY-010
+    label: 解密
+    fidelity_tier: L2
+  - id: NAV-POLICY-011
+    label: 流控
+    children:
+    - id: NAV-POLICY-012
+      label: 物理通道配置
+      fidelity_tier: L2
+    - id: NAV-POLICY-013
+      label: 虚拟线路配置
+      fidelity_tier: L2
+  - id: NAV-POLICY-014
+    label: 认证
+    children:
+    - id: NAV-POLICY-015
+      label: 用户管理
+      children:
+      - id: NAV-POLICY-016
+        label: 组/用户
+        fidelity_tier: L2
+      - id: NAV-POLICY-017
+        label: 用户导入
+        fidelity_tier: L2
+      - id: NAV-POLICY-018
+        label: LDAP自动同步
+        fidelity_tier: L2
+    - id: NAV-POLICY-019
+      label: 用户认证
+      children:
+      - id: NAV-POLICY-020
+        label: 认证策略
+        fidelity_tier: L2
+      - id: NAV-POLICY-021
+        label: 认证选项
+        fidelity_tier: L2
+      - id: NAV-POLICY-022
+        label: 外部认证服务器
+        fidelity_tier: L2
+  - id: NAV-POLICY-023
+    label: 页面定制
+    fidelity_tier: L2
+- id: NAV-OBJECT
+  label: 对象
+  children:
+  - id: NAV-OBJECT-001
+    label: 网络对象
+    fidelity_tier: L2
+    page_id: PAGE-OBJECT-001
+  - id: NAV-OBJECT-002
+    label: 链路检测
+    fidelity_tier: L2
+  - id: NAV-OBJECT-003
+    label: 服务
+    fidelity_tier: L2
+  - id: NAV-OBJECT-004
+    label: 安全策略模板
+    children:
+    - id: NAV-OBJECT-005
+      label: 漏洞攻击防护
+      fidelity_tier: L2
+    - id: NAV-OBJECT-006
+      label: WEB应用防护
+      fidelity_tier: L2
+    - id: NAV-OBJECT-007
+      label: 僵尸网络
+      fidelity_tier: L2
+    - id: NAV-OBJECT-008
+      label: 内容安全
+      fidelity_tier: L2
+  - id: NAV-OBJECT-009
+    label: 安全防护规则库
+    children:
+    - id: NAV-OBJECT-010
+      label: 安全规则库
+      fidelity_tier: L2
+    - id: NAV-OBJECT-011
+      label: 自定义规则库
+      fidelity_tier: L2
+  - id: NAV-OBJECT-012
+    label: 内容识别库
+    children:
+    - id: NAV-OBJECT-013
+      label: 应用识别库
+      fidelity_tier: L2
+    - id: NAV-OBJECT-014
+      label: URL分类库
+      fidelity_tier: L2
+    - id: NAV-OBJECT-015
+      label: 文件类型组
+      fidelity_tier: L2
+  - id: NAV-OBJECT-016
+    label: IP地址库
+    fidelity_tier: L2
+  - id: NAV-OBJECT-017
+    label: 时间计划
+    fidelity_tier: L2
+    page_id: PAGE-OBJECT-017
+- id: NAV-NETWORK
+  label: 网络
+  children:
+  - id: NAV-NETWORK-001
+    label: 接口
+    fidelity_tier: L2
+  - id: NAV-NETWORK-002
+    label: 区域
+    fidelity_tier: L2
+  - id: NAV-NETWORK-003
+    label: 路由
+    children:
+    - id: NAV-NETWORK-004
+      label: 静态路由
+      fidelity_tier: L2
+    - id: NAV-NETWORK-005
+      label: 策略路由
+      fidelity_tier: L2
+    - id: NAV-NETWORK-006
+      label: 多播路由
+      fidelity_tier: L2
+    - id: NAV-NETWORK-007
+      label: OSPF
+      fidelity_tier: L2
+    - id: NAV-NETWORK-008
+      label: RIP
+      fidelity_tier: L2
+    - id: NAV-NETWORK-009
+      label: BGP
+      fidelity_tier: L2
+    - id: NAV-NETWORK-010
+      label: 查看路由
+      fidelity_tier: L3
+    - id: NAV-NETWORK-011
+      label: 路由测试
+      fidelity_tier: L3
+    - id: NAV-NETWORK-012
+      label: 访问列表
+      fidelity_tier: L2
+    - id: NAV-NETWORK-013
+      label: 路由映射
+      fidelity_tier: L2
+  - id: NAV-NETWORK-014
+    label: 虚拟网线
+    fidelity_tier: L2
+  - id: NAV-NETWORK-015
+    label: DNS
+    children:
+    - id: NAV-NETWORK-016
+      label: DNS配置
+      fidelity_tier: L2
+    - id: NAV-NETWORK-017
+      label: DNS透明代理
+      fidelity_tier: L2
+    - id: NAV-NETWORK-018
+      label: DDNS
+      fidelity_tier: L2
+  - id: NAV-NETWORK-019
+    label: DHCP
+    children:
+    - id: NAV-NETWORK-020
+      label: DHCP配置
+      fidelity_tier: L2
+  - id: NAV-NETWORK-021
+    label: ARP
+    fidelity_tier: L2
+  - id: NAV-NETWORK-022
+    label: 高级网络
+    fidelity_tier: L2
+  - id: NAV-NETWORK-023
+    label: SSLVPN
+    children:
+    - id: NAV-NETWORK-024
+      label: 在线用户
+      fidelity_tier: L3
+    - id: NAV-NETWORK-025
+      label: 部署模式
+      fidelity_tier: L2
+    - id: NAV-NETWORK-026
+      label: 用户管理
+      fidelity_tier: L2
+    - id: NAV-NETWORK-027
+      label: 资源管理
+      fidelity_tier: L2
+    - id: NAV-NETWORK-028
+      label: 角色授权
+      fidelity_tier: L2
+    - id: NAV-NETWORK-029
+      label: 接入选项
+      fidelity_tier: L2
+    - id: NAV-NETWORK-030
+      label: 虚拟IP池
+      fidelity_tier: L2
+    - id: NAV-NETWORK-031
+      label: 登录管理
+      fidelity_tier: L2
+    - id: NAV-NETWORK-032
+      label: 认证设置
+      fidelity_tier: L2
+    - id: NAV-NETWORK-033
+      label: 设备证书
+      fidelity_tier: L2
+    - id: NAV-NETWORK-034
+      label: 资源服务选项
+      fidelity_tier: L2
+    - id: NAV-NETWORK-035
+      label: 内网域名解析
+      fidelity_tier: L2
+- id: NAV-SYSTEM
+  label: 系统
+  children:
+  - id: NAV-SYSTEM-001
+    label: 通用设置
+    children:
+    - id: NAV-SYSTEM-002
+      label: 控制台配置
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-003
+      label: 网络参数
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-004
+      label: 邮件&短信服务器
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-005
+      label: 系统时间
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-006
+      label: NTP密钥
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-007
+      label: HOSTS
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-008
+      label: 授权管理
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-009
+      label: 隐私设置
+      fidelity_tier: L2
+  - id: NAV-SYSTEM-010
+    label: 安全能力更新
+    fidelity_tier: L2
+  - id: NAV-SYSTEM-011
+    label: 排障
+    children:
+    - id: NAV-SYSTEM-012
+      label: 故障排查
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-013
+      label: 分析工具
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-014
+      label: 系统故障日志
+      fidelity_tier: L3
+  - id: NAV-SYSTEM-015
+    label: SNMP
+    fidelity_tier: L2
+  - id: NAV-SYSTEM-016
+    label: 管理员账号
+    fidelity_tier: L2
+  - id: NAV-SYSTEM-017
+    label: 系统维护
+    children:
+    - id: NAV-SYSTEM-018
+      label: 备份与恢复
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-019
+      label: 系统升级
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-020
+      label: 重启
+      fidelity_tier: L2
+    - id: NAV-SYSTEM-021
+      label: 补丁更新
+      fidelity_tier: L2
+  - id: NAV-SYSTEM-022
+    label: 高可用性
+    fidelity_tier: L2
+  - id: NAV-SYSTEM-023
+    label: 中台对接管理
+    children:
+    - id: NAV-SYSTEM-024
+      label: 集中管理
+      fidelity_tier: L2

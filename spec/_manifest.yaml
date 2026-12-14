@@ -1,0 +1,24 @@
+spec_version: '4.0'
+system:
+  id: Af8095
+  name: Af8095
+  version_observed: 8.0.95（管理界面）
+  sources:
+    evidence_held_by_evaluator: true
+    screenshots: evidence/shots/
+  observation_boundary:
+  - api
+  - dom
+  - pixel
+  environment:
+    locale: zh-CN
+    timezone: Asia/Shanghai
+  defect_policy: ask
+public_export:
+  artifacts:
+  - architecture/frontend/login-baseline.yaml
+  - architecture/frontend/visual-baseline.yaml
+  - pages/PAGE-POLICY-002.yaml
+  - pages/PAGE-OBJECT-001.md
+  - pages/PAGE-OBJECT-001.yaml
+  - pages/PAGE-POLICY-002.components.json

@@ -1,0 +1,58 @@
+{
+  "step_id": "STEP-1.2.1",
+  "requirement": "REQ-1",
+  "scenario": "SCE-1.2",
+  "feature": "FEAT-NAV-OBJECT-001",
+  "step": {
+    "id": "STEP-1.2.1",
+    "given": "操作员已登录管理控制台",
+    "when": "查看服务器识别列表",
+    "then": "列表显示对应的列标题，读取结果包含非负的记录总数",
+    "do": [
+      {
+        "action": "goto",
+        "target": {
+          "by": "route",
+          "route": "ROUTE-OBJECT-001"
+        }
+      },
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "server-identification-tab"
+        },
+        "intent": "open"
+      },
+      {
+        "action": "request",
+        "target": {
+          "by": "api",
+          "api": "API-SERVER-IDENTIFICATION-LIST"
+        }
+      }
+    ],
+    "expect": [
+      {
+        "target": "ui @identified-server-address",
+        "assert": "visible == true"
+      },
+      {
+        "target": "api API-SERVER-IDENTIFICATION-LIST",
+        "assert": "status == 200 && body.data.totalItems >= 0"
+      }
+    ],
+    "common_expect": [
+      {
+        "id": "COMMON-PAGINATION",
+        "target": "api API-SERVER-IDENTIFICATION-LIST"
+      }
+    ],
+    "effects": [
+      "read"
+    ],
+    "execution": {
+      "authenticated": true
+    }
+  }
+}

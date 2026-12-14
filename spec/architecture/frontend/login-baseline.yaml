@@ -1,0 +1,33 @@
+version: 1
+visual:
+  login_controls:
+    submit_label: 立即登录
+    agreement_label: 我已阅读并同意
+  login_slots:
+    title: true
+    version: true
+    form: true
+  acceptance:
+    route: ROUTE-LOGIN
+    viewports:
+    - width: 1440
+      height: 900
+    authenticated: false
+sample:
+  scope: 中文登录页面，未登录，视口 1440 × 900。位置和尺寸以像素计。
+  fields:
+    - name: 用户名
+      placeholder: 请输入用户名
+      box: [967, 442, 400, 40]
+    - name: 密码
+      placeholder: 请输入密码
+      box: [967, 510, 400, 40]
+  field_style: 字号 13，圆角 4，白底。聚焦边框为 RGB(32,78,217)，失焦边框为 RGB(195,203,214)。
+  focus: 初始焦点在用户名。密码获得焦点时用户名恢复普通边框，从密码向后移动焦点时到达协议复选框。
+  agreement: 样本初始勾选，提供用户协议和用户数据处理协议。取消勾选后登录按钮禁用，重新勾选后恢复可用。
+  submit_box: [967, 591, 400, 50]
+  submit_style: 字号 16，圆角 4，可用背景为 RGB(32,78,217)，禁用背景为 RGB(221,221,221)。
+  validation: 勾选协议且两项为空时提交，留在登录页并提示请输入用户名。该样本未触发登录请求。
+  session: 已观察到旧会话返回登录页、正常登录进入管理框架及新会话复用。
+review_pending:
+  - 其他语言或协议配置下的布局，服务端登录失败、注销和精确失效时限。

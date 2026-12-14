@@ -1,0 +1,294 @@
+contracts:
+- id: API-NETWORK-OBJECTS-LIST
+  operation: read
+  request:
+    fields: {}
+  response:
+    status: 200
+    fields:
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true
+          items:
+            type: array
+            item_fields:
+              uuid:
+                type: string
+                maps_to: NetworkObject.uuid
+              name:
+                type: string
+                maps_to: NetworkObject.name
+              businessType:
+                type: string
+                maps_to: NetworkObject.category
+              description:
+                type: string
+                maps_to: NetworkObject.description
+              ipRanges:
+                type: array
+                maps_to: NetworkObject.ip_ranges
+              important:
+                type: string
+                maps_to: NetworkObject.importance
+              hasref:
+                type: boolean
+                maps_to: NetworkObject.is_referenced
+          itemLength:
+            type: integer
+            computed: true
+          itemsOffset:
+            type: integer
+            computed: true
+          totalPages:
+            type: integer
+            computed: true
+          pageNumber:
+            type: integer
+            computed: true
+          pageSize:
+            type: integer
+            computed: true
+      code:
+        type: integer
+        computed: true
+- id: API-SERVER-IDENTIFICATION-LIST
+  operation: read
+  request:
+    fields: {}
+  response:
+    status: 200
+    fields:
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true
+          itemLength:
+            type: integer
+            computed: true
+          itemsOffset:
+            type: integer
+            computed: true
+          totalPages:
+            type: integer
+            computed: true
+          pageNumber:
+            type: integer
+            computed: true
+          pageSize:
+            type: integer
+            computed: true
+      code:
+        type: integer
+        computed: true
+- id: API-OBJECT-ADD
+  operation: create
+  description: 新增地址，名称须唯一且地址范围非空
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: NetworkObject.name
+      description:
+        type: string
+        maps_to: NetworkObject.description
+      ip_ranges:
+        type: array
+        maps_to: NetworkObject.ip_ranges
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。
+- id: API-OBJECT-EDIT
+  operation: update
+  description: 以原名称定位地址，提交新名称和描述
+  request:
+    fields:
+      original_name:
+        type: string
+        maps_to: NetworkObject.name
+      name:
+        type: string
+        maps_to: NetworkObject.name
+      description:
+        type: string
+        maps_to: NetworkObject.description
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。
+- id: API-OBJECT-DELETE
+  operation: delete
+  description: 按名称删除一个未被引用的对象
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: NetworkObject.name
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。
+- id: API-OBJECT-BATCH
+  operation: delete
+  description: 一次确认删除所选的独立对象，逐条检查最终列表
+  request:
+    fields:
+      names:
+        type: array
+        maps_to: NetworkObject.name
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。
+- id: API-OBJECT-GROUP
+  operation: create
+  description: 创建至少含一名成员的地址组
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: NetworkObject.name
+      description:
+        type: string
+        maps_to: NetworkObject.description
+      members:
+        type: array
+        maps_to: NetworkObject.members
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。
+- id: API-OBJECT-GROUP-EDIT
+  operation: update
+  description: 编辑组描述和成员，检查新增成员的引用状态
+  request:
+    fields:
+      original_name:
+        type: string
+        maps_to: NetworkObject.name
+      description:
+        type: string
+        maps_to: NetworkObject.description
+      members:
+        type: array
+        maps_to: NetworkObject.members
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。
+- id: API-OBJECT-MOVE
+  operation: update
+  description: 变更所属组，原组不得因迁出最后成员而失去完整性
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: NetworkObject.name
+      groups:
+        type: array
+        maps_to: NetworkObject.groups
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。
+- id: API-OBJECT-DOMAIN
+  operation: create
+  description: 创建域名对象，按行收集域名
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: NetworkObject.name
+      domains:
+        type: array
+        maps_to: NetworkObject.domains
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。
+- id: API-OBJECT-DOMAIN-EDIT
+  operation: update
+  description: 按原名称定位并替换域名列表
+  request:
+    fields:
+      original_name:
+        type: string
+        maps_to: NetworkObject.name
+      name:
+        type: string
+        maps_to: NetworkObject.name
+      domains:
+        type: array
+        maps_to: NetworkObject.domains
+  response:
+    status:
+      observation: ui_only
+      reason: 以页面反馈和重新读取的对象状态验收，未取得传输状态。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 未核实重复请求的幂等键。
+  concurrency:
+    status: unobserved
+    reason: 未核实并发写入时的锁策略。

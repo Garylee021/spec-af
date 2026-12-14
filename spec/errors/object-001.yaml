@@ -1,0 +1,19 @@
+errors: []
+# 写入负例由页面验收执行。这里只记录已观察的页面反馈，供页面规约引用。
+ui_feedback:
+- action: 新增地址
+  condition: 提交的名称与已有测试对象同名
+  dialog_title: 提示
+  summary: 表单提交出错
+  detail: 已存在
+  after: 表单保持打开。取消后刷新列表，同名记录仍为一条。
+- action: 修改所属地址组
+  condition: 将源组最后一个成员迁出
+  dialog_title: 提示
+  summary: 表单提交出错
+  detail: 禁止将完整的网络对象类型修改为不完整
+  after: 显示失败反馈。此记录描述可见提示，批量子操作的内部事务结果待核实。
+- action: 查看地址行
+  condition: 对象被地址组引用
+  detail: 已被引用
+  after: 删除禁用。解除测试引用后删除恢复可用。

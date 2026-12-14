@@ -1,0 +1,48 @@
+{
+  "visibility": "regression",
+  "source_spec_digest": "6e7b9ced9b23737179398f8055e06428ad19e82a594f7575afdb64ceb4d6fe8c",
+  "binding_sha256": "1547ef11e80b54399dc266dea7584d7916a89f7f0e7da8baf13abcd162e6b72c",
+  "target_runners": [
+    "playwright-e2e",
+    "vitest-api"
+  ],
+  "executable_by_runner": {
+    "playwright-e2e": [
+      "STEP-1.1.1",
+      "STEP-1.1.1-negative-1",
+      "STEP-1.2.1",
+      "STEP-1.3.1",
+      "STEP-1.4.1",
+      "STEP-1.5.1",
+      "FRAMEWORK-VISUAL-FRAMEWORK-ROUTE-LOGIN-1440x900",
+      "FRAMEWORK-VISUAL-FRAMEWORK-ROUTE-MANAGEMENT-1440x900"
+    ],
+    "vitest-api": []
+  },
+  "cases": [
+    "STEP-1.1.1",
+    "STEP-1.2.1",
+    "STEP-1.3.1",
+    "STEP-1.4.1",
+    "STEP-1.5.1"
+  ],
+  "generated_files": {
+    "runner/runtime.ts": "03137c6a73fd19ff8aed04840696bbe2a0d01c44709b42e545b31add2d5e7d54",
+    "runner/visual_probe.js": "72b217c20fb74c719ae4ed95eac72fe3fbe4457a67d9f6dd4b795f0ecde42b1f",
+    "runner/heldout_lifecycle.ts": "964d94eaf287955de2b5aa82db1ababd82c87ba4a740fec49644b16db68c6ac0",
+    "runner/system_state_probe.ts": "cbbfe639e8e035020e3c1a8f9c29c6236b5460ac7dbc3f325a0762ca9a43c9d6",
+    "cases/STEP-1.1.1.json": "1a2852b53eaa7e11abd4a0c809026df73c7f304dfdd0c657285aa0e001e74618",
+    "e2e/STEP-1.1.1.spec.ts": "5feb49906399afcd9136cbcb87ade5cc8023fe90315b309941f10d6c85a83541",
+    "e2e/STEP-1.1.1-negative-1.spec.ts": "827b503083478e57b152beeff808d31c78fca36e8c89f32085b4ecdcf955bba3",
+    "cases/STEP-1.2.1.json": "981b15258127adf33cff449e7b3c804a9f295343bf30d50de5f5f5f99a0d83b7",
+    "e2e/STEP-1.2.1.spec.ts": "309a2a85691c0c0ce7b9e4845b022ef406ea49c91dc39c1e91a3b14e387a5602",
+    "cases/STEP-1.3.1.json": "a9cd217a6b8f7b94fdf219eac33ab51633454af02b6da4911c9f442d3fb91387",
+    "e2e/STEP-1.3.1.spec.ts": "8d0a3fb39f9480673c44e18f15c4cc14c98c5b7ab7f1a1ec14cbb2f3e1abdbdb",
+    "cases/STEP-1.4.1.json": "62d7d3774472e4e085dc475ee413036cd04192af74813d0f337045e6b0abcee1",
+    "e2e/STEP-1.4.1.spec.ts": "796b78d21d530ade4de3263bbda26f1cd7911126bc906296dc82453aa735c24e",
+    "cases/STEP-1.5.1.json": "c35eb7fa93c10e689c447b767dc98286f640f720580ab5696c6e79faf94f8f54",
+    "e2e/STEP-1.5.1.spec.ts": "456fa5f9aace62b8e78e5f25dc88b4425fa743afa9160caec2f2fda9ce819621",
+    "e2e/FRAMEWORK-VISUAL-FRAMEWORK-ROUTE-LOGIN-1440x900.spec.ts": "15fd23a654eeabe8c642599e71ed11929fdd0741a45512eca6a84194212ae12c",
+    "e2e/FRAMEWORK-VISUAL-FRAMEWORK-ROUTE-MANAGEMENT-1440x900.spec.ts": "e786e73009a12980070bc0b637ca1941243efc9398f7785b09ef970b9ef91e3e"
+  }
+}

@@ -1,0 +1,21 @@
+version: 1
+id: COMMON-COMPONENTS
+name: 组件状态
+status: partial
+scope: 登录控件、管理框架、网络对象表格与选择器、时间计划日期选择器及抽样表单。视口 1440 × 900，当前中文账号。
+sources:
+- architecture/frontend/login-baseline.yaml#sample
+- architecture/frontend/visual-baseline.yaml#shell_sample
+- architecture/frontend/common-interactions.yaml#forms
+- architecture/frontend/component-states.yaml#components
+rules:
+- 登录协议复选框影响提交按钮可用状态，输入框可观察聚焦、必填错误与修正状态。
+- 抽样按钮、下拉选项、表格行、分页和弹窗存在可观察的悬停、按下、选中、禁用或关闭状态，具体规则按组件明细引用。
+- 地址选择器支持左侧多选，过滤左侧选项时已选集合保留在右侧。
+- 日期选择器的 Escape 关闭面板并保留原值，选日期后更新表单草稿。
+- 刷新期间出现加载标记。网络受限时的策略表单失败提示关闭后保留父表单。
+pending:
+- 跨页面验证加载持续时间与失败、重试、空数据的区分。
+- 验证下拉键盘导航、标签页、抽屉、悬停提示及屏幕宽度变化。
+- 补齐权限差异、只读输入、完整禁用控件和其他日期字段的行为。
+- 补齐组件全量测量槽位。当前记录是覆盖性样本，不是完整主题快照。

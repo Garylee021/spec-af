@@ -1,0 +1,104 @@
+version: 1
+page_id: PAGE-OBJECT-001
+menu_id: NAV-OBJECT-001
+requirement_id: REQ-1
+anchors:
+  network-objects-name:
+    description: 网络对象列表的名称列
+  server-identification-tab:
+    description: 切换到服务器识别页签
+  identified-server-address:
+    description: 服务器识别列表的服务器地址列
+  object-search:
+    description: 网络对象关键字搜索框
+  object-empty:
+    description: 网络对象无匹配提示
+  object-add:
+    description: 新增对象类型菜单
+  object-address:
+    description: 新增地址入口
+  address-name:
+    description: 地址名称输入框
+  address-invalid:
+    description: 名称校验失败标记
+  address-cancel:
+    description: 取消地址草稿
+  object-reload:
+    description: 重新加载网络对象列表，等待完成，按本例名称查询。需要明细时重开对应对象。
+  object-submit:
+    description: 当前对象表单的确定按钮
+  object-confirm:
+    description: 当前删除确认框的确定按钮
+  object-dialog:
+    description: 当前对象编辑窗口
+  object-confirmation:
+    description: 当前删除确认框
+  object-conflict:
+    description: 当前表单提交错误的详情
+  object-referenced:
+    description: 当前测试成员行的删除禁用提示
+  object-edit-cancel:
+    description: 放弃当前草稿的取消按钮
+  object-delete-cancel:
+    description: 放弃当前删除的取消按钮
+  object-6:
+    description: 新增地址的入口及当前测试对象表单或选中行
+  object-6-result-1:
+    description: 名称和地址均匹配的新行
+  object-one-match:
+    description: 取消错误表单后按原名称查询的精确匹配条数
+  object-7:
+    description: 编辑地址的入口及当前测试对象表单或选中行
+  object-7-result-1:
+    description: 匹配新名称和新描述的记录
+  object-7-result-2:
+    description: 原名称精确匹配行
+  object-7-unchanged:
+    description: 取消编辑地址后复查，初始测试集合及字段与操作前一致的记录
+  object-8:
+    description: 单条删除的入口及当前测试对象表单或选中行
+  object-8-result-1:
+    description: 精确匹配被删除地址的行
+  object-9:
+    description: 批量删除的入口及当前测试对象表单或选中行
+  object-9-result-1:
+    description: 首条被删除地址
+  object-9-result-2:
+    description: 第二条被删除地址
+  object-9-unchanged:
+    description: 取消批量删除后复查，初始测试集合及字段与操作前一致的记录
+  object-10:
+    description: 新增地址组的入口及当前测试对象表单或选中行
+  object-10-result-1:
+    description: 含所选成员的测试组
+  object-11:
+    description: 编辑地址组的入口及当前测试对象表单或选中行
+  object-11-result-1:
+    description: 更新描述后的组记录
+  object-11-result-2:
+    description: 第二个成员的已引用状态
+  object-12:
+    description: 修改所属组的入口及当前测试对象表单或选中行
+  object-12-result-1:
+    description: 已选集合中的原组
+  object-12-result-2:
+    description: 已选集合中的目标组
+  object-13:
+    description: 新增域名对象的入口及当前测试对象表单或选中行
+  object-13-result-1:
+    description: 新域名对象行
+  object-13-unchanged:
+    description: 取消新增域名对象后复查，初始测试集合及字段与操作前一致的记录
+  object-14:
+    description: 编辑域名对象的入口及当前测试对象表单或选中行
+  object-14-result-1:
+    description: 重开后显示的域名内容
+  object-14-unchanged:
+    description: 取消编辑域名对象后复查，初始测试集合及字段与操作前一致的记录
+  object-15:
+    description: 删除域名对象的入口及当前测试对象表单或选中行
+  object-15-result-1:
+    description: 精确匹配删除名称的域名对象行
+  object-15-unchanged:
+    description: 取消删除域名对象后复查，初始测试集合及字段与操作前一致的记录
+document: pages/PAGE-OBJECT-001.md

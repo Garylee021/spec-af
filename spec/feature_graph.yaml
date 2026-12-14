@@ -1,0 +1,5806 @@
+version: 1
+system_id: Af8095
+nodes:
+- id: FEAT-AUTH
+  name: 登录鉴权
+  kind: auth
+  menu_path: 登录
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+- id: FEAT-BACKEND-CORE
+  name: 后端公共骨架
+  kind: backend_core
+  menu_path: 后端框架
+  children: []
+  depends_on: []
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    conventions: architecture/backend/conventions.yaml
+    common_persistence: architecture/backend/common_persistence.yaml
+    toolchain_skeleton: architecture/backend/toolchain_skeleton.yaml
+- id: FEAT-NAV-NETWORK
+  name: 网络
+  kind: domain
+  menu_path: 网络
+  children:
+  - FEAT-NAV-NETWORK-001
+  - FEAT-NAV-NETWORK-002
+  - FEAT-NAV-NETWORK-003
+  - FEAT-NAV-NETWORK-014
+  - FEAT-NAV-NETWORK-015
+  - FEAT-NAV-NETWORK-019
+  - FEAT-NAV-NETWORK-021
+  - FEAT-NAV-NETWORK-022
+  - FEAT-NAV-NETWORK-023
+  - FEAT-STATIC-9F62D60DD575
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-NETWORK
+- id: FEAT-NAV-NETWORK-001
+  name: 接口
+  kind: leaf
+  menu_path: 网络 > 接口
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-001
+    id_prefix: N0
+    entities: entities/network-001.yaml
+    contracts: contracts/network-001.yaml
+    errors: errors/network-001.yaml
+    states: states/network-001.yaml
+    pages: pages/PAGE-NETWORK-001.yaml
+    requirements: requirements/REQ-network-001.yaml
+  source_menu_id: NAV-NETWORK-001
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-002
+  name: 区域
+  kind: leaf
+  menu_path: 网络 > 区域
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-002
+    id_prefix: NETWORK002
+    entities: entities/network-002.yaml
+    contracts: contracts/network-002.yaml
+    errors: errors/network-002.yaml
+    states: states/network-002.yaml
+    pages: pages/PAGE-NETWORK-002.yaml
+    requirements: requirements/REQ-network-002.yaml
+  source_menu_id: NAV-NETWORK-002
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-003
+  name: 路由
+  kind: module
+  menu_path: 网络 > 路由
+  children:
+  - FEAT-NAV-NETWORK-004
+  - FEAT-NAV-NETWORK-005
+  - FEAT-NAV-NETWORK-006
+  - FEAT-NAV-NETWORK-007
+  - FEAT-NAV-NETWORK-008
+  - FEAT-NAV-NETWORK-009
+  - FEAT-NAV-NETWORK-010
+  - FEAT-NAV-NETWORK-011
+  - FEAT-NAV-NETWORK-012
+  - FEAT-NAV-NETWORK-013
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-NETWORK-003
+- id: FEAT-NAV-NETWORK-004
+  name: 静态路由
+  kind: leaf
+  menu_path: 网络 > 路由 > 静态路由
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-004
+    id_prefix: NETWORK004
+    entities: entities/network-004.yaml
+    contracts: contracts/network-004.yaml
+    errors: errors/network-004.yaml
+    states: states/network-004.yaml
+    pages: pages/PAGE-NETWORK-004.yaml
+    requirements: requirements/REQ-network-004.yaml
+  source_menu_id: NAV-NETWORK-004
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-005
+  name: 策略路由
+  kind: leaf
+  menu_path: 网络 > 路由 > 策略路由
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-005
+    id_prefix: NETWORK005
+    entities: entities/network-005.yaml
+    contracts: contracts/network-005.yaml
+    errors: errors/network-005.yaml
+    states: states/network-005.yaml
+    pages: pages/PAGE-NETWORK-005.yaml
+    requirements: requirements/REQ-network-005.yaml
+  source_menu_id: NAV-NETWORK-005
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-006
+  name: 多播路由
+  kind: leaf
+  menu_path: 网络 > 路由 > 多播路由
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-006
+    id_prefix: NETWORK006
+    entities: entities/network-006.yaml
+    contracts: contracts/network-006.yaml
+    errors: errors/network-006.yaml
+    states: states/network-006.yaml
+    pages: pages/PAGE-NETWORK-006.yaml
+    requirements: requirements/REQ-network-006.yaml
+  source_menu_id: NAV-NETWORK-006
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-007
+  name: OSPF
+  kind: leaf
+  menu_path: 网络 > 路由 > OSPF
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-007
+    id_prefix: NETWORK007
+    entities: entities/network-007.yaml
+    contracts: contracts/network-007.yaml
+    errors: errors/network-007.yaml
+    states: states/network-007.yaml
+    pages: pages/PAGE-NETWORK-007.yaml
+    requirements: requirements/REQ-network-007.yaml
+  source_menu_id: NAV-NETWORK-007
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-008
+  name: RIP
+  kind: leaf
+  menu_path: 网络 > 路由 > RIP
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-008
+    id_prefix: NETWORK008
+    entities: entities/network-008.yaml
+    contracts: contracts/network-008.yaml
+    errors: errors/network-008.yaml
+    states: states/network-008.yaml
+    pages: pages/PAGE-NETWORK-008.yaml
+    requirements: requirements/REQ-network-008.yaml
+  source_menu_id: NAV-NETWORK-008
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-009
+  name: BGP
+  kind: leaf
+  menu_path: 网络 > 路由 > BGP
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-009
+    id_prefix: NETWORK009
+    entities: entities/network-009.yaml
+    contracts: contracts/network-009.yaml
+    errors: errors/network-009.yaml
+    states: states/network-009.yaml
+    pages: pages/PAGE-NETWORK-009.yaml
+    requirements: requirements/REQ-network-009.yaml
+  source_menu_id: NAV-NETWORK-009
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-010
+  name: 查看路由
+  kind: leaf
+  menu_path: 网络 > 路由 > 查看路由
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-010
+    id_prefix: NETWORK010
+    entities: entities/network-010.yaml
+    contracts: contracts/network-010.yaml
+    errors: errors/network-010.yaml
+    states: states/network-010.yaml
+    pages: pages/PAGE-NETWORK-010.yaml
+    requirements: requirements/REQ-network-010.yaml
+  source_menu_id: NAV-NETWORK-010
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-011
+  name: 路由测试
+  kind: leaf
+  menu_path: 网络 > 路由 > 路由测试
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-011
+    id_prefix: NETWORK011
+    entities: entities/network-011.yaml
+    contracts: contracts/network-011.yaml
+    errors: errors/network-011.yaml
+    states: states/network-011.yaml
+    pages: pages/PAGE-NETWORK-011.yaml
+    requirements: requirements/REQ-network-011.yaml
+  source_menu_id: NAV-NETWORK-011
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-012
+  name: 访问列表
+  kind: leaf
+  menu_path: 网络 > 路由 > 访问列表
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-012
+    id_prefix: NETWORK012
+    entities: entities/network-012.yaml
+    contracts: contracts/network-012.yaml
+    errors: errors/network-012.yaml
+    states: states/network-012.yaml
+    pages: pages/PAGE-NETWORK-012.yaml
+    requirements: requirements/REQ-network-012.yaml
+  source_menu_id: NAV-NETWORK-012
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-013
+  name: 路由映射
+  kind: leaf
+  menu_path: 网络 > 路由 > 路由映射
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-013
+    id_prefix: NETWORK013
+    entities: entities/network-013.yaml
+    contracts: contracts/network-013.yaml
+    errors: errors/network-013.yaml
+    states: states/network-013.yaml
+    pages: pages/PAGE-NETWORK-013.yaml
+    requirements: requirements/REQ-network-013.yaml
+  source_menu_id: NAV-NETWORK-013
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-014
+  name: 虚拟网线
+  kind: leaf
+  menu_path: 网络 > 虚拟网线
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-014
+    id_prefix: NETWORK014
+    entities: entities/network-014.yaml
+    contracts: contracts/network-014.yaml
+    errors: errors/network-014.yaml
+    states: states/network-014.yaml
+    pages: pages/PAGE-NETWORK-014.yaml
+    requirements: requirements/REQ-network-014.yaml
+  source_menu_id: NAV-NETWORK-014
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-015
+  name: DNS
+  kind: module
+  menu_path: 网络 > DNS
+  children:
+  - FEAT-NAV-NETWORK-016
+  - FEAT-NAV-NETWORK-017
+  - FEAT-NAV-NETWORK-018
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-NETWORK-015
+- id: FEAT-NAV-NETWORK-016
+  name: DNS配置
+  kind: leaf
+  menu_path: 网络 > DNS > DNS配置
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-016
+    id_prefix: NETWORK016
+    entities: entities/network-016.yaml
+    contracts: contracts/network-016.yaml
+    errors: errors/network-016.yaml
+    states: states/network-016.yaml
+    pages: pages/PAGE-NETWORK-016.yaml
+    requirements: requirements/REQ-network-016.yaml
+  source_menu_id: NAV-NETWORK-016
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-017
+  name: DNS透明代理
+  kind: leaf
+  menu_path: 网络 > DNS > DNS透明代理
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-017
+    id_prefix: NETWORK017
+    entities: entities/network-017.yaml
+    contracts: contracts/network-017.yaml
+    errors: errors/network-017.yaml
+    states: states/network-017.yaml
+    pages: pages/PAGE-NETWORK-017.yaml
+    requirements: requirements/REQ-network-017.yaml
+  source_menu_id: NAV-NETWORK-017
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-018
+  name: DDNS
+  kind: leaf
+  menu_path: 网络 > DNS > DDNS
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-018
+    id_prefix: NETWORK018
+    entities: entities/network-018.yaml
+    contracts: contracts/network-018.yaml
+    errors: errors/network-018.yaml
+    states: states/network-018.yaml
+    pages: pages/PAGE-NETWORK-018.yaml
+    requirements: requirements/REQ-network-018.yaml
+  source_menu_id: NAV-NETWORK-018
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-019
+  name: DHCP
+  kind: module
+  menu_path: 网络 > DHCP
+  children:
+  - FEAT-NAV-NETWORK-020
+  - FEAT-STATIC-70AF2CD4B754
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-NETWORK-019
+- id: FEAT-NAV-NETWORK-020
+  name: DHCP配置
+  kind: leaf
+  menu_path: 网络 > DHCP > DHCP配置
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-020
+    id_prefix: NETWORK020
+    entities: entities/network-020.yaml
+    contracts: contracts/network-020.yaml
+    errors: errors/network-020.yaml
+    states: states/network-020.yaml
+    pages: pages/PAGE-NETWORK-020.yaml
+    requirements: requirements/REQ-network-020.yaml
+  source_menu_id: NAV-NETWORK-020
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-021
+  name: ARP
+  kind: leaf
+  menu_path: 网络 > ARP
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-021
+    id_prefix: NETWORK021
+    entities: entities/network-021.yaml
+    contracts: contracts/network-021.yaml
+    errors: errors/network-021.yaml
+    states: states/network-021.yaml
+    pages: pages/PAGE-NETWORK-021.yaml
+    requirements: requirements/REQ-network-021.yaml
+  source_menu_id: NAV-NETWORK-021
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-022
+  name: 高级网络
+  kind: leaf
+  menu_path: 网络 > 高级网络
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-022
+    id_prefix: NETWORK022
+    entities: entities/network-022.yaml
+    contracts: contracts/network-022.yaml
+    errors: errors/network-022.yaml
+    states: states/network-022.yaml
+    pages: pages/PAGE-NETWORK-022.yaml
+    requirements: requirements/REQ-network-022.yaml
+  source_menu_id: NAV-NETWORK-022
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-023
+  name: SSLVPN
+  kind: module
+  menu_path: 网络 > SSLVPN
+  children:
+  - FEAT-NAV-NETWORK-024
+  - FEAT-NAV-NETWORK-025
+  - FEAT-NAV-NETWORK-026
+  - FEAT-NAV-NETWORK-027
+  - FEAT-NAV-NETWORK-028
+  - FEAT-NAV-NETWORK-029
+  - FEAT-NAV-NETWORK-030
+  - FEAT-NAV-NETWORK-031
+  - FEAT-NAV-NETWORK-032
+  - FEAT-NAV-NETWORK-033
+  - FEAT-NAV-NETWORK-034
+  - FEAT-NAV-NETWORK-035
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-NETWORK-023
+- id: FEAT-NAV-NETWORK-024
+  name: 在线用户
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 在线用户
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-024
+    id_prefix: NETWORK024
+    entities: entities/network-024.yaml
+    contracts: contracts/network-024.yaml
+    errors: errors/network-024.yaml
+    states: states/network-024.yaml
+    pages: pages/PAGE-NETWORK-024.yaml
+    requirements: requirements/REQ-network-024.yaml
+  source_menu_id: NAV-NETWORK-024
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-025
+  name: 部署模式
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 部署模式
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-025
+    id_prefix: NETWORK025
+    entities: entities/network-025.yaml
+    contracts: contracts/network-025.yaml
+    errors: errors/network-025.yaml
+    states: states/network-025.yaml
+    pages: pages/PAGE-NETWORK-025.yaml
+    requirements: requirements/REQ-network-025.yaml
+  source_menu_id: NAV-NETWORK-025
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-026
+  name: 用户管理
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 用户管理
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-026
+    id_prefix: NETWORK026
+    entities: entities/network-026.yaml
+    contracts: contracts/network-026.yaml
+    errors: errors/network-026.yaml
+    states: states/network-026.yaml
+    pages: pages/PAGE-NETWORK-026.yaml
+    requirements: requirements/REQ-network-026.yaml
+  source_menu_id: NAV-NETWORK-026
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-027
+  name: 资源管理
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 资源管理
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-027
+    id_prefix: NETWORK027
+    entities: entities/network-027.yaml
+    contracts: contracts/network-027.yaml
+    errors: errors/network-027.yaml
+    states: states/network-027.yaml
+    pages: pages/PAGE-NETWORK-027.yaml
+    requirements: requirements/REQ-network-027.yaml
+  source_menu_id: NAV-NETWORK-027
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-028
+  name: 角色授权
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 角色授权
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-028
+    id_prefix: NETWORK028
+    entities: entities/network-028.yaml
+    contracts: contracts/network-028.yaml
+    errors: errors/network-028.yaml
+    states: states/network-028.yaml
+    pages: pages/PAGE-NETWORK-028.yaml
+    requirements: requirements/REQ-network-028.yaml
+  source_menu_id: NAV-NETWORK-028
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-029
+  name: 接入选项
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 接入选项
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-029
+    id_prefix: NETWORK029
+    entities: entities/network-029.yaml
+    contracts: contracts/network-029.yaml
+    errors: errors/network-029.yaml
+    states: states/network-029.yaml
+    pages: pages/PAGE-NETWORK-029.yaml
+    requirements: requirements/REQ-network-029.yaml
+  source_menu_id: NAV-NETWORK-029
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-030
+  name: 虚拟IP池
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 虚拟IP池
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-030
+    id_prefix: NETWORK030
+    entities: entities/network-030.yaml
+    contracts: contracts/network-030.yaml
+    errors: errors/network-030.yaml
+    states: states/network-030.yaml
+    pages: pages/PAGE-NETWORK-030.yaml
+    requirements: requirements/REQ-network-030.yaml
+  source_menu_id: NAV-NETWORK-030
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-031
+  name: 登录管理
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 登录管理
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-031
+    id_prefix: NETWORK031
+    entities: entities/network-031.yaml
+    contracts: contracts/network-031.yaml
+    errors: errors/network-031.yaml
+    states: states/network-031.yaml
+    pages: pages/PAGE-NETWORK-031.yaml
+    requirements: requirements/REQ-network-031.yaml
+  source_menu_id: NAV-NETWORK-031
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-032
+  name: 认证设置
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 认证设置
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-032
+    id_prefix: NETWORK032
+    entities: entities/network-032.yaml
+    contracts: contracts/network-032.yaml
+    errors: errors/network-032.yaml
+    states: states/network-032.yaml
+    pages: pages/PAGE-NETWORK-032.yaml
+    requirements: requirements/REQ-network-032.yaml
+  source_menu_id: NAV-NETWORK-032
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-033
+  name: 设备证书
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 设备证书
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-033
+    id_prefix: NETWORK033
+    entities: entities/network-033.yaml
+    contracts: contracts/network-033.yaml
+    errors: errors/network-033.yaml
+    states: states/network-033.yaml
+    pages: pages/PAGE-NETWORK-033.yaml
+    requirements: requirements/REQ-network-033.yaml
+  source_menu_id: NAV-NETWORK-033
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-034
+  name: 资源服务选项
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 资源服务选项
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-034
+    id_prefix: NETWORK034
+    entities: entities/network-034.yaml
+    contracts: contracts/network-034.yaml
+    errors: errors/network-034.yaml
+    states: states/network-034.yaml
+    pages: pages/PAGE-NETWORK-034.yaml
+    requirements: requirements/REQ-network-034.yaml
+  source_menu_id: NAV-NETWORK-034
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-NETWORK-035
+  name: 内网域名解析
+  kind: leaf
+  menu_path: 网络 > SSLVPN > 内网域名解析
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: network-035
+    id_prefix: NETWORK035
+    entities: entities/network-035.yaml
+    contracts: contracts/network-035.yaml
+    errors: errors/network-035.yaml
+    states: states/network-035.yaml
+    pages: pages/PAGE-NETWORK-035.yaml
+    requirements: requirements/REQ-network-035.yaml
+  source_menu_id: NAV-NETWORK-035
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT
+  name: 对象
+  kind: domain
+  menu_path: 对象
+  children:
+  - FEAT-NAV-OBJECT-001
+  - FEAT-NAV-OBJECT-002
+  - FEAT-NAV-OBJECT-003
+  - FEAT-NAV-OBJECT-004
+  - FEAT-NAV-OBJECT-009
+  - FEAT-NAV-OBJECT-012
+  - FEAT-NAV-OBJECT-016
+  - FEAT-NAV-OBJECT-017
+  - FEAT-STATIC-ABCC9F776DF9
+  - FEAT-STATIC-7F2FA46952F1
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: in_progress
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-OBJECT
+- id: FEAT-NAV-OBJECT-001
+  name: 网络对象
+  kind: leaf
+  menu_path: 对象 > 网络对象
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: reversed
+  owner: Gary
+  in_scope: true
+  bindings:
+    module_id: object-001
+    id_prefix: O0
+    entities: entities/object-001.yaml
+    contracts: contracts/object-001.yaml
+    errors: errors/object-001.yaml
+    states: states/object-001.yaml
+    pages: pages/PAGE-OBJECT-001.yaml
+    requirements: requirements/REQ-object-001.yaml
+  source_menu_id: NAV-OBJECT-001
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+  business_importance: core
+  access_mode: read_write
+  business_actions:
+  - id: ACT-LIST
+    name: 网络对象列表
+    importance: core
+    steps:
+    - STEP-1.1.1
+    evidence_types:
+    - observed
+  - id: ACT-SERVER
+    name: 服务器识别空列表
+    importance: important
+    steps:
+    - STEP-1.2.1
+    evidence_types:
+    - observed
+  - id: ACT-SEARCH
+    name: 清空搜索
+    importance: core
+    steps:
+    - STEP-1.3.1
+    evidence_types:
+    - observed
+  - id: ACT-REQUIRED
+    name: 名称必填校验
+    importance: important
+    steps:
+    - STEP-1.4.1
+    evidence_types:
+    - observed
+  - id: ACT-CANCEL
+    name: 取消草稿
+    importance: important
+    steps:
+    - STEP-1.5.1
+    evidence_types:
+    - observed
+  - id: ACT-ADD
+    name: 新增地址及重名拒绝
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-a04525aa958cfe4e
+    - ROW-63776949b30e561f
+    steps:
+    - STEP-1.6.1
+  - id: ACT-EDIT
+    name: 编辑地址
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-08a5f8073b36700c
+    steps:
+    - STEP-1.7.1
+  - id: ACT-DELETE
+    name: 单条删除
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-e7ef10f0612096f0
+    steps:
+    - STEP-1.8.1
+  - id: ACT-BATCH
+    name: 批量删除
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-fcbce7b89e0e3b2f
+    steps:
+    - STEP-1.9.1
+  - id: ACT-GROUP
+    name: 地址组维护与引用限制
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-4c2c121c5e946375
+    - ROW-46604f50e73d52cd
+    steps:
+    - STEP-1.10.1
+    - STEP-1.11.1
+  - id: ACT-MOVE
+    name: 成员迁移与最后成员限制
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-92bb1d6701c2ff2e
+    steps:
+    - STEP-1.12.1
+  - id: ACT-DOMAIN
+    name: 域名对象维护
+    importance: core
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-d146066689143323
+    steps:
+    - STEP-1.13.1
+    - STEP-1.14.1
+    - STEP-1.15.1
+- id: FEAT-NAV-OBJECT-002
+  name: 链路检测
+  kind: leaf
+  menu_path: 对象 > 链路检测
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-002
+    id_prefix: OBJECT002
+    entities: entities/object-002.yaml
+    contracts: contracts/object-002.yaml
+    errors: errors/object-002.yaml
+    states: states/object-002.yaml
+    pages: pages/PAGE-OBJECT-002.yaml
+    requirements: requirements/REQ-object-002.yaml
+  source_menu_id: NAV-OBJECT-002
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-003
+  name: 服务
+  kind: leaf
+  menu_path: 对象 > 服务
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-003
+    id_prefix: OBJECT003
+    entities: entities/object-003.yaml
+    contracts: contracts/object-003.yaml
+    errors: errors/object-003.yaml
+    states: states/object-003.yaml
+    pages: pages/PAGE-OBJECT-003.yaml
+    requirements: requirements/REQ-object-003.yaml
+  source_menu_id: NAV-OBJECT-003
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-004
+  name: 安全策略模板
+  kind: module
+  menu_path: 对象 > 安全策略模板
+  children:
+  - FEAT-NAV-OBJECT-005
+  - FEAT-NAV-OBJECT-006
+  - FEAT-NAV-OBJECT-007
+  - FEAT-NAV-OBJECT-008
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-OBJECT-004
+- id: FEAT-NAV-OBJECT-005
+  name: 漏洞攻击防护
+  kind: leaf
+  menu_path: 对象 > 安全策略模板 > 漏洞攻击防护
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-005
+    id_prefix: OBJECT005
+    entities: entities/object-005.yaml
+    contracts: contracts/object-005.yaml
+    errors: errors/object-005.yaml
+    states: states/object-005.yaml
+    pages: pages/PAGE-OBJECT-005.yaml
+    requirements: requirements/REQ-object-005.yaml
+  source_menu_id: NAV-OBJECT-005
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-006
+  name: WEB应用防护
+  kind: leaf
+  menu_path: 对象 > 安全策略模板 > WEB应用防护
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-006
+    id_prefix: OBJECT006
+    entities: entities/object-006.yaml
+    contracts: contracts/object-006.yaml
+    errors: errors/object-006.yaml
+    states: states/object-006.yaml
+    pages: pages/PAGE-OBJECT-006.yaml
+    requirements: requirements/REQ-object-006.yaml
+  source_menu_id: NAV-OBJECT-006
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-007
+  name: 僵尸网络
+  kind: leaf
+  menu_path: 对象 > 安全策略模板 > 僵尸网络
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-007
+    id_prefix: OBJECT007
+    entities: entities/object-007.yaml
+    contracts: contracts/object-007.yaml
+    errors: errors/object-007.yaml
+    states: states/object-007.yaml
+    pages: pages/PAGE-OBJECT-007.yaml
+    requirements: requirements/REQ-object-007.yaml
+  source_menu_id: NAV-OBJECT-007
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-008
+  name: 内容安全
+  kind: leaf
+  menu_path: 对象 > 安全策略模板 > 内容安全
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-008
+    id_prefix: OBJECT008
+    entities: entities/object-008.yaml
+    contracts: contracts/object-008.yaml
+    errors: errors/object-008.yaml
+    states: states/object-008.yaml
+    pages: pages/PAGE-OBJECT-008.yaml
+    requirements: requirements/REQ-object-008.yaml
+  source_menu_id: NAV-OBJECT-008
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-009
+  name: 安全防护规则库
+  kind: module
+  menu_path: 对象 > 安全防护规则库
+  children:
+  - FEAT-NAV-OBJECT-010
+  - FEAT-NAV-OBJECT-011
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-OBJECT-009
+- id: FEAT-NAV-OBJECT-010
+  name: 安全规则库
+  kind: leaf
+  menu_path: 对象 > 安全防护规则库 > 安全规则库
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-010
+    id_prefix: OBJECT010
+    entities: entities/object-010.yaml
+    contracts: contracts/object-010.yaml
+    errors: errors/object-010.yaml
+    states: states/object-010.yaml
+    pages: pages/PAGE-OBJECT-010.yaml
+    requirements: requirements/REQ-object-010.yaml
+  source_menu_id: NAV-OBJECT-010
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-011
+  name: 自定义规则库
+  kind: leaf
+  menu_path: 对象 > 安全防护规则库 > 自定义规则库
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-011
+    id_prefix: OBJECT011
+    entities: entities/object-011.yaml
+    contracts: contracts/object-011.yaml
+    errors: errors/object-011.yaml
+    states: states/object-011.yaml
+    pages: pages/PAGE-OBJECT-011.yaml
+    requirements: requirements/REQ-object-011.yaml
+  source_menu_id: NAV-OBJECT-011
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-012
+  name: 内容识别库
+  kind: module
+  menu_path: 对象 > 内容识别库
+  children:
+  - FEAT-NAV-OBJECT-013
+  - FEAT-NAV-OBJECT-014
+  - FEAT-NAV-OBJECT-015
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-OBJECT-012
+- id: FEAT-NAV-OBJECT-013
+  name: 应用识别库
+  kind: leaf
+  menu_path: 对象 > 内容识别库 > 应用识别库
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-013
+    id_prefix: OBJECT013
+    entities: entities/object-013.yaml
+    contracts: contracts/object-013.yaml
+    errors: errors/object-013.yaml
+    states: states/object-013.yaml
+    pages: pages/PAGE-OBJECT-013.yaml
+    requirements: requirements/REQ-object-013.yaml
+  source_menu_id: NAV-OBJECT-013
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-014
+  name: URL分类库
+  kind: leaf
+  menu_path: 对象 > 内容识别库 > URL分类库
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-014
+    id_prefix: OBJECT014
+    entities: entities/object-014.yaml
+    contracts: contracts/object-014.yaml
+    errors: errors/object-014.yaml
+    states: states/object-014.yaml
+    pages: pages/PAGE-OBJECT-014.yaml
+    requirements: requirements/REQ-object-014.yaml
+  source_menu_id: NAV-OBJECT-014
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-015
+  name: 文件类型组
+  kind: leaf
+  menu_path: 对象 > 内容识别库 > 文件类型组
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-015
+    id_prefix: OBJECT015
+    entities: entities/object-015.yaml
+    contracts: contracts/object-015.yaml
+    errors: errors/object-015.yaml
+    states: states/object-015.yaml
+    pages: pages/PAGE-OBJECT-015.yaml
+    requirements: requirements/REQ-object-015.yaml
+  source_menu_id: NAV-OBJECT-015
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-016
+  name: IP地址库
+  kind: leaf
+  menu_path: 对象 > IP地址库
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: object-016
+    id_prefix: OBJECT016
+    entities: entities/object-016.yaml
+    contracts: contracts/object-016.yaml
+    errors: errors/object-016.yaml
+    states: states/object-016.yaml
+    pages: pages/PAGE-OBJECT-016.yaml
+    requirements: requirements/REQ-object-016.yaml
+  source_menu_id: NAV-OBJECT-016
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-OBJECT-017
+  name: 时间计划
+  kind: leaf
+  menu_path: 对象 > 时间计划
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: reversed
+  owner: Codex
+  in_scope: true
+  bindings:
+    module_id: object-017
+    id_prefix: OBJECT017
+    entities: entities/object-017.yaml
+    contracts: contracts/object-017.yaml
+    errors: errors/object-017.yaml
+    states: states/object-017.yaml
+    pages: pages/PAGE-OBJECT-017.yaml
+    requirements: requirements/REQ-object-017.yaml
+  source_menu_id: NAV-OBJECT-017
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+  business_importance: core
+  access_mode: read_write
+  business_actions:
+  - id: ACT-TIME-PLAN-LIST
+    name: 单次与循环计划列表
+    importance: core
+    steps:
+    - STEP-17.1
+    evidence_types:
+    - observed
+    evidence_rows:
+    - ROW-3eb91272b9d64c25
+  - id: ACT-TIME-PLAN-CREATE-DELETE-SINGLE
+    name: 新增、读回及删除单次计划
+    importance: core
+    steps:
+    - STEP-17.2
+    - STEP-17.3
+    evidence_types:
+    - observed
+    evidence_rows:
+    - ROW-dd86f3abd3c87298
+    - ROW-1d53ae7210027fff
+    - ROW-5ab9ae9a6f881aa8
+  - id: ACT-TIME-PLAN-CANCEL
+    name: 取消新增草稿
+    importance: important
+    steps:
+    - STEP-17.4
+    evidence_types:
+    - observed
+    evidence_rows:
+    - ROW-1d53ae7210027fff
+    - ROW-bbcce739cba7176a
+  - id: ACT-TIME-PLAN-RECURRING-CRUD
+    name: 新增、读回及删除循环计划
+    importance: core
+    steps:
+    - STEP-17.5
+    - STEP-17.6
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-4a43621f5022ec4d
+    - ROW-bbcce739cba7176a
+    - ROW-37571edeb1e55656
+  - id: ACT-TIME-PLAN-EDIT
+    name: 循环计划编辑与取消编辑
+    importance: important
+    steps:
+    - STEP-17.7
+    - STEP-17.8
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-43bf6abfa7ca69c1
+    - ROW-6aec6ccd6eaa2a5e
+  - id: ACT-TIME-PLAN-REFERENCE
+    name: 被引用计划的删除保护
+    importance: important
+    steps:
+    - STEP-17.9
+    - STEP-17.10
+    evidence_types:
+    - observed
+    - static_confirmed
+    evidence_rows:
+    - ROW-510e28621754f2c3
+    - ROW-8685f992655475b4
+- id: FEAT-NAV-POLICY
+  name: 策略
+  kind: domain
+  menu_path: 策略
+  children:
+  - FEAT-NAV-POLICY-001
+  - FEAT-NAV-POLICY-006
+  - FEAT-NAV-POLICY-007
+  - FEAT-NAV-POLICY-010
+  - FEAT-NAV-POLICY-011
+  - FEAT-NAV-POLICY-014
+  - FEAT-NAV-POLICY-023
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: in_progress
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-POLICY
+- id: FEAT-NAV-POLICY-001
+  name: 访问控制
+  kind: module
+  menu_path: 策略 > 访问控制
+  children:
+  - FEAT-NAV-POLICY-002
+  - FEAT-NAV-POLICY-003
+  - FEAT-NAV-POLICY-004
+  - FEAT-NAV-POLICY-005
+  - FEAT-STATIC-C8F11A5E1029
+  - FEAT-STATIC-0075AFF1F576
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: in_progress
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-POLICY-001
+- id: FEAT-NAV-POLICY-002
+  name: 应用控制策略
+  kind: leaf
+  menu_path: 策略 > 访问控制 > 应用控制策略
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: claimed
+  owner: Codex
+  in_scope: true
+  bindings:
+    module_id: policy-002
+    id_prefix: P0
+    entities: entities/policy-002.yaml
+    contracts: contracts/policy-002.yaml
+    errors: errors/policy-002.yaml
+    states: states/policy-002.yaml
+    pages: pages/PAGE-POLICY-002.yaml
+    requirements: requirements/REQ-policy-002.yaml
+  source_menu_id: NAV-POLICY-002
+  fidelity_tier: L1
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+  business_actions:
+  - id: ACT-POLICY-LIST
+    name: 查看和筛选应用控制策略列表
+    importance: core
+    evidence_types:
+    - observed
+    - api_observed
+    evidence_rows:
+    - ROW-8e082a4e81d662a3
+    steps:
+    - STEP-2002.1.1
+  - id: ACT-POLICY-DRAFT
+    name: 打开和取消策略草稿
+    importance: important
+    evidence_types:
+    - observed
+    - api_observed
+    evidence_rows:
+    - ROW-7041b7036dd5e6bd
+    steps:
+    - STEP-2002.2.1
+  - id: ACT-POLICY-CREATE
+    name: 新增禁用策略并读回网络对象、时间计划关联
+    importance: core
+    evidence_types:
+    - observed
+    - api_observed
+    evidence_rows:
+    - ROW-beab471ce3a1c802
+    steps:
+    - STEP-2002.3.1
+  - id: ACT-POLICY-EDIT
+    name: 编辑策略并读回变更
+    importance: core
+    evidence_types:
+    - observed
+    - api_observed
+    evidence_rows:
+    - ROW-255f999c8a5f7eaf
+    steps:
+    - STEP-2002.4.1
+  - id: ACT-POLICY-SWITCH
+    name: 启用与禁用策略
+    importance: core
+    evidence_types:
+    - observed
+    - api_observed
+    evidence_rows:
+    - ROW-a436a73849761ff4
+    steps:
+    - STEP-2002.5.1
+  - id: ACT-POLICY-DELETE
+    name: 确认或取消删除策略并核对引用释放
+    importance: core
+    evidence_types:
+    - observed
+    - api_observed
+    evidence_rows:
+    - ROW-f14c339f06cdfaa8
+    steps:
+    - STEP-2002.6.1
+  - id: ACT-POLICY-MOVE
+    name: 调整策略位置
+    importance: important
+    evidence_types:
+    - observed
+    - api_observed
+    evidence_rows:
+    - ROW-e452ced38db77a4b
+    steps:
+    - STEP-2002.7.1
+  - id: ACT-POLICY-SIMULATE
+    name: 模拟策略匹配
+    importance: optional
+    evidence_types:
+    - observed
+    gap: 已观察入口，本轮未执行。
+- id: FEAT-NAV-POLICY-003
+  name: 地域访问控制
+  kind: leaf
+  menu_path: 策略 > 访问控制 > 地域访问控制
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-003
+    id_prefix: POLICY003
+    entities: entities/policy-003.yaml
+    contracts: contracts/policy-003.yaml
+    errors: errors/policy-003.yaml
+    states: states/policy-003.yaml
+    pages: pages/PAGE-POLICY-003.yaml
+    requirements: requirements/REQ-policy-003.yaml
+  source_menu_id: NAV-POLICY-003
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-004
+  name: 本机访问控制
+  kind: leaf
+  menu_path: 策略 > 访问控制 > 本机访问控制
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-004
+    id_prefix: POLICY004
+    entities: entities/policy-004.yaml
+    contracts: contracts/policy-004.yaml
+    errors: errors/policy-004.yaml
+    states: states/policy-004.yaml
+    pages: pages/PAGE-POLICY-004.yaml
+    requirements: requirements/REQ-policy-004.yaml
+  source_menu_id: NAV-POLICY-004
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-005
+  name: 连接数控制
+  kind: leaf
+  menu_path: 策略 > 访问控制 > 连接数控制
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-005
+    id_prefix: POLICY005
+    entities: entities/policy-005.yaml
+    contracts: contracts/policy-005.yaml
+    errors: errors/policy-005.yaml
+    states: states/policy-005.yaml
+    pages: pages/PAGE-POLICY-005.yaml
+    requirements: requirements/REQ-policy-005.yaml
+  source_menu_id: NAV-POLICY-005
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-006
+  name: 地址转换
+  kind: leaf
+  menu_path: 策略 > 地址转换
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-006
+    id_prefix: POLICY006
+    entities: entities/policy-006.yaml
+    contracts: contracts/policy-006.yaml
+    errors: errors/policy-006.yaml
+    states: states/policy-006.yaml
+    pages: pages/PAGE-POLICY-006.yaml
+    requirements: requirements/REQ-policy-006.yaml
+  source_menu_id: NAV-POLICY-006
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-007
+  name: 安全策略
+  kind: module
+  menu_path: 策略 > 安全策略
+  children:
+  - FEAT-NAV-POLICY-008
+  - FEAT-NAV-POLICY-009
+  - FEAT-STATIC-ADAFAAAAE2B3
+  - FEAT-STATIC-BBACD5E000CC
+  - FEAT-STATIC-750EB8FFEB32
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-POLICY-007
+- id: FEAT-NAV-POLICY-008
+  name: 安全防护策略
+  kind: leaf
+  menu_path: 策略 > 安全策略 > 安全防护策略
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-008
+    id_prefix: POLICY008
+    entities: entities/policy-008.yaml
+    contracts: contracts/policy-008.yaml
+    errors: errors/policy-008.yaml
+    states: states/policy-008.yaml
+    pages: pages/PAGE-POLICY-008.yaml
+    requirements: requirements/REQ-policy-008.yaml
+  source_menu_id: NAV-POLICY-008
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-009
+  name: DoS/DDoS防护
+  kind: leaf
+  menu_path: 策略 > 安全策略 > DoS/DDoS防护
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-009
+    id_prefix: POLICY009
+    entities: entities/policy-009.yaml
+    contracts: contracts/policy-009.yaml
+    errors: errors/policy-009.yaml
+    states: states/policy-009.yaml
+    pages: pages/PAGE-POLICY-009.yaml
+    requirements: requirements/REQ-policy-009.yaml
+  source_menu_id: NAV-POLICY-009
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-010
+  name: 解密
+  kind: leaf
+  menu_path: 策略 > 解密
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-010
+    id_prefix: POLICY010
+    entities: entities/policy-010.yaml
+    contracts: contracts/policy-010.yaml
+    errors: errors/policy-010.yaml
+    states: states/policy-010.yaml
+    pages: pages/PAGE-POLICY-010.yaml
+    requirements: requirements/REQ-policy-010.yaml
+  source_menu_id: NAV-POLICY-010
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-011
+  name: 流控
+  kind: module
+  menu_path: 策略 > 流控
+  children:
+  - FEAT-NAV-POLICY-012
+  - FEAT-NAV-POLICY-013
+  - FEAT-STATIC-B7A0E55574D4
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-POLICY-011
+- id: FEAT-NAV-POLICY-012
+  name: 物理通道配置
+  kind: leaf
+  menu_path: 策略 > 流控 > 物理通道配置
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-012
+    id_prefix: POLICY012
+    entities: entities/policy-012.yaml
+    contracts: contracts/policy-012.yaml
+    errors: errors/policy-012.yaml
+    states: states/policy-012.yaml
+    pages: pages/PAGE-POLICY-012.yaml
+    requirements: requirements/REQ-policy-012.yaml
+  source_menu_id: NAV-POLICY-012
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-013
+  name: 虚拟线路配置
+  kind: leaf
+  menu_path: 策略 > 流控 > 虚拟线路配置
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-013
+    id_prefix: POLICY013
+    entities: entities/policy-013.yaml
+    contracts: contracts/policy-013.yaml
+    errors: errors/policy-013.yaml
+    states: states/policy-013.yaml
+    pages: pages/PAGE-POLICY-013.yaml
+    requirements: requirements/REQ-policy-013.yaml
+  source_menu_id: NAV-POLICY-013
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-014
+  name: 认证
+  kind: module
+  menu_path: 策略 > 认证
+  children:
+  - FEAT-NAV-POLICY-015
+  - FEAT-NAV-POLICY-019
+  - FEAT-STATIC-1C81428D2B6E
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-POLICY-014
+- id: FEAT-NAV-POLICY-015
+  name: 用户管理
+  kind: module
+  menu_path: 策略 > 认证 > 用户管理
+  children:
+  - FEAT-NAV-POLICY-016
+  - FEAT-NAV-POLICY-017
+  - FEAT-NAV-POLICY-018
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-POLICY-015
+- id: FEAT-NAV-POLICY-016
+  name: 组/用户
+  kind: leaf
+  menu_path: 策略 > 认证 > 用户管理 > 组/用户
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-016
+    id_prefix: POLICY016
+    entities: entities/policy-016.yaml
+    contracts: contracts/policy-016.yaml
+    errors: errors/policy-016.yaml
+    states: states/policy-016.yaml
+    pages: pages/PAGE-POLICY-016.yaml
+    requirements: requirements/REQ-policy-016.yaml
+  source_menu_id: NAV-POLICY-016
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-017
+  name: 用户导入
+  kind: leaf
+  menu_path: 策略 > 认证 > 用户管理 > 用户导入
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-017
+    id_prefix: POLICY017
+    entities: entities/policy-017.yaml
+    contracts: contracts/policy-017.yaml
+    errors: errors/policy-017.yaml
+    states: states/policy-017.yaml
+    pages: pages/PAGE-POLICY-017.yaml
+    requirements: requirements/REQ-policy-017.yaml
+  source_menu_id: NAV-POLICY-017
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-018
+  name: LDAP自动同步
+  kind: leaf
+  menu_path: 策略 > 认证 > 用户管理 > LDAP自动同步
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-018
+    id_prefix: POLICY018
+    entities: entities/policy-018.yaml
+    contracts: contracts/policy-018.yaml
+    errors: errors/policy-018.yaml
+    states: states/policy-018.yaml
+    pages: pages/PAGE-POLICY-018.yaml
+    requirements: requirements/REQ-policy-018.yaml
+  source_menu_id: NAV-POLICY-018
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-019
+  name: 用户认证
+  kind: module
+  menu_path: 策略 > 认证 > 用户认证
+  children:
+  - FEAT-NAV-POLICY-020
+  - FEAT-NAV-POLICY-021
+  - FEAT-NAV-POLICY-022
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-POLICY-019
+- id: FEAT-NAV-POLICY-020
+  name: 认证策略
+  kind: leaf
+  menu_path: 策略 > 认证 > 用户认证 > 认证策略
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-020
+    id_prefix: POLICY020
+    entities: entities/policy-020.yaml
+    contracts: contracts/policy-020.yaml
+    errors: errors/policy-020.yaml
+    states: states/policy-020.yaml
+    pages: pages/PAGE-POLICY-020.yaml
+    requirements: requirements/REQ-policy-020.yaml
+  source_menu_id: NAV-POLICY-020
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-021
+  name: 认证选项
+  kind: leaf
+  menu_path: 策略 > 认证 > 用户认证 > 认证选项
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-021
+    id_prefix: POLICY021
+    entities: entities/policy-021.yaml
+    contracts: contracts/policy-021.yaml
+    errors: errors/policy-021.yaml
+    states: states/policy-021.yaml
+    pages: pages/PAGE-POLICY-021.yaml
+    requirements: requirements/REQ-policy-021.yaml
+  source_menu_id: NAV-POLICY-021
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-022
+  name: 外部认证服务器
+  kind: leaf
+  menu_path: 策略 > 认证 > 用户认证 > 外部认证服务器
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-022
+    id_prefix: POLICY022
+    entities: entities/policy-022.yaml
+    contracts: contracts/policy-022.yaml
+    errors: errors/policy-022.yaml
+    states: states/policy-022.yaml
+    pages: pages/PAGE-POLICY-022.yaml
+    requirements: requirements/REQ-policy-022.yaml
+  source_menu_id: NAV-POLICY-022
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-POLICY-023
+  name: 页面定制
+  kind: leaf
+  menu_path: 策略 > 页面定制
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: policy-023
+    id_prefix: POLICY023
+    entities: entities/policy-023.yaml
+    contracts: contracts/policy-023.yaml
+    errors: errors/policy-023.yaml
+    states: states/policy-023.yaml
+    pages: pages/PAGE-POLICY-023.yaml
+    requirements: requirements/REQ-policy-023.yaml
+  source_menu_id: NAV-POLICY-023
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM
+  name: 系统
+  kind: domain
+  menu_path: 系统
+  children:
+  - FEAT-NAV-SYSTEM-001
+  - FEAT-NAV-SYSTEM-010
+  - FEAT-NAV-SYSTEM-011
+  - FEAT-NAV-SYSTEM-015
+  - FEAT-NAV-SYSTEM-016
+  - FEAT-NAV-SYSTEM-017
+  - FEAT-NAV-SYSTEM-022
+  - FEAT-NAV-SYSTEM-023
+  - FEAT-STATIC-459CCCF2B678
+  - FEAT-STATIC-DBCDB9EE5AC8
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-SYSTEM
+- id: FEAT-NAV-SYSTEM-001
+  name: 通用设置
+  kind: module
+  menu_path: 系统 > 通用设置
+  children:
+  - FEAT-NAV-SYSTEM-002
+  - FEAT-NAV-SYSTEM-003
+  - FEAT-NAV-SYSTEM-004
+  - FEAT-NAV-SYSTEM-005
+  - FEAT-NAV-SYSTEM-006
+  - FEAT-NAV-SYSTEM-007
+  - FEAT-NAV-SYSTEM-008
+  - FEAT-NAV-SYSTEM-009
+  - FEAT-STATIC-9A8DDAF924DD
+  - FEAT-STATIC-975031095708
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-SYSTEM-001
+- id: FEAT-NAV-SYSTEM-002
+  name: 控制台配置
+  kind: leaf
+  menu_path: 系统 > 通用设置 > 控制台配置
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-002
+    id_prefix: S0
+    entities: entities/system-002.yaml
+    contracts: contracts/system-002.yaml
+    errors: errors/system-002.yaml
+    states: states/system-002.yaml
+    pages: pages/PAGE-SYSTEM-002.yaml
+    requirements: requirements/REQ-system-002.yaml
+  source_menu_id: NAV-SYSTEM-002
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-003
+  name: 网络参数
+  kind: leaf
+  menu_path: 系统 > 通用设置 > 网络参数
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-003
+    id_prefix: SYSTEM003
+    entities: entities/system-003.yaml
+    contracts: contracts/system-003.yaml
+    errors: errors/system-003.yaml
+    states: states/system-003.yaml
+    pages: pages/PAGE-SYSTEM-003.yaml
+    requirements: requirements/REQ-system-003.yaml
+  source_menu_id: NAV-SYSTEM-003
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-004
+  name: 邮件&短信服务器
+  kind: leaf
+  menu_path: 系统 > 通用设置 > 邮件&短信服务器
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-004
+    id_prefix: SYSTEM004
+    entities: entities/system-004.yaml
+    contracts: contracts/system-004.yaml
+    errors: errors/system-004.yaml
+    states: states/system-004.yaml
+    pages: pages/PAGE-SYSTEM-004.yaml
+    requirements: requirements/REQ-system-004.yaml
+  source_menu_id: NAV-SYSTEM-004
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-005
+  name: 系统时间
+  kind: leaf
+  menu_path: 系统 > 通用设置 > 系统时间
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-005
+    id_prefix: SYSTEM005
+    entities: entities/system-005.yaml
+    contracts: contracts/system-005.yaml
+    errors: errors/system-005.yaml
+    states: states/system-005.yaml
+    pages: pages/PAGE-SYSTEM-005.yaml
+    requirements: requirements/REQ-system-005.yaml
+  source_menu_id: NAV-SYSTEM-005
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-006
+  name: NTP密钥
+  kind: leaf
+  menu_path: 系统 > 通用设置 > NTP密钥
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-006
+    id_prefix: SYSTEM006
+    entities: entities/system-006.yaml
+    contracts: contracts/system-006.yaml
+    errors: errors/system-006.yaml
+    states: states/system-006.yaml
+    pages: pages/PAGE-SYSTEM-006.yaml
+    requirements: requirements/REQ-system-006.yaml
+  source_menu_id: NAV-SYSTEM-006
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-007
+  name: HOSTS
+  kind: leaf
+  menu_path: 系统 > 通用设置 > HOSTS
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-007
+    id_prefix: SYSTEM007
+    entities: entities/system-007.yaml
+    contracts: contracts/system-007.yaml
+    errors: errors/system-007.yaml
+    states: states/system-007.yaml
+    pages: pages/PAGE-SYSTEM-007.yaml
+    requirements: requirements/REQ-system-007.yaml
+  source_menu_id: NAV-SYSTEM-007
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-008
+  name: 授权管理
+  kind: leaf
+  menu_path: 系统 > 通用设置 > 授权管理
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-008
+    id_prefix: SYSTEM008
+    entities: entities/system-008.yaml
+    contracts: contracts/system-008.yaml
+    errors: errors/system-008.yaml
+    states: states/system-008.yaml
+    pages: pages/PAGE-SYSTEM-008.yaml
+    requirements: requirements/REQ-system-008.yaml
+  source_menu_id: NAV-SYSTEM-008
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-009
+  name: 隐私设置
+  kind: leaf
+  menu_path: 系统 > 通用设置 > 隐私设置
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-009
+    id_prefix: SYSTEM009
+    entities: entities/system-009.yaml
+    contracts: contracts/system-009.yaml
+    errors: errors/system-009.yaml
+    states: states/system-009.yaml
+    pages: pages/PAGE-SYSTEM-009.yaml
+    requirements: requirements/REQ-system-009.yaml
+  source_menu_id: NAV-SYSTEM-009
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-010
+  name: 安全能力更新
+  kind: leaf
+  menu_path: 系统 > 安全能力更新
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-010
+    id_prefix: SYSTEM010
+    entities: entities/system-010.yaml
+    contracts: contracts/system-010.yaml
+    errors: errors/system-010.yaml
+    states: states/system-010.yaml
+    pages: pages/PAGE-SYSTEM-010.yaml
+    requirements: requirements/REQ-system-010.yaml
+  source_menu_id: NAV-SYSTEM-010
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-011
+  name: 排障
+  kind: module
+  menu_path: 系统 > 排障
+  children:
+  - FEAT-NAV-SYSTEM-012
+  - FEAT-NAV-SYSTEM-013
+  - FEAT-NAV-SYSTEM-014
+  - FEAT-STATIC-8623329FC137
+  - FEAT-STATIC-A33F3BDD8C61
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-SYSTEM-011
+- id: FEAT-NAV-SYSTEM-012
+  name: 故障排查
+  kind: leaf
+  menu_path: 系统 > 排障 > 故障排查
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-012
+    id_prefix: SYSTEM012
+    entities: entities/system-012.yaml
+    contracts: contracts/system-012.yaml
+    errors: errors/system-012.yaml
+    states: states/system-012.yaml
+    pages: pages/PAGE-SYSTEM-012.yaml
+    requirements: requirements/REQ-system-012.yaml
+  source_menu_id: NAV-SYSTEM-012
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-013
+  name: 分析工具
+  kind: leaf
+  menu_path: 系统 > 排障 > 分析工具
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-013
+    id_prefix: SYSTEM013
+    entities: entities/system-013.yaml
+    contracts: contracts/system-013.yaml
+    errors: errors/system-013.yaml
+    states: states/system-013.yaml
+    pages: pages/PAGE-SYSTEM-013.yaml
+    requirements: requirements/REQ-system-013.yaml
+  source_menu_id: NAV-SYSTEM-013
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-014
+  name: 系统故障日志
+  kind: leaf
+  menu_path: 系统 > 排障 > 系统故障日志
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-014
+    id_prefix: SYSTEM014
+    entities: entities/system-014.yaml
+    contracts: contracts/system-014.yaml
+    errors: errors/system-014.yaml
+    states: states/system-014.yaml
+    pages: pages/PAGE-SYSTEM-014.yaml
+    requirements: requirements/REQ-system-014.yaml
+  source_menu_id: NAV-SYSTEM-014
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-015
+  name: SNMP
+  kind: leaf
+  menu_path: 系统 > SNMP
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-015
+    id_prefix: SYSTEM015
+    entities: entities/system-015.yaml
+    contracts: contracts/system-015.yaml
+    errors: errors/system-015.yaml
+    states: states/system-015.yaml
+    pages: pages/PAGE-SYSTEM-015.yaml
+    requirements: requirements/REQ-system-015.yaml
+  source_menu_id: NAV-SYSTEM-015
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-016
+  name: 管理员账号
+  kind: leaf
+  menu_path: 系统 > 管理员账号
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-016
+    id_prefix: SYSTEM016
+    entities: entities/system-016.yaml
+    contracts: contracts/system-016.yaml
+    errors: errors/system-016.yaml
+    states: states/system-016.yaml
+    pages: pages/PAGE-SYSTEM-016.yaml
+    requirements: requirements/REQ-system-016.yaml
+  source_menu_id: NAV-SYSTEM-016
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-017
+  name: 系统维护
+  kind: module
+  menu_path: 系统 > 系统维护
+  children:
+  - FEAT-NAV-SYSTEM-018
+  - FEAT-NAV-SYSTEM-019
+  - FEAT-NAV-SYSTEM-020
+  - FEAT-NAV-SYSTEM-021
+  - FEAT-STATIC-C9B21EDBA22B
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-SYSTEM-017
+- id: FEAT-NAV-SYSTEM-018
+  name: 备份与恢复
+  kind: leaf
+  menu_path: 系统 > 系统维护 > 备份与恢复
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-018
+    id_prefix: SYSTEM018
+    entities: entities/system-018.yaml
+    contracts: contracts/system-018.yaml
+    errors: errors/system-018.yaml
+    states: states/system-018.yaml
+    pages: pages/PAGE-SYSTEM-018.yaml
+    requirements: requirements/REQ-system-018.yaml
+  source_menu_id: NAV-SYSTEM-018
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-019
+  name: 系统升级
+  kind: leaf
+  menu_path: 系统 > 系统维护 > 系统升级
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-019
+    id_prefix: SYSTEM019
+    entities: entities/system-019.yaml
+    contracts: contracts/system-019.yaml
+    errors: errors/system-019.yaml
+    states: states/system-019.yaml
+    pages: pages/PAGE-SYSTEM-019.yaml
+    requirements: requirements/REQ-system-019.yaml
+  source_menu_id: NAV-SYSTEM-019
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-020
+  name: 重启
+  kind: leaf
+  menu_path: 系统 > 系统维护 > 重启
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-020
+    id_prefix: SYSTEM020
+    entities: entities/system-020.yaml
+    contracts: contracts/system-020.yaml
+    errors: errors/system-020.yaml
+    states: states/system-020.yaml
+    pages: pages/PAGE-SYSTEM-020.yaml
+    requirements: requirements/REQ-system-020.yaml
+  source_menu_id: NAV-SYSTEM-020
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-021
+  name: 补丁更新
+  kind: leaf
+  menu_path: 系统 > 系统维护 > 补丁更新
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-021
+    id_prefix: SYSTEM021
+    entities: entities/system-021.yaml
+    contracts: contracts/system-021.yaml
+    errors: errors/system-021.yaml
+    states: states/system-021.yaml
+    pages: pages/PAGE-SYSTEM-021.yaml
+    requirements: requirements/REQ-system-021.yaml
+  source_menu_id: NAV-SYSTEM-021
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-022
+  name: 高可用性
+  kind: leaf
+  menu_path: 系统 > 高可用性
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-022
+    id_prefix: SYSTEM022
+    entities: entities/system-022.yaml
+    contracts: contracts/system-022.yaml
+    errors: errors/system-022.yaml
+    states: states/system-022.yaml
+    pages: pages/PAGE-SYSTEM-022.yaml
+    requirements: requirements/REQ-system-022.yaml
+  source_menu_id: NAV-SYSTEM-022
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-NAV-SYSTEM-023
+  name: 中台对接管理
+  kind: module
+  menu_path: 系统 > 中台对接管理
+  children:
+  - FEAT-NAV-SYSTEM-024
+  - FEAT-STATIC-A095A00B36AB
+  - FEAT-STATIC-2F557CE97E52
+  - FEAT-STATIC-8ED77739A982
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-SYSTEM-023
+- id: FEAT-NAV-SYSTEM-024
+  name: 集中管理
+  kind: leaf
+  menu_path: 系统 > 中台对接管理 > 集中管理
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    module_id: system-024
+    id_prefix: SYSTEM024
+    entities: entities/system-024.yaml
+    contracts: contracts/system-024.yaml
+    errors: errors/system-024.yaml
+    states: states/system-024.yaml
+    pages: pages/PAGE-SYSTEM-024.yaml
+    requirements: requirements/REQ-system-024.yaml
+  source_menu_id: NAV-SYSTEM-024
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: true
+    runtime_verified: true
+    unavailable_reason: null
+- id: FEAT-ROOT
+  name: 系统根
+  kind: root
+  menu_path: ''
+  children:
+  - FEAT-SHELL
+  - FEAT-BACKEND-CORE
+  - FEAT-AUTH
+  - FEAT-NAV-POLICY
+  - FEAT-NAV-OBJECT
+  - FEAT-NAV-NETWORK
+  - FEAT-NAV-SYSTEM
+  - FEAT-STATIC-203C08E0D44A
+  - FEAT-STATIC-5095FE4F1EB8
+  - FEAT-STATIC-FDC390061698
+  depends_on: []
+  status: in_progress
+  owner: null
+  in_scope: true
+  bindings: {}
+- id: FEAT-SHELL
+  name: 公共壳层
+  kind: shell
+  menu_path: 框架
+  children: []
+  depends_on: []
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+- id: FEAT-STATIC-000BD8F80BDA
+  name: 网云联动
+  menu_path: 安全运营 > 下一代安全体系 > 网云联动
+  children:
+  - FEAT-STATIC-70F3C4719457
+  - FEAT-STATIC-6DB002B605F0
+  - FEAT-STATIC-E0846FF9A76B
+  - FEAT-STATIC-3B32640A366D
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-0075AFF1F576
+  name: 协议命令控制
+  menu_path: 策略 > 访问控制 > 协议命令控制
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-05A8F64D820F
+  name: 下一代安全体系
+  menu_path: 安全运营 > 下一代安全体系
+  children:
+  - FEAT-STATIC-5B4971F15106
+  - FEAT-STATIC-000BD8F80BDA
+  - FEAT-STATIC-43BE8F7EC3CA
+  - FEAT-STATIC-269A7D452D31
+  - FEAT-STATIC-156AA4D39877
+  - FEAT-STATIC-FECB05585B85
+  - FEAT-STATIC-4A9A34D603DD
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-071BE776F5CF
+  name: VPN运行状态
+  menu_path: 网络 > Sangfor/IPSecVPN > VPN运行状态
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-0948CE2925A5
+  name: 异常流量
+  menu_path: 监控 > 会话 > 异常流量
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-0ADF25E0E090
+  name: 终端管理
+  menu_path: 安全运营 > 下一代安全体系 > 网端联动 > 终端管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-0B0F41BE1D3C
+  name: 设置
+  menu_path: 监控 > 设置
+  children:
+  - FEAT-STATIC-C7C90EFFBE93
+  - FEAT-STATIC-BCDD95168978
+  - FEAT-STATIC-4FF0A5E06979
+  - FEAT-STATIC-9F54CEAFA828
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-0F886137252B
+  name: 云蜜罐诱捕总览
+  menu_path: 安全运营 > 专项防护 > 云蜜罐诱捕总览
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-115690142736
+  name: SDWAN选路模板
+  menu_path: 网络 > Sangfor/IPSecVPN > SDWAN配置 > SDWAN选路模板
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-12DC27412090
+  name: 蜜罐接入设置
+  menu_path: 安全运营 > 下一代安全体系 > 蜜罐联动防护 > 蜜罐接入设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-156AA4D39877
+  name: 高级威胁检测与防护(XDR)
+  menu_path: 安全运营 > 下一代安全体系 > 高级威胁检测与防护(XDR)
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-16AA914B10C1
+  name: 流量统计
+  menu_path: 监控 > 统计 > 流量统计
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-1AB4AB9B2438
+  name: 快速诊断
+  menu_path: 网络 > Sangfor/IPSecVPN > VPN诊断工具 > 快速诊断
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-1BD60F01A9EC
+  name: 虚拟系统管理
+  menu_path: 系统 > 虚拟系统 > 虚拟系统管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-1C81428D2B6E
+  name: 用户认证状态
+  menu_path: 策略 > 认证 > 用户认证状态
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-203C08E0D44A
+  name: 首页
+  menu_path: 首页
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-21CADF6E7F67
+  name: 勒索专项防护
+  menu_path: 安全运营 > 专项防护 > 勒索专项防护
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-23101AA9B947
+  name: 基本配置
+  menu_path: 网络 > Sangfor/IPSecVPN > Sangfor VPN配置 > 基本配置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-23DD4D418849
+  name: VPN配置向导
+  menu_path: 网络 > Sangfor/IPSecVPN > VPN配置向导
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-269A7D452D31
+  name: 蜜罐联动防护
+  menu_path: 安全运营 > 下一代安全体系 > 蜜罐联动防护
+  children:
+  - FEAT-STATIC-12DC27412090
+  - FEAT-STATIC-AFA5AF40BE40
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-27A57FE2D835
+  name: 网端接入设置
+  menu_path: 安全运营 > 下一代安全体系 > 网端联动 > 网端接入设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-28593249C863
+  name: VPN诊断工具
+  menu_path: 网络 > Sangfor/IPSecVPN > VPN诊断工具
+  children:
+  - FEAT-STATIC-1AB4AB9B2438
+  - FEAT-STATIC-B6F549AD3E3B
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-29706D65AA81
+  name: 接入账号管理
+  menu_path: 网络 > Sangfor/IPSecVPN > Sangfor VPN配置 > 接入账号管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-2A805661351D
+  name: 物联网安全
+  menu_path: 安全运营 > 物联网安全
+  children:
+  - FEAT-STATIC-C9D68C573F7A
+  - FEAT-STATIC-87014DA105FC
+  - FEAT-STATIC-F4A0B69A2B5A
+  - FEAT-STATIC-4229231D086B
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-2B071E12420A
+  name: 报表订阅
+  menu_path: 监控 > 报表 > 报表订阅
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-2C0B9DCD0A34
+  name: SDWAN配置
+  menu_path: 网络 > Sangfor/IPSecVPN > SDWAN配置
+  children:
+  - FEAT-STATIC-115690142736
+  - FEAT-STATIC-CA92673E1EB4
+  - FEAT-STATIC-73A462AD727D
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-2F557CE97E52
+  name: 合规自检
+  menu_path: 系统 > 中台对接管理 > 合规自检
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-3B32640A366D
+  name: 云威胁情报网关防护
+  menu_path: 安全运营 > 下一代安全体系 > 网云联动 > 云威胁情报网关防护
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-41B355AFB98D
+  name: 流量排行
+  menu_path: 监控 > 会话 > 流量排行
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-4229231D086B
+  name: 行业配置指引
+  menu_path: 安全运营 > 物联网安全 > 行业配置指引
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-422B3B3B914D
+  name: 证书请求
+  menu_path: 网络 > Sangfor/IPSecVPN > 通用配置 > 证书请求
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-43BE8F7EC3CA
+  name: 网端联动
+  menu_path: 安全运营 > 下一代安全体系 > 网端联动
+  children:
+  - FEAT-STATIC-27A57FE2D835
+  - FEAT-STATIC-ED5B39811807
+  - FEAT-STATIC-0ADF25E0E090
+  - FEAT-STATIC-B26903C14B63
+  - FEAT-STATIC-85C2428F2E52
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-4403713516E5
+  name: 白名单
+  menu_path: 安全运营 > 黑白名单 > 白名单
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-459CCCF2B678
+  name: 虚拟系统
+  menu_path: 系统 > 虚拟系统
+  children:
+  - FEAT-STATIC-1BD60F01A9EC
+  - FEAT-STATIC-EC0855637A6F
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-4A9A34D603DD
+  name: 安全防护能力
+  menu_path: 安全运营 > 下一代安全体系 > 安全防护能力
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-4FF0A5E06979
+  name: 告警设置
+  menu_path: 监控 > 设置 > 告警设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-5095FE4F1EB8
+  name: 安全运营
+  menu_path: 安全运营
+  children:
+  - FEAT-STATIC-C0B2948CDBA4
+  - FEAT-STATIC-2A805661351D
+  - FEAT-STATIC-E7888DC902A4
+  - FEAT-STATIC-937F2D6869BE
+  - FEAT-STATIC-B9C1AC819F5E
+  - FEAT-STATIC-77B67894673C
+  - FEAT-STATIC-C44EE52CC81C
+  - FEAT-STATIC-05A8F64D820F
+  bindings: {}
+  kind: domain
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-50D21B85A644
+  name: 多中心设置
+  menu_path: 网络 > Sangfor/IPSecVPN > Sangfor VPN配置 > 多中心设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-54E1D78F942C
+  name: 行为日志
+  menu_path: 监控 > 日志 > 行为日志
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-585600950786
+  name: 流量管理状态
+  menu_path: 监控 > 会话 > 流量管理状态
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-5B4971F15106
+  name: 联动方案总览
+  menu_path: 安全运营 > 下一代安全体系 > 联动方案总览
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-5DE8AE72E00E
+  name: 会话排行
+  menu_path: 监控 > 会话 > 会话排行
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-60C98E5981E6
+  name: 临时封锁名单
+  menu_path: 安全运营 > 黑白名单 > 黑名单 > 临时封锁名单
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-63B860D56385
+  name: 永久封锁名单
+  menu_path: 安全运营 > 黑白名单 > 黑名单 > 永久封锁名单
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-64D2A2D36B52
+  name: 高级配置
+  menu_path: 网络 > Sangfor/IPSecVPN > Sangfor VPN配置 > 高级配置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-65220F1D94E4
+  name: VPN内网服务
+  menu_path: 网络 > Sangfor/IPSecVPN > 通用配置 > VPN内网服务
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-6821903DB2D7
+  name: 黑名单
+  menu_path: 安全运营 > 黑白名单 > 黑名单
+  children:
+  - FEAT-STATIC-63B860D56385
+  - FEAT-STATIC-60C98E5981E6
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-6DB002B605F0
+  name: 云安全访问服务
+  menu_path: 安全运营 > 下一代安全体系 > 网云联动 > 云安全访问服务
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-6F9C4A253EE4
+  name: 统计
+  menu_path: 监控 > 统计
+  children:
+  - FEAT-STATIC-72D3D39466EA
+  - FEAT-STATIC-16AA914B10C1
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-70AF2CD4B754
+  name: DHCP状态
+  menu_path: 网络 > DHCP > DHCP状态
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-70F3C4719457
+  name: 网云接入设置
+  menu_path: 安全运营 > 下一代安全体系 > 网云联动 > 网云接入设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-72D3D39466EA
+  name: 应用统计
+  menu_path: 监控 > 统计 > 应用统计
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-73A462AD727D
+  name: 应用分类
+  menu_path: 网络 > Sangfor/IPSecVPN > SDWAN配置 > 应用分类
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-750EB8FFEB32
+  name: 仿冒接入检测策略
+  menu_path: 策略 > 安全策略 > 仿冒接入检测策略
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-77B67894673C
+  name: 热点事件预警
+  menu_path: 安全运营 > 热点事件预警
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-78AB7A81EC9D
+  name: 安全风险报表
+  menu_path: 监控 > 报表 > 安全风险报表
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-7D20AC4C26D2
+  name: SD-WAN智能选路
+  menu_path: 网络 > Sangfor/IPSecVPN > Sangfor VPN配置 > SD-WAN智能选路
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-7E7987C8393D
+  name: 终端应用管控
+  menu_path: 安全运营 > 专项防护 > 终端应用管控
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-7F2FA46952F1
+  name: 信任的证书颁发机构
+  menu_path: 对象 > 信任的证书颁发机构
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-7F746D43C40B
+  name: 连接管理
+  menu_path: 网络 > Sangfor/IPSecVPN > Sangfor VPN配置 > 连接管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-824AF5C36687
+  name: 报表
+  menu_path: 监控 > 报表
+  children:
+  - FEAT-STATIC-78AB7A81EC9D
+  - FEAT-STATIC-2B071E12420A
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-85C2428F2E52
+  name: 升级管理
+  menu_path: 安全运营 > 下一代安全体系 > 网端联动 > 升级管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-8623329FC137
+  name: 包回放工具
+  menu_path: 系统 > 排障 > 包回放工具
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-87014DA105FC
+  name: 资产发现设置
+  menu_path: 安全运营 > 物联网安全 > 资产发现设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-8CB5A60DB10A
+  name: 账号安全专项防护
+  menu_path: 安全运营 > 专项防护 > 账号安全专项防护
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-8ED77739A982
+  name: 联动总线
+  menu_path: 系统 > 中台对接管理 > 联动总线
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-911BBFFCFAD5
+  name: 会话列表
+  menu_path: 监控 > 会话 > 会话列表
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-937F2D6869BE
+  name: 用户安全
+  menu_path: 安全运营 > 用户安全
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-975031095708
+  name: 带外管理
+  menu_path: 系统 > 通用设置 > 带外管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-99C629849BFA
+  name: 日志
+  menu_path: 监控 > 日志
+  children:
+  - FEAT-STATIC-AE9004FBCF78
+  - FEAT-STATIC-54E1D78F942C
+  - FEAT-STATIC-E3CD27B3FE8D
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-9A8DDAF924DD
+  name: 跨三层MAC识别
+  menu_path: 系统 > 通用设置 > 跨三层MAC识别
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-9F54CEAFA828
+  name: 日志库
+  menu_path: 监控 > 设置 > 日志库
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-9F62D60DD575
+  name: Sangfor/IPSecVPN
+  menu_path: 网络 > Sangfor/IPSecVPN
+  children:
+  - FEAT-STATIC-071BE776F5CF
+  - FEAT-STATIC-2C0B9DCD0A34
+  - FEAT-STATIC-23DD4D418849
+  - FEAT-STATIC-FDA21960DBEA
+  - FEAT-STATIC-C4B1F1F4E3FF
+  - FEAT-STATIC-C514EF044A43
+  - FEAT-STATIC-28593249C863
+  - FEAT-STATIC-D944B2791F3E
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-A095A00B36AB
+  name: 信服管家
+  menu_path: 系统 > 中台对接管理 > 信服管家
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-A33F3BDD8C61
+  name: 命令行控制台
+  menu_path: 系统 > 排障 > 命令行控制台
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-AA5CFF74A542
+  name: 云端黑客IP防护
+  menu_path: 安全运营 > 专项防护 > 云端黑客IP防护
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-ABCC9F776DF9
+  name: SLB服务器池
+  menu_path: 对象 > SLB服务器池
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-ADAFAAAAE2B3
+  name: 云蜜罐诱捕策略
+  menu_path: 策略 > 安全策略 > 云蜜罐诱捕策略
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-AE9004FBCF78
+  name: 安全日志
+  menu_path: 监控 > 日志 > 安全日志
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-AFA5AF40BE40
+  name: 蜜罐联动诱捕黑客IP
+  menu_path: 安全运营 > 下一代安全体系 > 蜜罐联动防护 > 蜜罐联动诱捕黑客IP
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-B06D1022AE5F
+  name: 证书管理
+  menu_path: 网络 > Sangfor/IPSecVPN > 通用配置 > 证书管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-B26903C14B63
+  name: 联动日志
+  menu_path: 安全运营 > 下一代安全体系 > 网端联动 > 联动日志
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-B6F549AD3E3B
+  name: 抓包工具
+  menu_path: 网络 > Sangfor/IPSecVPN > VPN诊断工具 > 抓包工具
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-B7A0E55574D4
+  name: VPN通道配置
+  menu_path: 策略 > 流控 > VPN通道配置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-B9C1AC819F5E
+  name: 专项防护
+  menu_path: 安全运营 > 专项防护
+  children:
+  - FEAT-STATIC-F7660C491AB1
+  - FEAT-STATIC-21CADF6E7F67
+  - FEAT-STATIC-0F886137252B
+  - FEAT-STATIC-AA5CFF74A542
+  - FEAT-STATIC-8CB5A60DB10A
+  - FEAT-STATIC-7E7987C8393D
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-BBACD5E000CC
+  name: 违规外联检测策略
+  menu_path: 策略 > 安全策略 > 违规外联检测策略
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-BCDD95168978
+  name: Top N设置
+  menu_path: 监控 > 设置 > Top N设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-BD3D9D074C28
+  name: 报文示踪
+  menu_path: 监控 > 诊断 > 报文示踪
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-BF13E01F53A5
+  name: 诊断
+  menu_path: 监控 > 诊断
+  children:
+  - FEAT-STATIC-BD3D9D074C28
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-C0B2948CDBA4
+  name: 安全运营中心
+  menu_path: 安全运营 > 安全运营中心
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-C44EE52CC81C
+  name: 黑白名单
+  menu_path: 安全运营 > 黑白名单
+  children:
+  - FEAT-STATIC-6821903DB2D7
+  - FEAT-STATIC-4403713516E5
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-C4B1F1F4E3FF
+  name: IPSec VPN配置
+  menu_path: 网络 > Sangfor/IPSecVPN > IPSec VPN配置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-C514EF044A43
+  name: 通用配置
+  menu_path: 网络 > Sangfor/IPSecVPN > 通用配置
+  children:
+  - FEAT-STATIC-FA1D979EFF9B
+  - FEAT-STATIC-422B3B3B914D
+  - FEAT-STATIC-B06D1022AE5F
+  - FEAT-STATIC-65220F1D94E4
+  - FEAT-STATIC-FFCDE0F8679C
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-C7C90EFFBE93
+  name: 日志设置
+  menu_path: 监控 > 设置 > 日志设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-C8F11A5E1029
+  name: 网页关键字检测
+  menu_path: 策略 > 访问控制 > 网页关键字检测
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-C9B21EDBA22B
+  name: 升级日志
+  menu_path: 系统 > 系统维护 > 升级日志
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-C9D68C573F7A
+  name: 资产列表
+  menu_path: 安全运营 > 物联网安全 > 资产列表
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-CA92673E1EB4
+  name: SOFAST优化设置
+  menu_path: 网络 > Sangfor/IPSecVPN > SDWAN配置 > SOFAST优化设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-D944B2791F3E
+  name: VPN日志
+  menu_path: 网络 > Sangfor/IPSecVPN > VPN日志
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-DBCDB9EE5AC8
+  name: 密码卡管理
+  menu_path: 系统 > 密码卡管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-DC20CE6E08FD
+  name: Top N
+  menu_path: 监控 > Top N
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-E0846FF9A76B
+  name: 云鉴检测与防护
+  menu_path: 安全运营 > 下一代安全体系 > 网云联动 > 云鉴检测与防护
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-E3CD27B3FE8D
+  name: 系统日志
+  menu_path: 监控 > 日志 > 系统日志
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-E7888DC902A4
+  name: 业务安全
+  menu_path: 安全运营 > 业务安全
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-EC0855637A6F
+  name: 资源池
+  menu_path: 系统 > 虚拟系统 > 资源池
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-ED5B39811807
+  name: 终端策略配置
+  menu_path: 安全运营 > 下一代安全体系 > 网端联动 > 终端策略配置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-EEFEE11169B1
+  name: 会话
+  menu_path: 监控 > 会话
+  children:
+  - FEAT-STATIC-911BBFFCFAD5
+  - FEAT-STATIC-41B355AFB98D
+  - FEAT-STATIC-0948CE2925A5
+  - FEAT-STATIC-5DE8AE72E00E
+  - FEAT-STATIC-585600950786
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-F4A0B69A2B5A
+  name: 入网管控设置
+  menu_path: 安全运营 > 物联网安全 > 入网管控设置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-F7660C491AB1
+  name: 业务资产管理
+  menu_path: 安全运营 > 专项防护 > 业务资产管理
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-FA1D979EFF9B
+  name: VPN线路配置
+  menu_path: 网络 > Sangfor/IPSecVPN > 通用配置 > VPN线路配置
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-FDA21960DBEA
+  name: Sangfor VPN配置
+  menu_path: 网络 > Sangfor/IPSecVPN > Sangfor VPN配置
+  children:
+  - FEAT-STATIC-23101AA9B947
+  - FEAT-STATIC-29706D65AA81
+  - FEAT-STATIC-7F746D43C40B
+  - FEAT-STATIC-50D21B85A644
+  - FEAT-STATIC-7D20AC4C26D2
+  - FEAT-STATIC-64D2A2D36B52
+  bindings: {}
+  kind: module
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-FDC390061698
+  name: 监控
+  menu_path: 监控
+  children:
+  - FEAT-STATIC-99C629849BFA
+  - FEAT-STATIC-DC20CE6E08FD
+  - FEAT-STATIC-EEFEE11169B1
+  - FEAT-STATIC-6F9C4A253EE4
+  - FEAT-STATIC-824AF5C36687
+  - FEAT-STATIC-BF13E01F53A5
+  - FEAT-STATIC-0B0F41BE1D3C
+  bindings: {}
+  kind: domain
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+- id: FEAT-STATIC-FECB05585B85
+  name: 智能运营
+  menu_path: 安全运营 > 下一代安全体系 > 智能运营
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L3
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed
+- id: FEAT-STATIC-FFCDE0F8679C
+  name: 与专线互备路由
+  menu_path: 网络 > Sangfor/IPSecVPN > 通用配置 > 与专线互备路由
+  children: []
+  bindings: {}
+  kind: leaf
+  status: skeleton
+  owner: null
+  in_scope: false
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  fidelity_tier: L2
+  availability:
+    static_declared: true
+    runtime_visible: false
+    runtime_verified: false
+    unavailable_reason: unconfirmed

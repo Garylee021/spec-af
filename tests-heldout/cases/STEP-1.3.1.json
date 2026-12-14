@@ -1,0 +1,62 @@
+{
+  "step_id": "STEP-1.3.1",
+  "requirement": "REQ-1",
+  "scenario": "SCE-1.3",
+  "feature": "FEAT-NAV-OBJECT-001",
+  "step": {
+    "id": "STEP-1.3.1",
+    "given": "已登录且隔离集合中有可见网络对象",
+    "when": "清空搜索条件并确认",
+    "then": "重新显示有数据的列表，接口返回非空分页",
+    "execution": {
+      "start_route": "ROUTE-OBJECT-001",
+      "authenticated": true,
+      "setup": [
+        {
+          "action": "interact",
+          "target": {
+            "by": "anchor",
+            "anchor": "object-search"
+          },
+          "intent": "filter",
+          "value": "MirrorSpecAbsent891"
+        },
+        {
+          "action": "interact",
+          "target": {
+            "by": "anchor",
+            "anchor": "object-empty"
+          },
+          "intent": "observe"
+        }
+      ],
+      "observe": [
+        "API-NETWORK-OBJECTS-LIST"
+      ]
+    },
+    "do": [
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "object-search"
+        },
+        "intent": "filter",
+        "value": ""
+      }
+    ],
+    "expect": [
+      {
+        "target": "ui @network-objects-name",
+        "assert": "visible == true"
+      },
+      {
+        "target": "api API-NETWORK-OBJECTS-LIST",
+        "assert": "status == 200 && body.code == 0 && body.data.totalItems > 0 && body.data.itemLength > 0"
+      }
+    ],
+    "effects": [
+      "read"
+    ]
+  }
+}

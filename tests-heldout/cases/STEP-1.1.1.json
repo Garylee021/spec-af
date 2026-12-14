@@ -1,0 +1,83 @@
+{
+  "step_id": "STEP-1.1.1",
+  "requirement": "REQ-1",
+  "scenario": "SCE-1.1",
+  "feature": "FEAT-NAV-OBJECT-001",
+  "step": {
+    "id": "STEP-1.1.1",
+    "given": "操作员已登录管理控制台",
+    "when": "查看网络对象列表",
+    "then": "列表显示对应的列标题，读取结果包含非负的记录总数",
+    "do": [
+      {
+        "action": "goto",
+        "target": {
+          "by": "route",
+          "route": "ROUTE-OBJECT-001"
+        }
+      },
+      {
+        "action": "request",
+        "target": {
+          "by": "api",
+          "api": "API-NETWORK-OBJECTS-LIST"
+        }
+      }
+    ],
+    "expect": [
+      {
+        "target": "ui @network-objects-name",
+        "assert": "visible == true"
+      },
+      {
+        "target": "api API-NETWORK-OBJECTS-LIST",
+        "assert": "status == 200 && body.data.totalItems >= 0"
+      }
+    ],
+    "common_expect": [
+      {
+        "id": "COMMON-PAGINATION",
+        "target": "api API-NETWORK-OBJECTS-LIST"
+      }
+    ],
+    "effects": [
+      "read"
+    ],
+    "execution": {
+      "authenticated": true
+    },
+    "negative": [
+      {
+        "given": "隔离数据集内没有匹配 MirrorSpecAbsent891 的网络对象",
+        "execution": {
+          "start_route": "ROUTE-OBJECT-001",
+          "authenticated": true,
+          "observe": [
+            "API-NETWORK-OBJECTS-LIST"
+          ]
+        },
+        "do": [
+          {
+            "action": "interact",
+            "target": {
+              "by": "anchor",
+              "anchor": "object-search"
+            },
+            "intent": "filter",
+            "value": "MirrorSpecAbsent891"
+          }
+        ],
+        "expect": [
+          {
+            "target": "ui @object-empty",
+            "assert": "visible == true && text == '暂无数据'"
+          },
+          {
+            "target": "api API-NETWORK-OBJECTS-LIST",
+            "assert": "status == 200 && body.code == 0 && body.data.totalItems == 0 && body.data.itemLength == 0"
+          }
+        ]
+      }
+    ]
+  }
+}

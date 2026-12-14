@@ -1,0 +1,24 @@
+version: 1
+dispatch:
+  menu: 菜单树由独立的 CGI 程序提供。前端还可能使用缓存。未确认各路径的服务端决策依据。
+  steps:
+    - 从页面提交函数定位请求构造器，展开批量子操作，区分传输方法、业务动作与读写性质。
+    - 按接口定义匹配处理方。PHP 追踪到业务方法、持久化调用或工具，配置接口追踪到服务、集合、校验和订阅。
+    - 分别登记逻辑模型、实际存储、关联写入、审计声明、通知方式与失败分支。每项保留代码位置或现场证据。
+    - 静态声明仅用于提出核验预期。实际执行、持久化、异步生效和失败回滚分别记录。
+network_object:
+  scope: 网络对象页签的地址、地址组和域名对象。服务器识别单独核对。
+  logical_collection: net.netobjs
+  physical_table: unconfirmed
+  write_detail: architecture/backend/network-object-writes.yaml
+  key: UUID 唯一，名称独立唯一。单项修改按原名称定位。
+  operations:
+    - {action: 新增, rpc: Insert, audit: add}
+    - {action: 增量修改, rpc: Modify, audit: modify}
+    - {action: 整体替换, rpc: Replace, audit: modify}
+    - {action: 删除, rpc: Delete, audit: delete}
+    - {action: 批量删除, rpc: BatchDelete, audit: delete}
+  form: 地址新增及修改先构造主体操作，再对加入和退出的组分别增减成员引用。地址组编辑直接增量更新。
+  validation: 配置中心按差异执行新增、修改及删除校验，包含名称、默认对象删除限制与数量检查。
+  success: 普通提交成功后刷新列表，连续新增重置表单并刷新数据。失败分支显示返回信息与可翻译的字段错误。
+  pending: [删除结果, 批量子操作原子性, 重名与引用冲突优先级, 物理落盘, 订阅执行, 审计结果]

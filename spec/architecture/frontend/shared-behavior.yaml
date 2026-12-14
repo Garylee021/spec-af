@@ -1,0 +1,58 @@
+version: 1
+login:
+  scope: 登录入口、提交反馈、进入系统及退出
+  status: observed
+  basis: login-baseline、公共补采记录
+  rule: 协议选择影响提交状态，空表单提示用户名，正常登录进入控制台。
+  gap: 退出及重新登录路径待核对。
+  candidate_sources:
+  - architecture/frontend/login-baseline.yaml#sample
+  action: 分别检查空提交和正常登录
+  result: 显示必填反馈，正常登录后可复用会话
+navigation:
+  scope: 运行菜单与静态菜单的差异、角色及授权范围
+  status: observed
+  basis: menu-visibility 与功能图
+  rule: 当前样本实际到达 82 个叶子，另外 92 个仅见于静态声明。
+  gap: 未确认其他授权或角色的可见范围。
+  candidate_sources:
+  - architecture/frontend/navigation.yaml#roots
+  - architecture/frontend/static-navigation.yaml#paths
+  - architecture/frontend/menu-visibility.yaml#comparison
+shell:
+  scope: 全局布局、主题、组件及弹窗交互
+  status: observed
+  basis: visual-baseline、component-states
+  rule: 折叠再展开保留选中项，清空搜索后保留原导航选择。
+  gap: ''
+  candidate_sources:
+  - architecture/frontend/visual-baseline.yaml#visual
+  - architecture/frontend/component-states.yaml#components
+list:
+  scope: 典型列表加载、查询、分页和空态
+  status: observed
+  basis: 公共补采中的网络对象样本
+  rule: 无匹配时显示空态，清空搜索后恢复原列表。
+  gap: 仅单页样本，跨页行为待核实。
+  candidate_sources:
+  - architecture/frontend/common-interactions.yaml#lists
+  action: 执行无匹配查询后清空条件
+  result: 记录数从 4 到 0 再恢复为 4
+form:
+  scope: 典型表单校验、提交反馈和页面读回
+  status: observed
+  basis: 网络对象页面操作验收
+  rule: 同名新增被拒绝并保留表单。成功后刷新可见新记录。
+  gap: 样本限于网络对象。
+  candidate_sources:
+  - architecture/frontend/common-interactions.yaml#forms
+  action: 提交独立地址并尝试同名新增
+  result: 新地址可读回，重复提交后同名记录仍为一条
+errors:
+  scope: 失败提示、会话失效及恢复
+  status: observed
+  basis: 公共补采及同名新增样本
+  rule: 名称为空时显示必填提示，补填后标记清除。
+  gap: 会话失效及恢复路径待核实。
+  candidate_sources:
+  - architecture/frontend/common-interactions.yaml#feedback

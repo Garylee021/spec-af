@@ -1,0 +1,72 @@
+{
+  "step_id": "STEP-1.4.1",
+  "requirement": "REQ-1",
+  "scenario": "SCE-1.4",
+  "feature": "FEAT-NAV-OBJECT-001",
+  "step": {
+    "id": "STEP-1.4.1",
+    "given": "已登录且隔离集合中有可见网络对象",
+    "when": "在新增地址草稿中填入名称后清空并移出焦点",
+    "then": "名称显示校验失败标记，列表仍可读取",
+    "execution": {
+      "start_route": "ROUTE-OBJECT-001",
+      "authenticated": true
+    },
+    "do": [
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "object-add"
+        },
+        "intent": "open"
+      },
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "object-address"
+        },
+        "intent": "open"
+      },
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "address-name"
+        },
+        "intent": "set",
+        "value": "SampleName"
+      },
+      {
+        "action": "interact",
+        "target": {
+          "by": "anchor",
+          "anchor": "address-name"
+        },
+        "intent": "set",
+        "value": ""
+      },
+      {
+        "action": "request",
+        "target": {
+          "by": "api",
+          "api": "API-NETWORK-OBJECTS-LIST"
+        }
+      }
+    ],
+    "expect": [
+      {
+        "target": "ui @address-invalid",
+        "assert": "visible == true"
+      },
+      {
+        "target": "api API-NETWORK-OBJECTS-LIST",
+        "assert": "status == 200 && body.code == 0"
+      }
+    ],
+    "effects": [
+      "read"
+    ]
+  }
+}

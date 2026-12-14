@@ -1,0 +1,26 @@
+entities:
+- name: TimePlan
+  primary_key: uuid
+  fields:
+  - name: uuid
+    type: string
+  - name: name
+    type: string
+  - name: description
+    type: string
+  - name: schedule_type
+    type: string
+    values:
+    - SINGLE
+    - PERIODICAL
+    enum:
+    - SINGLE
+    - PERIODICAL
+  - name: single_schedule
+    type: object
+  - name: periodical_schedule
+    type: object
+  - name: is_default
+    type: boolean
+  - name: is_referenced
+    type: boolean

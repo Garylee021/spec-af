@@ -1,0 +1,18 @@
+initial: ST-OBJECT-LIST
+states:
+- id: ST-OBJECT-LIST
+  name: 网络对象列表
+  transitions:
+  - {event: 打开新增或编辑, to: ST-OBJECT-DRAFT}
+  - {event: 点击删除, to: ST-OBJECT-DELETE-CONFIRM}
+- id: ST-OBJECT-DRAFT
+  name: 地址、地址组或域名表单
+  transitions:
+  - {event: 取消, to: ST-OBJECT-LIST}
+  - {event: 提交成功, to: ST-OBJECT-LIST}
+  - {event: 提交失败并关闭提示, to: ST-OBJECT-DRAFT}
+- id: ST-OBJECT-DELETE-CONFIRM
+  name: 删除确认框
+  transitions:
+  - {event: 取消, to: ST-OBJECT-LIST}
+  - {event: 确认删除后刷新, to: ST-OBJECT-LIST}

@@ -1,0 +1,30 @@
+initial: ST-APPCON-LIST
+states:
+- id: ST-APPCON-LIST
+  name: 策略列表
+  transitions:
+  - event: 新增或编辑
+    to: ST-APPCON-DRAFT
+  - event: 请求删除
+    to: ST-APPCON-DELETE-CONFIRM
+  - event: 选择移动到指定位置
+    to: ST-APPCON-MOVE-DIALOG
+  - event: 筛选或相邻移动完成
+    to: ST-APPCON-LIST
+- id: ST-APPCON-DRAFT
+  name: 新增或编辑草稿
+  transitions:
+  - event: 保存成功或取消
+    to: ST-APPCON-LIST
+  - event: 校验失败
+    to: ST-APPCON-DRAFT
+- id: ST-APPCON-DELETE-CONFIRM
+  name: 删除确认
+  transitions:
+  - event: 确认或取消
+    to: ST-APPCON-LIST
+- id: ST-APPCON-MOVE-DIALOG
+  name: 指定位置移动草稿
+  transitions:
+  - event: 取消
+    to: ST-APPCON-LIST

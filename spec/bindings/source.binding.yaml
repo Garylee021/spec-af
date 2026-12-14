@@ -1,0 +1,405 @@
+version: 1
+routes:
+  ROUTE-LOGIN: /login.php
+  ROUTE-MANAGEMENT: /framework.php
+  ROUTE-POLICY-002: /framework.php#/mod_policy/cont_sec/index
+  ROUTE-POLICY-003: /framework.php#/mod_policy/regional/index
+  ROUTE-POLICY-004: /framework.php#/mod_system/sys_cfg/local_control/index
+  ROUTE-POLICY-005: /framework.php#/mod_policy/conn_ctrl/index
+  ROUTE-POLICY-006: /framework.php#/mod_policy/add_translate/index
+  ROUTE-POLICY-008: /framework.php#/mod_policy/security/index
+  ROUTE-POLICY-009: /framework.php#/mod_policy/ddos/index
+  ROUTE-POLICY-010: /framework.php#/mod_policy/encrypt/index
+  ROUTE-POLICY-012: /framework.php#/mod_policy/flow_manage/index
+  ROUTE-POLICY-013: /framework.php#/mod_policy/virtual_circuit/index
+  ROUTE-POLICY-016: /framework.php#/mod_policy/user_policy/user_management/index
+  ROUTE-POLICY-017: /framework.php#/mod_policy/user_policy/user_management/import_users
+  ROUTE-POLICY-018: /framework.php#/mod_policy/ad_sync/index
+  ROUTE-POLICY-020: /framework.php#/mod_policy/user_policy/new_user_auth_option/index
+  ROUTE-POLICY-021: /framework.php#/mod_policy/auth_option/index
+  ROUTE-POLICY-022: /framework.php#/mod_policy/third_part_server/index
+  ROUTE-POLICY-023: /framework.php#/mod_policy/sys_redirect_page_editor/index
+  ROUTE-OBJECT-001: /framework.php#/mod_policy/network_object/index
+  ROUTE-OBJECT-002: /framework.php#/mod_business/link_detects/index
+  ROUTE-OBJECT-003: /framework.php#/mod_policy/service/index
+  ROUTE-OBJECT-005: /framework.php#/mod_policy/policy_template/ips/index
+  ROUTE-OBJECT-006: /framework.php#/mod_policy/web_app_protection/index
+  ROUTE-OBJECT-007: /framework.php#/mod_policy/policy_template/intimidate/index
+  ROUTE-OBJECT-008: /framework.php#/mod_policy/contsec/safe/index
+  ROUTE-OBJECT-010: /framework.php#/mod_policy/security_rule/index
+  ROUTE-OBJECT-011: /framework.php#/mod_policy/custom_rule/index
+  ROUTE-OBJECT-013: /framework.php#/mod_policy/identify_rule/index
+  ROUTE-OBJECT-014: /framework.php#/mod_policy/url_library/index
+  ROUTE-OBJECT-015: /framework.php#/mod_policy/filetype_library/index
+  ROUTE-OBJECT-016: /framework.php#/mod_policy/ip_address/index
+  ROUTE-OBJECT-017: /framework.php#/mod_policy/time_plan/index
+  ROUTE-NETWORK-001: /framework.php#/mod_policy/interface/index
+  ROUTE-NETWORK-002: /framework.php#/mod_business/zone/index
+  ROUTE-NETWORK-004: /framework.php#/mod_policy/net_router/index
+  ROUTE-NETWORK-005: /framework.php#/mod_policy/net_router/policy/page
+  ROUTE-NETWORK-006: /framework.php#/mod_policy/net_router/multicast_route/index
+  ROUTE-NETWORK-007: /framework.php#/mod_business/net_router/ospf/page
+  ROUTE-NETWORK-008: /framework.php#/mod_policy/net_router/rip/index
+  ROUTE-NETWORK-009: /framework.php#/mod_policy/net_router/bgp/index
+  ROUTE-NETWORK-010: /framework.php#/mod_policy/net_router/view_router/index
+  ROUTE-NETWORK-011: /framework.php#/mod_policy/net_router/route_test/index
+  ROUTE-NETWORK-012: /framework.php#/mod_policy/net_router/visit_list/index
+  ROUTE-NETWORK-013: /framework.php#/mod_policy/net_router/route_map/index
+  ROUTE-NETWORK-014: /framework.php#/mod_policy/virtual_cabel/index
+  ROUTE-NETWORK-016: /framework.php#/mod_business/dns_setting/index
+  ROUTE-NETWORK-017: /framework.php#/mod_business/dns_transparent/index
+  ROUTE-NETWORK-018: /framework.php#/mod_business/dns_ddns/index
+  ROUTE-NETWORK-020: /framework.php#/mod_business/dhcp_setting/index
+  ROUTE-NETWORK-021: /framework.php#/mod_business/arp/index
+  ROUTE-NETWORK-022: /framework.php#/mod_policy/networkconfig/advance/index
+  ROUTE-NETWORK-024: /framework.php#/mod_policy/sslvpn/online_cluster
+  ROUTE-NETWORK-025: /framework.php#/mod_policy/sslvpn/gateway
+  ROUTE-NETWORK-026: /framework.php#/mod_policy/sslvpn/user_mrg
+  ROUTE-NETWORK-027: /framework.php#/mod_policy/sslvpn/res_manage
+  ROUTE-NETWORK-028: /framework.php#/mod_policy/sslvpn/role_manage
+  ROUTE-NETWORK-029: /framework.php#/mod_policy/sslvpn/sys_options
+  ROUTE-NETWORK-030: /framework.php#/mod_policy/sslvpn/vips_setting
+  ROUTE-NETWORK-031: /framework.php#/mod_policy/sslvpn/login_strategy
+  ROUTE-NETWORK-032: /framework.php#/mod_policy/sslvpn/auth_manage
+  ROUTE-NETWORK-033: /framework.php#/mod_policy/sslvpn/setout_cert
+  ROUTE-NETWORK-034: /framework.php#/mod_policy/sslvpn/source_opt
+  ROUTE-NETWORK-035: /framework.php#/mod_policy/sslvpn/domain_resolution
+  ROUTE-SYSTEM-002: /framework.php#/mod_system/sys_cfg/index
+  ROUTE-SYSTEM-003: /framework.php#/mod_system/network_cfg/index
+  ROUTE-SYSTEM-004: /framework.php#/mod_system/sys_cfg/sys_smtp/index
+  ROUTE-SYSTEM-005: /framework.php#/mod_system/sys_cfg/system_time/index
+  ROUTE-SYSTEM-006: /framework.php#/mod_system/ntp_secret_key/index
+  ROUTE-SYSTEM-007: /framework.php#/mod_business/hosts/index
+  ROUTE-SYSTEM-008: /framework.php#/mod_system/sys_cfg/authorization_manage/index
+  ROUTE-SYSTEM-009: /framework.php#/mod_system/sys_cfg/privacy_agreement/index
+  ROUTE-SYSTEM-010: /framework.php#/mod_system/maintain_update/index
+  ROUTE-SYSTEM-012: /framework.php#/mod_monitor/troubleshooting/index
+  ROUTE-SYSTEM-013: /framework.php#/mod_monitor/analysis_tools/index
+  ROUTE-SYSTEM-014: /framework.php#/mod_monitor/system_fault_log/index
+  ROUTE-SYSTEM-015: /framework.php#/mod_business/snmp_setting/index
+  ROUTE-SYSTEM-016: /framework.php#/mod_system/sys_admin/index
+  ROUTE-SYSTEM-018: /framework.php#/mod_system/backup_restore/index
+  ROUTE-SYSTEM-019: /framework.php#/mod_system/gcs_show_web_upd/index
+  ROUTE-SYSTEM-020: /framework.php#/mod_system/reboot/index
+  ROUTE-SYSTEM-021: /framework.php#/mod_system/patch_update/index
+  ROUTE-SYSTEM-022: /framework.php#/mod_business/high_avaliability/index
+  ROUTE-SYSTEM-024: /framework.php#/mod_system/sys_advance_cfg/index
+apis:
+  API-NETWORK-OBJECTS-LIST:
+    method: GET
+    path: /api/v1/namespaces/public/ipgroups
+  API-SERVER-IDENTIFICATION-LIST:
+    method: GET
+    path: /api/v1/namespaces/public/netidentify/identifyservices
+  API-TIME-PLAN-SINGLE-LIST:
+    method: GET
+    path: /api/v1/namespaces/public/schedules?_dc={cache_token}&_start=0&_length=50&scheduleType=SINGLE
+  API-TIME-PLAN-RECURRING-LIST:
+    method: GET
+    path: /api/v1/namespaces/public/schedules?_dc={cache_token}&_start=0&_length=50&scheduleType=PERIODICAL
+  API-TIME-PLAN-CREATE-SINGLE:
+    method: POST
+    path: /api/v1/namespaces/public/schedules
+  API-TIME-PLAN-DELETE:
+    method: DELETE
+    path: /api/v1/namespaces/public/schedules/{name}
+  API-TIME-PLAN-UPDATE:
+    method: PATCH
+    path: /api/v1/namespaces/public/schedules/{name}
+  API-APPCON-FILTER:
+    method: POST
+    path: /api/v1/namespaces/public/wrapper/allappcontrol/policys/filter
+  API-APPCON-LIST:
+    method: GET
+    path: /api/v1/namespaces/public/wrapper/allappcontrol/policys
+  API-APPCON-DETAIL:
+    method: GET
+    path: /api/v1/namespaces/public/wrapper/allappcontrol/policys/{name}
+  API-APPCON-CREATE:
+    method: POST
+    path: /api/v1/namespaces/public/wrapper/appcontrols/policys
+  API-APPCON-EDIT:
+    method: PATCH
+    path: /api/v1/namespaces/public/wrapper/appcontrols/policys/{name}
+  API-APPCON-STATUS:
+    method: PATCH
+    path: /api/v1/namespaces/public/wrapper/appcontrols/policys/{name}
+  API-APPCON-DELETE:
+    method: POST
+    path: /api/batch/v1/namespaces/public/wrapper/allappcontrol/policys?_method=delete
+  API-APPCON-MOVE:
+    method: PATCH
+    path: /api/v1/namespaces/public/wrapper/allappcontrol/policys/{name}
+  API-APPCON-REF:
+    method: GET
+    path: /api/v1/namespaces/public/ref/singleschedule/{name}
+targets:
+  management-navigation:
+    by: css
+    selector: header [role=menuitem]
+  login-username:
+    by: css
+    selector: input[name=user]
+  login-password:
+    by: css
+    selector: input[type=password]
+  login-submit:
+    by: role
+    role: button
+    name: 立即登录
+    exact: true
+  application-policy-table:
+    by: css
+    selector: .x-grid3-hd-inner
+  network-objects-name:
+    by: css
+    selector: main .x-grid3-hd-inner:visible:text-is("名称")
+  server-identification-tab:
+    by: css
+    selector: :is([role=tab], .x-tab-right):visible:has-text("服务器识别")
+  identified-server-address:
+    by: css
+    selector: main .x-grid3-hd-inner:visible:text-is("服务器IP")
+  object-search:
+    by: css
+    selector: main input[placeholder="搜索关键字"]:visible
+  object-empty:
+    by: css
+    selector: main .x-grid-empty:visible
+  object-add:
+    by: css
+    selector: main button:visible:has-text("新增")
+  object-address:
+    by: css
+    selector: .x-menu:visible :text-is("地址")
+  address-name:
+    by: css
+    selector: .x-window:visible input[placeholder="请输入名称"]
+  address-invalid:
+    by: css
+    selector: .x-window:visible input[placeholder="请输入名称"].x-form-invalid
+  address-cancel:
+    by: css
+    selector: .x-window:visible button:visible:has-text("取消")
+  time-plan-single-tab:
+    by: css
+    selector: :is([role=tab], .x-tab-right):visible:has-text("单次时间计划")
+  time-plan-recurring-tab:
+    by: css
+    selector: :is([role=tab], .x-tab-right):visible:has-text("循环时间计划")
+  time-plan-single-list:
+    by: css
+    selector: main .x-grid3-hd-inner:visible:text-is("名称")
+  time-plan-recurring-list:
+    by: css
+    selector: main .x-grid3-hd-inner:visible:text-is("周期时间")
+  time-plan-add:
+    by: css
+    selector: main button:visible:has-text("新增")
+  time-plan-name:
+    by: css
+    selector: .x-window:visible input[placeholder="请输入名称"]
+  time-plan-description:
+    by: css
+    selector: .x-window:visible textarea
+  time-plan-submit:
+    by: css
+    selector: .x-window:visible button:visible:has-text("确定")
+  time-plan-cancel:
+    by: css
+    selector: .x-window:visible button:visible:has-text("取消")
+  time-plan-delete-row:
+    by: css
+    selector: main .x-grid3-row:has-text("${resources.sample}") [actionname="delete"]
+  time-plan-delete-confirm:
+    by: css
+    selector: .x-window:visible button:visible:has-text("确定")
+  time-plan-refresh:
+    by: css
+    selector: main button:visible:has-text("刷新")
+  time-plan-row-by-name:
+    by: css
+    selector: main .x-grid3-row:has-text("${resources.sample}")
+  time-plan-empty:
+    by: css
+    selector: main .x-grid-empty:visible
+  time-plan-empty-name-feedback:
+    by: css
+    selector: .x-window:visible:has-text("名称：该输入项不允许为空")
+  time-plan-segment-add:
+    by: css
+    selector: .x-window:visible:has-text("新增循环时间计划") button:visible:has-text("新增")
+  time-plan-week:
+    by: css
+    selector: .x-window.effect-time-window:visible input[name="week"]
+  time-plan-segment-submit:
+    by: css
+    selector: .x-window.effect-time-window:visible button:visible:has-text("确定")
+  time-plan-empty-segment-feedback:
+    by: css
+    selector: .x-window:visible:has-text("时间段列表：时间段不允许为空")
+  time-plan-delete-cancel:
+    by: css
+    selector: .x-window:visible button:visible:has-text("取消")
+  time-plan-edit-row:
+    by: css
+    selector: main .x-grid3-row:has-text("${resources.recurring}") [actionname="modify"]
+  policy-table-title:
+    by: css
+    selector: main .x-grid3-hd-inner:visible:text-is("名称")
+  policy-keyword:
+    by: css
+    selector: main input[placeholder="搜索关键字"]:visible >> nth=-1
+  policy-empty:
+    by: css
+    selector: main .x-grid3-row:visible
+  policy-add:
+    by: css
+    selector: main button:visible:has-text("新增")
+  policy-draft:
+    by: css
+    selector: .x-window:has(input[placeholder="请输入名称"])
+  policy-name:
+    by: css
+    selector: .x-window:visible input[placeholder="请输入名称"]
+  policy-description:
+    by: css
+    selector: .x-window:visible textarea
+  policy-cancel:
+    by: role
+    role: button
+    name: 取消
+    exact: true
+    scope_selector: .x-window:visible:has(input[placeholder="请输入名称"])
+  policy-submit:
+    by: role
+    role: button
+    name: 确定
+    exact: true
+    scope_selector: .x-window:visible:has(input[placeholder="请输入名称"])
+  policy-notice:
+    by: css
+    selector: .x-window:visible:has-text("该输入项不允许为空"), .x-window:visible:has-text("已存在")
+visual:
+  management-shell:
+    header_nav: header [role=menuitem]
+    sidebar: aside
+    content: main
+  login:
+    login_username: input[name=user]
+    login_submit: button:has-text("立即登录")
+  application-policy:
+    content: main
+  FRAMEWORK:
+    header_nav: header [role=menuitem]
+    sidebar: aside
+    content: main
+    login_username: input[name=user]
+    login_submit: button.uedc-ppkg-login_product-submit
+    right_panel: .uedc-ppkg-login_logbox
+    login_center: .uedc-ppkg-login_logbox-inner-table
+    login_title: .uedc-ppkg-login_product-name
+    login_version: .uedc-ppkg-login_product-version-text
+    login_form: form.uedc-ppkg-login_product-form
+    login_agreement: input[type=checkbox]
+  PAGE-POLICY-002:
+    content: main
+    table_headers: main .x-grid3-hd-inner
+    toolbar_actions: main button
+interactions:
+  time-plan-single-list:
+    observe:
+    - action: wait
+      target: time-plan-single-list
+  time-plan-recurring-tab:
+    open:
+    - action: click
+      target: time-plan-recurring-tab
+  time-plan-add:
+    open:
+    - action: click
+      target: time-plan-add
+  time-plan-cancel:
+    cancel:
+    - action: click
+      target: time-plan-cancel
+  server-identification-tab:
+    open:
+    - action: click
+      target: server-identification-tab
+  object-search:
+    filter:
+    - action: fill
+      target: object-search
+      value: ${input}
+    - action: press
+      target: object-search
+      value: Enter
+  object-empty:
+    observe:
+    - action: wait
+      target: object-empty
+  object-add:
+    open:
+    - action: click
+      target: object-add
+  object-address:
+    open:
+    - action: click
+      target: object-address
+  address-cancel:
+    cancel:
+    - action: click
+      target: address-cancel
+  address-name:
+    set:
+    - action: fill
+      target: address-name
+      value: ${input}
+    - action: press
+      target: address-name
+      value: Tab
+  identified-server-address:
+    observe:
+    - action: wait
+      target: identified-server-address
+  network-objects-name:
+    observe:
+    - action: wait
+      target: network-objects-name
+    sort:
+    - action: click
+      target: network-objects-name
+  policy-table-title:
+    observe:
+    - action: wait
+      target: policy-table-title
+  policy-empty:
+    observe:
+    - action: wait
+      target: policy-empty
+  policy-keyword:
+    filter:
+    - action: fill
+      target: policy-keyword
+      value: ${input}
+    - action: press
+      target: policy-keyword
+      value: Enter
+  policy-add:
+    open:
+    - action: click
+      target: policy-add
+  policy-name:
+    set:
+    - action: fill
+      target: policy-name
+      value: ${input}
+  policy-cancel:
+    cancel:
+    - action: click
+      target: policy-cancel
+  policy-submit:
+    confirm:
+    - action: click
+      target: policy-submit

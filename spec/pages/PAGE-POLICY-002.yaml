@@ -1,0 +1,68 @@
+version: 1
+page_id: PAGE-POLICY-002
+menu_id: NAV-POLICY-002
+component_measurements: pages/PAGE-POLICY-002.components.json
+visual:
+  acceptance:
+    route: ROUTE-POLICY-002
+    viewports:
+    - width: 1440
+      height: 900
+    authenticated: true
+    ready: policy-table-title
+  density:
+    table_header_height: 32
+  toolbar_controls:
+    buttons:
+    - 新增
+    - 删除
+    - 启用
+    - 禁用
+    - 移动
+document: pages/PAGE-POLICY-002.md
+requirement_id: REQ-2002
+anchors:
+  policy-table-title:
+    description: 策略名称列标题
+  policy-keyword:
+    description: 策略关键字筛选框
+  policy-empty:
+    description: 策略列表结果行
+  policy-add:
+    description: 新增策略入口
+  policy-draft:
+    description: 策略新增或编辑表单
+  policy-name:
+    description: 策略名称输入框
+  policy-description:
+    description: 策略描述输入框
+  policy-schedule:
+    description: 策略的生效时间选择器
+  policy-source:
+    description: 源网络对象选择器
+  policy-destination:
+    description: 目的网络对象选择器
+  policy-disabled:
+    description: 禁用状态选项
+  policy-enabled:
+    description: 启用状态选项
+  policy-submit:
+    description: 策略草稿提交按钮
+  policy-cancel:
+    description: 策略草稿取消按钮
+  policy-notice:
+    description: 策略校验或提交反馈
+  policy-row:
+    description: 按本例唯一名称匹配策略行
+  policy-edit:
+    description: 本例策略行的编辑入口
+  policy-delete:
+    description: 选中本例策略后的删除入口
+  policy-delete-confirm:
+    description: 删除确认对话框
+  policy-move:
+    description: 选中本例策略后的移动菜单
+  policy-move-dialog:
+    description: 指定位置移动对话框
+  policy-pair-order:
+    description: 两条相邻测试策略的列表顺序

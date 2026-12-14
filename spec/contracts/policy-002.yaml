@@ -1,0 +1,327 @@
+contracts:
+- id: API-APPCON-FILTER
+  operation: read
+  description: 筛选应用控制策略
+  request:
+    fields:
+      keyword:
+        type: string
+        computed: true
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true
+          itemLength:
+            type: integer
+            computed: true
+          items:
+            type: array
+            item_fields:
+              uuid:
+                type: string
+                maps_to: ApplicationControlPolicy.uuid
+              name:
+                type: string
+                maps_to: ApplicationControlPolicy.name
+              description:
+                type: string
+                maps_to: ApplicationControlPolicy.description
+              position:
+                type: integer
+                maps_to: ApplicationControlPolicy.position
+              enable:
+                type: boolean
+                maps_to: ApplicationControlPolicy.enabled
+              group:
+                type: string
+                maps_to: ApplicationControlPolicy.group
+              src:
+                type: object
+                maps_to: ApplicationControlPolicy.source
+                fields:
+                  srcAddrs:
+                    type: array
+                    maps_to: ApplicationControlPolicy.source
+              dst:
+                type: object
+                maps_to: ApplicationControlPolicy.destination
+                fields:
+                  dstAddrs:
+                    type: array
+                    maps_to: ApplicationControlPolicy.destination
+              schedule:
+                type: string
+                maps_to: ApplicationControlPolicy.schedule
+- id: API-APPCON-LIST
+  operation: read
+  description: 读取应用控制策略列表
+  request:
+    fields: {}
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true
+          itemLength:
+            type: integer
+            computed: true
+          items:
+            type: array
+            item_fields:
+              uuid:
+                type: string
+                maps_to: ApplicationControlPolicy.uuid
+              name:
+                type: string
+                maps_to: ApplicationControlPolicy.name
+              description:
+                type: string
+                maps_to: ApplicationControlPolicy.description
+              position:
+                type: integer
+                maps_to: ApplicationControlPolicy.position
+              enable:
+                type: boolean
+                maps_to: ApplicationControlPolicy.enabled
+              group:
+                type: string
+                maps_to: ApplicationControlPolicy.group
+              src:
+                type: object
+                maps_to: ApplicationControlPolicy.source
+                fields:
+                  srcAddrs:
+                    type: array
+                    maps_to: ApplicationControlPolicy.source
+              dst:
+                type: object
+                maps_to: ApplicationControlPolicy.destination
+                fields:
+                  dstAddrs:
+                    type: array
+                    maps_to: ApplicationControlPolicy.destination
+              schedule:
+                type: string
+                maps_to: ApplicationControlPolicy.schedule
+- id: API-APPCON-DETAIL
+  operation: read
+  description: 按名称读取指定策略
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: ApplicationControlPolicy.name
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+      data:
+        type: object
+        fields:
+          uuid:
+            type: string
+            maps_to: ApplicationControlPolicy.uuid
+          name:
+            type: string
+            maps_to: ApplicationControlPolicy.name
+          description:
+            type: string
+            maps_to: ApplicationControlPolicy.description
+          position:
+            type: integer
+            maps_to: ApplicationControlPolicy.position
+          enable:
+            type: boolean
+            maps_to: ApplicationControlPolicy.enabled
+          group:
+            type: string
+            maps_to: ApplicationControlPolicy.group
+          src:
+            type: object
+            maps_to: ApplicationControlPolicy.source
+            fields:
+              srcAddrs:
+                type: array
+                maps_to: ApplicationControlPolicy.source
+          dst:
+            type: object
+            maps_to: ApplicationControlPolicy.destination
+            fields:
+              dstAddrs:
+                type: array
+                maps_to: ApplicationControlPolicy.destination
+          schedule:
+            type: string
+            maps_to: ApplicationControlPolicy.schedule
+- id: API-APPCON-CREATE
+  operation: create
+  description: 新增一个禁用的测试策略
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: ApplicationControlPolicy.name
+      description:
+        type: string
+        maps_to: ApplicationControlPolicy.description
+      enable:
+        type: boolean
+        maps_to: ApplicationControlPolicy.enabled
+      src:
+        type: object
+        maps_to: ApplicationControlPolicy.source
+        fields:
+          srcAddrs:
+            type: array
+            maps_to: ApplicationControlPolicy.source
+      dst:
+        type: object
+        maps_to: ApplicationControlPolicy.destination
+        fields:
+          dstAddrs:
+            type: array
+            maps_to: ApplicationControlPolicy.destination
+      schedule:
+        type: string
+        maps_to: ApplicationControlPolicy.schedule
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+  idempotency:
+    status: unobserved
+    reason: 本轮未核实幂等键。
+  concurrency:
+    status: unobserved
+    reason: 本轮未核实并发锁。
+  errors:
+  - E_APPCON_DUPLICATE
+- id: API-APPCON-EDIT
+  operation: update
+  description: 修改策略描述
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: ApplicationControlPolicy.name
+      description:
+        type: string
+        maps_to: ApplicationControlPolicy.description
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+  idempotency:
+    status: unobserved
+    reason: 本轮未核实幂等键。
+  concurrency:
+    status: unobserved
+    reason: 本轮未核实并发锁。
+- id: API-APPCON-STATUS
+  operation: update
+  description: 保存策略启用状态
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: ApplicationControlPolicy.name
+      enable:
+        type: boolean
+        maps_to: ApplicationControlPolicy.enabled
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+  idempotency:
+    status: unobserved
+    reason: 本轮未核实幂等键。
+  concurrency:
+    status: unobserved
+    reason: 本轮未核实并发锁。
+- id: API-APPCON-DELETE
+  operation: delete
+  description: 删除所选策略
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: ApplicationControlPolicy.name
+  response:
+    status:
+      observation: ui_only
+      reason: 以刷新后的策略列表和计划引用读回核对删除。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 本轮未核实幂等键。
+  concurrency:
+    status: unobserved
+    reason: 本轮未核实并发锁。
+- id: API-APPCON-MOVE
+  operation: update
+  description: 调整同组策略的相对顺序
+  request:
+    fields:
+      name:
+        type: string
+        maps_to: ApplicationControlPolicy.name
+      position:
+        type: integer
+        maps_to: ApplicationControlPolicy.position
+      group:
+        type: string
+        maps_to: ApplicationControlPolicy.group
+  response:
+    status:
+      observation: ui_only
+      reason: 以刷新后页面顺序和接口位置核对移动结果。
+    fields: {}
+  idempotency:
+    status: unobserved
+    reason: 本轮未核实幂等键。
+  concurrency:
+    status: unobserved
+    reason: 本轮未核实并发锁。
+- id: API-APPCON-REF
+  operation: read
+  description: 读取单次计划的引用列表
+  request:
+    fields:
+      schedule:
+        type: string
+        maps_to: ApplicationControlPolicy.schedule
+  response:
+    status: 200
+    fields:
+      code:
+        type: integer
+        computed: true
+      data:
+        type: object
+        fields:
+          totalItems:
+            type: integer
+            computed: true

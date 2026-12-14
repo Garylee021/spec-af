@@ -1,0 +1,29 @@
+initial: ST-TIME-PLAN-LIST
+states:
+- id: ST-TIME-PLAN-LIST
+  name: 单次或循环时间计划列表
+  transitions:
+  - event: 新增
+    to: ST-TIME-PLAN-DRAFT
+  - event: 行内编辑
+    to: ST-TIME-PLAN-DRAFT
+  - event: 行内删除
+    to: ST-TIME-PLAN-DELETE-CONFIRM
+  - event: 切换类型页签
+    to: ST-TIME-PLAN-LIST
+- id: ST-TIME-PLAN-DRAFT
+  name: 计划新增或编辑表单
+  transitions:
+  - event: 取消
+    to: ST-TIME-PLAN-LIST
+  - event: 提交成功并刷新
+    to: ST-TIME-PLAN-LIST
+  - event: 提交失败
+    to: ST-TIME-PLAN-DRAFT
+- id: ST-TIME-PLAN-DELETE-CONFIRM
+  name: 删除确认框
+  transitions:
+  - event: 取消
+    to: ST-TIME-PLAN-LIST
+  - event: 确认并刷新
+    to: ST-TIME-PLAN-LIST

@@ -1,0 +1,12 @@
+version: 1
+id: COMMON-AUTH
+name: 登录与会话
+status: observed
+scope: 当前中文界面，协议可见
+sources:
+- architecture/frontend/login-baseline.yaml#sample
+- architecture/backend/conventions.yaml#auth
+rules:
+- 取消协议勾选后禁用登录。恢复勾选并空表提交时提示请输入用户名。正常登录进入管理框架。
+pending:
+- 注销、失效时限和其他角色的可见范围。

@@ -1,0 +1,658 @@
+id: REQ-17
+name: 管理单次与循环时间计划
+description:
+  text: 操作者可查看单次及循环时间计划列表，创建、编辑和删除时间计划。两类计划的页面新增、读回、编辑、取消、删除及引用保护均已采集；当前实测引用方为应用控制策略。
+inventory_refs:
+- ROUTE-OBJECT-017
+page_id: PAGE-OBJECT-017
+page_spec: pages/PAGE-OBJECT-017.yaml
+uses:
+  common:
+  - COMMON-AUTH
+  - COMMON-PAGINATION
+  - COMMON-LIST
+  - COMMON-FORM
+  - COMMON-DIALOG
+  - COMMON-CRUD
+  entities:
+  - TimePlan
+  contracts:
+  - API-TIME-PLAN-REF-SINGLE
+  - API-TIME-PLAN-REF-RECURRING
+  - API-TIME-PLAN-SINGLE-LIST
+  - API-TIME-PLAN-RECURRING-LIST
+  - API-TIME-PLAN-CREATE-SINGLE
+  - API-TIME-PLAN-DELETE
+  - API-TIME-PLAN-CREATE-RECURRING
+  - API-TIME-PLAN-UPDATE
+scenario:
+- id: SCE-17
+  name: 读取两类时间计划列表
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-17.1
+    given: 已登录并进入时间计划页面
+    when: 分别打开单次和循环计划页签
+    then: 两个列表均显示对应列标题且加载成功；初始单次总数为0，循环总数为2。
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-OBJECT-017
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-single-list
+      intent: observe
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-recurring-tab
+      intent: open
+    expect:
+    - target: ui @time-plan-single-list
+      assert: visible == true
+    - target: ui @time-plan-recurring-list
+      assert: visible == true
+    common_expect:
+    - id: COMMON-PAGINATION
+      target: api API-TIME-PLAN-SINGLE-LIST
+    - id: COMMON-PAGINATION
+      target: api API-TIME-PLAN-RECURRING-LIST
+    effects:
+    - read
+    execution:
+      authenticated: true
+      observe:
+      - API-TIME-PLAN-SINGLE-LIST
+      - API-TIME-PLAN-RECURRING-LIST
+- id: SCE-18
+  name: 新增单次计划并清理
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-17.2
+    given: 已登录，使用唯一 MirrorSpec 前缀名称；开始和结束时间取页面预填的同一时刻。
+    when: 填写名称和描述，提交单次计划。
+    then: 表单关闭，刷新后列表出现唯一名称且显示提交的时间和描述。
+    effects:
+    - write
+    write_contracts:
+    - API-TIME-PLAN-CREATE-SINGLE
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-017
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-add
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-name
+      intent: set
+      value: ${resources.sample}
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-description
+      intent: set
+      value: MirrorSpec temporary acceptance record
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-submit
+      intent: confirm
+    expect:
+    - target: ui @time-plan-row-by-name
+      assert: visible == true
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-refresh
+        intent: refresh
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == true
+    cleanup_note: 页面行内删除本例资源并确认；刷新核对唯一名称已消失。
+    resources:
+    - id: sample
+      name: sample
+      cleanup:
+        api: API-TIME-PLAN-DELETE
+        params:
+          name: ${resources.sample}
+    negative:
+    - given: 名称留空，其他时间字段保留页面默认值。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-add
+        intent: open
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-name
+        intent: set
+        value: ''
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-submit
+        intent: confirm
+      expect:
+      - target: ui @time-plan-empty-name-feedback
+        assert: visible == true
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-017
+  - id: STEP-17.3
+    given: STEP-17.2 创建的本例计划仍在列表中且未被引用。
+    when: 点击该行删除并确认。
+    then: 刷新后唯一测试计划不再出现。
+    effects:
+    - write
+    write_contracts:
+    - API-TIME-PLAN-DELETE
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-017
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-delete-row
+      intent: delete
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-delete-confirm
+      intent: confirm
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-refresh
+        intent: refresh
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == false
+    expect:
+    - target: ui @time-plan-row-by-name
+      assert: visible == true
+    negative:
+    - given: 本例计划存在且未被引用。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-delete-row
+        intent: delete
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-delete-confirm
+        intent: cancel
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == true
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-017
+- id: SCE-19
+  name: 取消新增计划草稿
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-17.4
+    given: 已登录。
+    when: 打开新增表单后取消。
+    then: 表单关闭，列表维持可见且未创建记录。
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-OBJECT-017
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-add
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-cancel
+      intent: cancel
+    expect:
+    - target: ui @time-plan-name
+      assert: visible == false
+    effects:
+    - read
+    execution:
+      authenticated: true
+      observe:
+      - API-TIME-PLAN-SINGLE-LIST
+    common_expect:
+    - id: COMMON-PAGINATION
+      target: api API-TIME-PLAN-SINGLE-LIST
+- id: SCE-20
+  name: 新增并删除循环时间计划
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-17.5
+    given: 已登录并使用唯一 MirrorSpec 前缀名称；选择全年生效。
+    when: 新增循环计划，增加周一 08:00:00 至 18:00:00 时段后提交。
+    then: 刷新后计划行显示全年、周一、08:00:00 至 18:00:00 及描述。
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-recurring-tab
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-add
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-name
+      intent: set
+      value: ${resources.recurring}
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-description
+      intent: set
+      value: MirrorSpec temporary recurring acceptance record
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-segment-add
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-week
+      intent: select
+      value: 周一
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-segment-submit
+      intent: confirm
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-submit
+      intent: confirm
+    expect:
+    - target: ui @time-plan-row-by-name
+      assert: visible == true
+    effects:
+    - write
+    write_contracts:
+    - API-TIME-PLAN-CREATE-RECURRING
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-017
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-refresh
+        intent: refresh
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == true
+    negative:
+    - given: 名称与时间段均留空。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-add
+        intent: open
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-submit
+        intent: confirm
+      expect:
+      - target: ui @time-plan-empty-name-feedback
+        assert: visible == true
+      - target: ui @time-plan-empty-segment-feedback
+        assert: visible == true
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-017
+    cleanup_note: 页面行内删除本例资源并确认；刷新核对名称消失。
+    resources:
+    - id: recurring
+      name: recurring
+      cleanup:
+        api: API-TIME-PLAN-DELETE
+        params:
+          name: ${resources.recurring}
+  - id: STEP-17.6
+    given: STEP-17.5 创建的本例计划存在且未被引用。
+    when: 行内删除后先取消确认，再重新删除并确认。
+    then: 取消确认后计划仍显示；再次确认后刷新列表，计划消失。
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-delete-row
+      intent: delete
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-delete-cancel
+      intent: cancel
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-delete-row
+      intent: delete
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-delete-confirm
+      intent: confirm
+    expect:
+    - target: ui @time-plan-row-by-name
+      assert: visible == true
+    effects:
+    - write
+    write_contracts:
+    - API-TIME-PLAN-DELETE
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-017
+    negative:
+    - given: 删除确认框已打开。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-delete-cancel
+        intent: cancel
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == true
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-017
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-refresh
+        intent: refresh
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == false
+- id: SCE-21
+  name: 编辑循环计划及取消编辑
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-17.7
+    given: 已登录，并在隔离数据集中准备唯一的非预置、未被引用循环计划。
+    when: 将描述改为 MirrorSpec recurring edited description 并提交。
+    then: 刷新后原名称仍在，描述变为新值，周期和生效范围保持不变。
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-recurring-tab
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-edit-row
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-description
+      intent: set
+      value: MirrorSpec recurring edited description
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-submit
+      intent: confirm
+    expect:
+    - target: ui @time-plan-row-by-name
+      assert: visible == true
+    effects:
+    - write
+    write_contracts:
+    - API-TIME-PLAN-UPDATE
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-017
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-refresh
+        intent: refresh
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == true
+    negative:
+    - given: 编辑表单已打开，原描述已读回。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-description
+        intent: set
+        value: MirrorSpec cancelled edit should not persist
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-cancel
+        intent: cancel
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-refresh
+        intent: refresh
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == true
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-017
+    resources:
+    - id: recurring
+      name: recurring
+      cleanup:
+        api: API-TIME-PLAN-DELETE
+        params:
+          name: ${resources.recurring}
+- id: SCE-22
+  name: 编辑单次计划及取消编辑
+  fixtures:
+  - isolated-evaluator
+  steps:
+  - id: STEP-17.8
+    given: 已登录并使用隔离集合中唯一、非预置且未被引用的单次计划。
+    when: 修改描述并提交；再次打开编辑表单修改草稿后取消。
+    then: 首次刷新后显示已保存描述；取消第二次编辑并刷新后，描述仍为首次保存值。
+    do:
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-single-tab
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-edit-row
+      intent: open
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-description
+      intent: set
+      value: MirrorSpec single edited description
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-submit
+      intent: confirm
+    expect:
+    - target: ui @time-plan-row-by-name
+      assert: visible == true
+    effects:
+    - write
+    write_contracts:
+    - API-TIME-PLAN-UPDATE
+    acceptance:
+      critical: true
+      must_pass: true
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-017
+    ui_readback:
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-refresh
+        intent: refresh
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == true
+    negative:
+    - given: 编辑表单已打开，原描述已保存。
+      do:
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-description
+        intent: set
+        value: MirrorSpec single cancel draft
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-cancel
+        intent: cancel
+      - action: interact
+        target:
+          by: anchor
+          anchor: time-plan-refresh
+        intent: refresh
+      expect:
+      - target: ui @time-plan-row-by-name
+        assert: visible == true
+      execution:
+        authenticated: true
+        start_route: ROUTE-OBJECT-017
+    resources:
+    - id: single
+      name: single
+      cleanup:
+        api: API-TIME-PLAN-DELETE
+        params:
+          name: ${resources.single}
+- id: SCE-23
+  name: 已引用计划查询与删除保护
+  fixtures:
+  - existing-source-config
+  steps:
+  - id: STEP-17.9
+    given: 已登录；源系统已有单次计划 test-p1 被策略 squid-acess 引用，循环计划 test-week1 被策略 ftp 引用。
+    when: 分别查看两类计划行的引用状态并打开「查看引用」对话框。
+    then: test-p1 列出 squid-acess，test-week1 列出 ftp；来源均为应用控制策略配置页。两行 hasref 为 true，行内删除动作禁用。
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-OBJECT-017
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-quote-status
+      intent: observe
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-quote-dialog
+      intent: open
+    expect:
+    - target: ui @time-plan-disabled-delete
+      assert: disabled == true
+    - target: api API-TIME-PLAN-REF-SINGLE
+      assert: data.items[0].name == squid-acess
+    - target: api API-TIME-PLAN-REF-RECURRING
+      assert: data.items[0].name == ftp
+    effects:
+    - read
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-017
+  - id: STEP-17.10
+    given: 操作者已删除 squid-acess 和 ftp 两条引用策略；test-p1 与 test-week1 时间计划仍存在。
+    when: 刷新两类计划列表并只读查询各自引用关系。
+    then: 两条计划 hasref 均为 false，页面引用状态显示「无」、删除动作启用；两个引用查询均返回 0 条。此步骤不删除时间计划。
+    do:
+    - action: goto
+      target:
+        by: route
+        route: ROUTE-OBJECT-017
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-row-by-name
+      intent: observe
+    - action: interact
+      target:
+        by: anchor
+        anchor: time-plan-refresh
+      intent: refresh
+    expect:
+    - target: ui @time-plan-row-by-name
+      assert: visible == true
+    - target: ui @time-plan-disabled-delete
+      assert: disabled == false
+    - target: api API-TIME-PLAN-REF-SINGLE
+      assert: data.totalItems == 0
+    - target: api API-TIME-PLAN-REF-RECURRING
+      assert: data.totalItems == 0
+    effects:
+    - read
+    execution:
+      authenticated: true
+      start_route: ROUTE-OBJECT-017
