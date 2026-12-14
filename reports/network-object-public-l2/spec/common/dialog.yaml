@@ -1,0 +1,11 @@
+version: 1
+id: COMMON-DIALOG
+name: 弹窗与取消
+status: observed
+scope: 地址编辑和时间计划新增样本
+sources:
+- architecture/frontend/common-interactions.yaml#forms
+rules:
+- 取消退出编辑层。地址描述草稿取消后再次打开，仍显示原值。
+pending:
+- 关闭按钮、未保存提示、多层确认和键盘操作。

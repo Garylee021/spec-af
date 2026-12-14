@@ -1,0 +1,22 @@
+version: 1
+visual:
+  layout_mode: app_shell
+  density:
+    header_height: 64
+    sidebar_width: 224
+  acceptance:
+    route: ROUTE-MANAGEMENT
+    viewports:
+    - width: 1440
+      height: 900
+    authenticated: true
+shell_sample:
+  scope: 1440 × 900 视口。以下数据来自管理框架，业务组件样式以所在页面为准。
+  typography: 页头、侧栏和主区基础字号均为 12 像素。
+  content_width: 1216
+  navigation: 侧栏背景 RGB(26,38,72)，子菜单背景 RGB(19,25,45)，选中项蓝底 RGB(28,110,255) 配白字。
+  item: 菜单行高 32 像素，左内边距 32，右内边距 28。
+  coverage: 当前账号的 82 个菜单叶子已到达，53 个已发现的页签完成切换。到达只确认选中与页面定位。
+navigation_behavior:
+  collapse: 折叠访问控制后当前叶子不可见，重新展开后应用控制策略仍显示选中。
+  search: 展开页头搜索并输入网络对象，出现同名结果。清空后该结果消失，原菜单选中状态保持。

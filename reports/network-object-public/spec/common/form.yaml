@@ -1,0 +1,11 @@
+version: 1
+id: COMMON-FORM
+name: 表单校验
+status: observed
+scope: 网络对象和时间计划的名称输入
+sources:
+- architecture/frontend/common-interactions.yaml#forms
+rules:
+- 填入名称后清空并失焦，悬停出现该输入项不允许为空。
+pending:
+- 字段联动、长度计量、提交失败与纠正。

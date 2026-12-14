@@ -1,0 +1,68 @@
+version: 1
+node: FEAT-NAV-OBJECT-001
+basis: offline_source
+collection: net.netobjs
+operations:
+  address:
+    add: 批量首项新增，调用 Insert。
+    edit: 批量首项按原名称增量修改，调用 Modify。
+    set:
+    - name
+    - description
+    - businessType
+    - addressType
+    - ipRanges
+    - important
+    - dataStatus
+    conditional:
+      ipRanges: 取当前 IPv4 或 IPv6 输入项，模型按 start 与 end 组合去重。
+      important: 业务及用户地址分别取各自的重要性控件，其余取 COMMON。
+      dataStatus: 业务地址的敏感数据识别方式，表单是否发送取决于当前控件。
+    related: 所属组字段从主体请求移除。前端比较新旧列表，对新增和退出的组构造成员增减操作。
+  address_group:
+    add: 直接新增，调用 Insert。
+    edit: 按原名称直接增量修改，调用 Modify。
+    set:
+    - name
+    - description
+    - businessType
+    - addressType
+    - refIpGroup
+    members: 当前地址族所选成员。界面拒绝空成员列表。接口以名称解析引用，模型引用 UUID。
+  domain:
+    add: 复用批量构造器，首项调用 Insert。
+    edit: 复用批量构造器，按原名称调用 Modify。
+    set:
+    - name
+    - description
+    - businessType
+    - addressType
+    - domains
+    - domainsDetectMode
+    transform: 提交前设置 DOMAINS 类型，并将当前地址族输入分割为域名列表。
+  delete:
+    ui: 点击删除后确认。全量对象和已引用行不可选中或删除。
+    single: DELETE 指向单项，按名称定位，调用 Delete。
+    multiple: POST 到批量接口并声明删除操作，主体为名称对象列表，调用 BatchDelete。
+    result: 单项处理后刷新。多项交给批量响应处理器。
+  field_roles:
+    identity: UUID 是模型唯一键，名称有独立唯一索引。编辑按原名称定位。
+    status: hasref、isdefault、showname、pageNum 属于模型标记的状态字段。
+    derived: __ipRanges 与 __refIpGroup 用于组展开。已定位导入转换，普通提交何时重建待验证。
+validation_order:
+  per_changed_item: 名称规则、业务地址总量、用户检查，然后按增改删进入首个失败即返回的分支。
+  add: 名称检查、通用校验、按对象类型核验成员或配额等约束、字段关联检查。
+  modify: 默认对象改名检查、条件名称检查、通用校验、引用相关校验、类型变更检查、完整性及类型分支、字段关联检查。
+  delete: 先检查相关配置依赖，再检查全量对象及默认对象限制。
+  final: 差异项全部通过后才检查集合条数上限。
+  uncertainty: 跨差异项顺序、接口与模型校验先后、错误码及国际化消息需现场复核。
+storage:
+  observed_artifact: sfos/config/os/cfgdb/tena/running/sfcfg.cdb
+  pending: 记录布局、提交时机、重启读回、物理 SQL 表映射。
+notification:
+  flowd: 差量通知，是否等待须结合配置中心默认策略与当前运行设置。
+  afrpc: 全量通知，显式不等待。
+  antiproxy: 命令订阅显式不等待，脚本后台调用 ACL 通知。
+  legacy: 另有转换、日志及对象通知脚本清单。对象脚本声明共享内存更新、URL 与策略加载、WAF 下载及 PVS 更新。
+  audit: 新增、修改和删除有操作日志标记，实际记录与失败审计待验证。
+  pending: 通知链启用情况、顺序、失败重试、组件生效时间。

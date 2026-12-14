@@ -1,0 +1,96 @@
+version: 1
+system_id: Af8095
+nodes:
+- id: FEAT-AUTH
+  name: 登录鉴权
+  kind: auth
+  menu_path: 登录
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}
+- id: FEAT-BACKEND-CORE
+  name: 后端公共骨架
+  kind: backend_core
+  menu_path: 后端框架
+  children: []
+  depends_on: []
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings:
+    conventions: architecture/backend/conventions.yaml
+    common_persistence: architecture/backend/common_persistence.yaml
+    toolchain_skeleton: architecture/backend/toolchain_skeleton.yaml
+- id: FEAT-NAV-OBJECT
+  name: 对象
+  kind: domain
+  menu_path: 对象
+  children:
+  - FEAT-NAV-OBJECT-001
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: in_progress
+  owner: null
+  in_scope: true
+  bindings: {}
+  source_menu_id: NAV-OBJECT
+- id: FEAT-NAV-OBJECT-001
+  name: 网络对象
+  kind: leaf
+  menu_path: 对象 > 网络对象
+  children: []
+  depends_on:
+  - to: FEAT-SHELL
+    type: host_layout
+  - to: FEAT-BACKEND-CORE
+    type: backend_runtime
+  - to: FEAT-AUTH
+    type: auth_precondition
+  status: claimed
+  owner: Gary
+  in_scope: true
+  bindings:
+    module_id: object-001
+    id_prefix: O0
+    entities: entities/object-001.yaml
+    contracts: contracts/object-001.yaml
+    pages: pages/PAGE-OBJECT-001.yaml
+    requirements: requirements/REQ-object-001.yaml
+  source_menu_id: NAV-OBJECT-001
+  fidelity_tier: L2
+- id: FEAT-ROOT
+  name: 系统根
+  kind: root
+  menu_path: ''
+  children:
+  - FEAT-SHELL
+  - FEAT-BACKEND-CORE
+  - FEAT-AUTH
+  - FEAT-NAV-OBJECT
+  depends_on: []
+  status: in_progress
+  owner: null
+  in_scope: true
+  bindings: {}
+- id: FEAT-SHELL
+  name: 公共壳层
+  kind: shell
+  menu_path: 框架
+  children: []
+  depends_on: []
+  status: skeleton
+  owner: null
+  in_scope: true
+  bindings: {}

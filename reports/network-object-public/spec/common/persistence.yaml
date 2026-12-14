@@ -1,0 +1,12 @@
+version: 1
+id: COMMON-PERSISTENCE
+name: 持久化与配置生效
+status: declared
+scope: 配置类业务
+sources:
+- architecture/backend/common_persistence.yaml#configuration_lifecycle
+- architecture/backend/toolchain_skeleton.yaml#change_delivery
+rules:
+- 保存结果、配置读回、订阅通知和组件生效分别核实。
+pending:
+- 实际写入方、恢复点、故障一致性及持久化时机。

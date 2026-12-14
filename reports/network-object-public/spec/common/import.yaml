@@ -1,0 +1,11 @@
+version: 1
+id: COMMON-IMPORT
+name: 文件导入
+status: partial
+scope: 网络对象导入窗口
+sources:
+- architecture/frontend/common-interactions.yaml#forms
+rules:
+- 冲突选项为显示冲突数据、跳过和替换，默认显示冲突数据。
+pending:
+- 文件校验、冲突明细、部分成功与读回。

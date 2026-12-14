@@ -1,0 +1,41 @@
+version: 1
+target_node: FEAT-NAV-OBJECT-001
+deps: include
+steps:
+- step: 1
+  node_id: FEAT-BACKEND-CORE
+  name: 后端公共骨架
+  kind: backend_core
+  mode: implement
+  bindings:
+    conventions: architecture/backend/conventions.yaml
+    common_persistence: architecture/backend/common_persistence.yaml
+    toolchain_skeleton: architecture/backend/toolchain_skeleton.yaml
+  guidance: 搭建后端公共底座（统一响应信封、鉴权/CSRF、公共表与 ScriptRunner 执行边界）
+- step: 2
+  node_id: FEAT-SHELL
+  name: 公共壳层
+  kind: shell
+  mode: implement
+  bindings: {}
+  guidance: 搭建前端公共底座（导航壳层、视觉基线、主题组件令牌）
+- step: 3
+  node_id: FEAT-AUTH
+  name: 登录鉴权
+  kind: auth
+  mode: implement
+  bindings: {}
+- step: 4
+  node_id: FEAT-NAV-OBJECT-001
+  name: 网络对象
+  kind: leaf
+  mode: implement
+  bindings:
+    module_id: object-001
+    id_prefix: O0
+    entities: entities/object-001.yaml
+    contracts: contracts/object-001.yaml
+    errors: errors/object-001.yaml
+    states: states/object-001.yaml
+    pages: pages/PAGE-OBJECT-001.yaml
+    requirements: requirements/REQ-object-001.yaml

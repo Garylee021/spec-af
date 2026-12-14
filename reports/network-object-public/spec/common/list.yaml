@@ -1,0 +1,11 @@
+version: 1
+id: COMMON-LIST
+name: 列表与筛选
+status: observed
+scope: 网络对象列表的已观察交互
+sources:
+- architecture/frontend/common-interactions.yaml#lists
+rules:
+- 无匹配结果显示暂无数据，清空查询恢复列表。表头全选只涉及可勾选行。
+pending:
+- 多条可选行、跨页选择与实际排序次序。

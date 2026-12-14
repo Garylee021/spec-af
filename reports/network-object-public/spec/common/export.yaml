@@ -1,0 +1,12 @@
+version: 1
+id: COMMON-EXPORT
+name: 文件导出
+status: declared
+scope: 报表生成和备份下载
+sources:
+- architecture/backend/toolchain_skeleton.yaml#data_processing
+- architecture/frontend/common-interactions.yaml#other_samples
+rules:
+- 区分生成进度、可下载性和文件内容正确性。
+pending:
+- 文件名、格式、导出筛选范围与下载失败。

@@ -1,0 +1,26 @@
+version: 1
+page_id: PAGE-OBJECT-001
+menu_id: NAV-OBJECT-001
+requirement_id: REQ-1
+anchors:
+  network-objects-name:
+    description: 网络对象列表的名称列
+  server-identification-tab:
+    description: 切换到服务器识别页签
+  identified-server-address:
+    description: 服务器识别列表的服务器地址列
+  object-search:
+    description: 网络对象关键字搜索框
+  object-empty:
+    description: 网络对象无匹配提示
+  object-add:
+    description: 新增对象类型菜单
+  object-address:
+    description: 新增地址入口
+  address-name:
+    description: 地址名称输入框
+  address-invalid:
+    description: 名称校验失败标记
+  address-cancel:
+    description: 取消地址草稿
+document: pages/PAGE-OBJECT-001.md

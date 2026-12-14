@@ -1,0 +1,18 @@
+routes:
+  ROUTE-LOGIN: null
+  ROUTE-MANAGEMENT: null
+  ROUTE-OBJECT-001: null
+apis:
+  API-NETWORK-OBJECTS-LIST: null
+  API-SERVER-IDENTIFICATION-LIST: null
+anchors:
+  address-cancel: null
+  address-invalid: null
+  address-name: null
+  identified-server-address: null
+  network-objects-name: null
+  object-add: null
+  object-address: null
+  object-empty: null
+  object-search: null
+  server-identification-tab: null

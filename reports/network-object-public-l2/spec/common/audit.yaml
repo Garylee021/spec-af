@@ -1,0 +1,12 @@
+version: 1
+id: COMMON-AUDIT
+name: 操作审计
+status: pending
+scope: 配置操作与审计查询
+sources:
+- architecture/backend/conventions.yaml#log_queries
+- architecture/backend/common_persistence.yaml#configuration_lifecycle
+rules:
+- 后续核对操作者、对象、动作、时间和结果是否能与操作对应。
+pending:
+- 无已配对的业务操作与审计记录，成功和失败均待观察。

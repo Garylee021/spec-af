@@ -1,0 +1,39 @@
+version: 1
+selection:
+  console: 独立控制台与嵌入模式使用不同路由集合，分开统计。
+  context: 普通系统和虚拟系统分别读取菜单缓存。初始化时缓存不可用、为空或要求更新时请求菜单树。
+  leaf: 按路由路径匹配菜单树，显示值为 1 时保留叶子，缺值按隐藏处理。
+  branch: 保留仍有子项的分组，默认跳转指向首个保留叶子。
+  presentation: 应用菜单隐藏属性和动态显示规则，过滤空分组后渲染。
+observation:
+  runtime_visible: 当前采集记录中出现该菜单。false 仅代表未观测到。
+  runtime_verified: 已选中菜单且取得页面片段。操作成功需另有证据。
+  counts:
+    standalone: 174
+    observed: 82
+    unobserved: 92
+    embedded_separate: 24
+  identity: 以模式、完整菜单路径和节点 ID 关联，保留原始路由路径供复查。
+  missing_evidence: 未保存逐路径的菜单树显示值，不能确定缺失发生在哪一层。
+comparison:
+  record:
+  - 版本
+  - 模式
+  - 虚拟系统范围
+  - 角色类别
+  - 授权摘要
+  - 部署模式
+  - 功能开关
+  - 路由路径
+  - 树显示值
+  - 最终菜单
+  - 页面到达
+  attribution: 同版本同模式下逐个改变对照条件，或引用可核验的直接判断依据。多个条件同时变化时保留未确认。
+  candidates:
+  - 产品授权
+  - 角色权限
+  - 部署模式
+  - 功能开关
+  - 界面隐藏
+  - 采集遗漏
+  boundary: 菜单可见性与接口操作权限分别取证。

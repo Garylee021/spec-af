@@ -1,0 +1,13 @@
+version: 1
+id: COMMON-CRUD
+name: 增删改查
+status: partial
+scope: 配置对象的读取与变更
+sources:
+- architecture/frontend/common-interactions.yaml#forms
+- architecture/backend/common_persistence.yaml#configuration_lifecycle
+- architecture/backend/conventions.yaml#transactions
+rules:
+- 分别记录操作前状态、提交结果、同一作用域读回和失败后原值。当前已验证读取及取消。
+pending:
+- 新增、修改、删除、引用冲突和部分失败时的最终值。

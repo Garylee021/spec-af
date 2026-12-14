@@ -1,0 +1,302 @@
+version: 1
+status: partial
+context:
+  locale: zh-CN
+  viewport:
+  - 1440
+  - 900
+  pages:
+  - 登录
+  - 网络对象
+  - 时间计划
+  - 应用控制策略
+components:
+  login:
+    observed_states:
+    - normal
+    - hover
+    - pressed
+    - disabled
+    - required_error
+    - corrected
+    details:
+      primary_button:
+        idle: rgb(32, 78, 217)
+        hover: rgb(51, 102, 255)
+        disabled: rgb(221, 221, 221)
+        disabled_attribute: true
+        bounds:
+        - 400
+        - 50
+      username:
+        idle_border: rgb(195, 203, 214)
+        focus_border: rgb(32, 78, 217)
+        required_error_border: rgb(204, 85, 85)
+        required_error_message: 请输入用户名
+        bounds:
+        - 400
+        - 40
+      agreement:
+        initially_checked: true
+        effect: 取消勾选后禁用登录按钮，重新勾选后按钮恢复。
+  input:
+    valid_states:
+    - idle
+    - focus
+    - required_error
+    - corrected
+    details:
+      required_error:
+        border: rgb(245, 81, 81)
+        background: rgb(250, 240, 240)
+        tooltip: 该输入项不允许为空
+      corrected: 补齐名称后错误标记消失。
+  button:
+    valid_states:
+    - idle
+    - hover
+    - pressed
+    - released
+    - disabled
+    details:
+      toolbar_hover:
+        background: rgb(32, 78, 217)
+        border: rgb(51, 102, 255)
+      toolbar_pressed:
+        background: rgb(32, 78, 217)
+        border: rgb(20, 61, 184)
+      login_disabled: 协议未勾选时的原生禁用状态。
+  table:
+    valid_states:
+    - idle
+    - hover
+    - selected
+    - unselected
+    - empty
+    - loading
+    details:
+      row_idle: rgb(255, 255, 255)
+      row_hover: rgb(232, 240, 255)
+      row_selected: rgb(232, 240, 255) with 0.5 opacity and selection border
+      empty: 显示暂无数据
+      loading: 刷新观察期间页面出现居中的旋转加载标记。
+      selection: 网络对象四行样本中只有一行可选。
+  select:
+    valid_states:
+    - idle
+    - opened
+    - selected
+    - hover
+    - dismissed
+    details:
+      options:
+      - '50'
+      - '100'
+      - '200'
+      default: '50'
+      option_height: 32
+      hover: rgb(232, 240, 255)
+      selected: rgb(32, 78, 217) with white text
+      dismissal: Escape closes list and preserves current value.
+  pagination:
+    valid_states:
+    - current
+    - disabled_next
+    details:
+      current_page: blue circle, 24 by 24 px
+      disabled_next: default cursor. One-page sample only.
+      capacity_default: 50
+      capacity_options:
+      - 50
+      - 100
+      - 200
+  dialog:
+    valid_states:
+    - opened
+    - masked
+    - focused
+    - closed
+    details:
+      address_form:
+        size:
+        - 720
+        - 640
+        header: 40
+        body: 558
+        footer: 40
+        close_icon:
+        - 14
+        - 14
+        mask_opacity: 0.5
+      schedule_form:
+        size:
+        - 480
+        - 250
+      dismissal: Close icon dismisses the address dialog and removes mask. Cancel
+        closes schedule and tree selector.
+  calendar:
+    valid_states:
+    - opened
+    - month_changed
+    - dismissed
+    details:
+      date_cells: 42
+      time_fields: 3
+      escape: closes picker without changing date field
+      pick: selecting a date closes picker and updates draft field only.
+  tree_selector:
+    valid_states:
+    - opened
+    - one_selected
+    - multiple_selected
+    - filtered
+    - restored
+    - cancelled
+    details:
+      panels: 2
+      sample_available_rows: 3
+      multi_select: two choices selected; filtering left panel to zero retained selection
+        in right panel; clearing filter restored choices and selections
+      cancel: closes selector and parent form remains open.
+  feedback:
+    valid_states:
+    - error_dialog_open
+    - acknowledged
+    - form_retained
+    details:
+      observed_message: 网络通信失败，请稍后重试。
+      dialog_size:
+      - 400
+      - 192
+      header: 40
+      body: 110
+      footer: 40
+      icon:
+      - 56
+      - 56
+      acknowledge: closes error dialog while retaining policy form.
+measurements:
+  method: component_measurements slots measured at the visible element
+  sets:
+    login:
+      input.control:
+        height: 40
+        radius: 4
+        padding:
+        - 1
+        - 48
+        - 1
+        - 12
+        border_color: rgb(32, 78, 217)
+      button.primary:
+        background_color: rgb(32, 78, 217)
+        border_color: rgb(255, 255, 255)
+        color: rgb(255, 255, 255)
+      button.primary_hover:
+        background_color: rgb(51, 102, 255)
+        border_color: rgb(255, 255, 255)
+        color: rgb(255, 255, 255)
+      button.primary_active:
+        background_color: rgb(51, 102, 255)
+        border_color: rgb(255, 255, 255)
+        color: rgb(255, 255, 255)
+    network_objects:
+      table.row:
+        background_color: rgb(255, 255, 255)
+        border_color: rgb(20, 22, 26)
+        color: rgb(20, 22, 26)
+      table.row_hover:
+        background_color: rgb(232, 240, 255)
+        border_color: rgb(20, 22, 26)
+        color: rgb(20, 22, 26)
+      table.cell:
+        padding:
+        - 8
+        - 8
+        - 8
+        - 8
+        font_size: 12
+      select.option:
+        height: 32
+        padding:
+        - 0
+        - 12
+        - 0
+        - 12
+        font_size: 12
+        line_height: 30
+      select.selected:
+        background_color: rgb(32, 78, 217)
+        color: rgb(255, 255, 255)
+        font_weight: 400
+      select.hover:
+        background_color: rgb(232, 240, 255)
+      button.default:
+        background_color: rgba(0, 0, 0, 0)
+        border_color: rgb(20, 22, 26)
+        color: rgb(20, 22, 26)
+        height: 22
+        padding:
+        - 0
+        - 0
+        - 0
+        - 20
+      button.hover:
+        background_color: rgba(0, 0, 0, 0)
+        border_color: rgb(255, 255, 255)
+        color: rgb(255, 255, 255)
+      button.active:
+        background_color: rgba(0, 0, 0, 0)
+        border_color: rgb(255, 255, 255)
+        color: rgb(255, 255, 255)
+      pagination.item:
+        width: 24
+        height: 24
+        radius: 12
+      pagination.active:
+        background_color: rgb(32, 78, 217)
+        color: rgb(255, 255, 255)
+      modal.dialog:
+        width: 720
+        height: 640
+        background_color: rgb(255, 255, 255)
+        radius: 4
+      modal.header:
+        padding:
+        - 0
+        - 20
+        - 0
+        - 20
+        height: 40
+      modal.body:
+        padding:
+        - 0
+        - 20
+        - 0
+        - 20
+        height: 558
+      modal.footer:
+        padding:
+        - 6
+        - 10
+        - 6
+        - 32
+        height: 40
+      modal.close:
+        width: 14
+        height: 14
+        offset_top: 1
+        offset_inline_end: 21
+      tooltip.popup:
+        background_color: rgba(0, 0, 0, 0)
+        color: rgb(20, 22, 26)
+        radius: 0
+        font_size: 12
+      modal.small_dialog:
+        width: 480
+        height: 250
+        background_color: rgb(255, 255, 255)
+        radius: 4
+scope_limit: These values come from the current device, account, and sampled pages.
+  They are not global styles for every component or role. The failure prompt is from
+  a read restricted environment.

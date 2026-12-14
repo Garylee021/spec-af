@@ -1,0 +1,127 @@
+refactoring_allowed:
+- api_paths
+- routes
+- interaction
+- ui_framework
+- storage
+- internal_architecture
+invariants_forbidden:
+- 业务语义与可观察状态
+testability:
+  routes:
+  - ROUTE-LOGIN
+  - ROUTE-MANAGEMENT
+  - ROUTE-POLICY-002
+  - ROUTE-POLICY-003
+  - ROUTE-POLICY-004
+  - ROUTE-POLICY-005
+  - ROUTE-POLICY-006
+  - ROUTE-POLICY-008
+  - ROUTE-POLICY-009
+  - ROUTE-POLICY-010
+  - ROUTE-POLICY-012
+  - ROUTE-POLICY-013
+  - ROUTE-POLICY-016
+  - ROUTE-POLICY-017
+  - ROUTE-POLICY-018
+  - ROUTE-POLICY-020
+  - ROUTE-POLICY-021
+  - ROUTE-POLICY-022
+  - ROUTE-POLICY-023
+  - ROUTE-OBJECT-001
+  - ROUTE-OBJECT-002
+  - ROUTE-OBJECT-003
+  - ROUTE-OBJECT-005
+  - ROUTE-OBJECT-006
+  - ROUTE-OBJECT-007
+  - ROUTE-OBJECT-008
+  - ROUTE-OBJECT-010
+  - ROUTE-OBJECT-011
+  - ROUTE-OBJECT-013
+  - ROUTE-OBJECT-014
+  - ROUTE-OBJECT-015
+  - ROUTE-OBJECT-016
+  - ROUTE-OBJECT-017
+  - ROUTE-NETWORK-001
+  - ROUTE-NETWORK-002
+  - ROUTE-NETWORK-004
+  - ROUTE-NETWORK-005
+  - ROUTE-NETWORK-006
+  - ROUTE-NETWORK-007
+  - ROUTE-NETWORK-008
+  - ROUTE-NETWORK-009
+  - ROUTE-NETWORK-010
+  - ROUTE-NETWORK-011
+  - ROUTE-NETWORK-012
+  - ROUTE-NETWORK-013
+  - ROUTE-NETWORK-014
+  - ROUTE-NETWORK-016
+  - ROUTE-NETWORK-017
+  - ROUTE-NETWORK-018
+  - ROUTE-NETWORK-020
+  - ROUTE-NETWORK-021
+  - ROUTE-NETWORK-022
+  - ROUTE-NETWORK-024
+  - ROUTE-NETWORK-025
+  - ROUTE-NETWORK-026
+  - ROUTE-NETWORK-027
+  - ROUTE-NETWORK-028
+  - ROUTE-NETWORK-029
+  - ROUTE-NETWORK-030
+  - ROUTE-NETWORK-031
+  - ROUTE-NETWORK-032
+  - ROUTE-NETWORK-033
+  - ROUTE-NETWORK-034
+  - ROUTE-NETWORK-035
+  - ROUTE-SYSTEM-002
+  - ROUTE-SYSTEM-003
+  - ROUTE-SYSTEM-004
+  - ROUTE-SYSTEM-005
+  - ROUTE-SYSTEM-006
+  - ROUTE-SYSTEM-007
+  - ROUTE-SYSTEM-008
+  - ROUTE-SYSTEM-009
+  - ROUTE-SYSTEM-010
+  - ROUTE-SYSTEM-012
+  - ROUTE-SYSTEM-013
+  - ROUTE-SYSTEM-014
+  - ROUTE-SYSTEM-015
+  - ROUTE-SYSTEM-016
+  - ROUTE-SYSTEM-018
+  - ROUTE-SYSTEM-019
+  - ROUTE-SYSTEM-020
+  - ROUTE-SYSTEM-021
+  - ROUTE-SYSTEM-022
+  - ROUTE-SYSTEM-024
+  targets:
+    management-navigation:
+      description: 登录后可见的管理导航
+    login-username:
+      description: 登录界面的用户名输入
+    login-password:
+      description: 登录界面的密码输入
+    login-submit:
+      description: 登录确认操作
+    application-policy-table:
+      description: 应用控制策略列表
+    network-objects-name:
+      description: 网络对象列表的名称列
+    server-identification-tab:
+      description: 切换到服务器识别页签
+    identified-server-address:
+      description: 服务器识别列表的服务器地址列
+    object-search:
+      description: 网络对象关键字搜索框
+    object-empty:
+      description: 网络对象无匹配提示
+    object-add:
+      description: 新增对象类型菜单
+    object-address:
+      description: 新增地址入口
+    address-name:
+      description: 地址名称输入框
+    address-invalid:
+      description: 名称校验失败标记
+    address-cancel:
+      description: 取消地址草稿
+  forbidden_anatomy: {}

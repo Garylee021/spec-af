@@ -1,0 +1,15 @@
+spec_version: '4.0'
+system:
+  id: Af8095
+  name: Af8095
+  version_observed: 8.0.95（管理界面）
+  sources:
+    evidence_held_by_evaluator: true
+  observation_boundary:
+  - api
+  - dom
+  - pixel
+  environment:
+    locale: zh-CN
+    timezone: Asia/Shanghai
+  defect_policy: ask

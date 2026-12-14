@@ -1,0 +1,18 @@
+entities:
+- name: NetworkObject
+  primary_key: uuid
+  fields:
+  - name: uuid
+    type: string
+  - name: name
+    type: string
+  - name: category
+    type: string
+  - name: description
+    type: string
+  - name: ip_ranges
+    type: array
+  - name: importance
+    type: string
+  - name: is_referenced
+    type: boolean
