@@ -1,0 +1,11 @@
+{
+  "kind": "PERIODICAL",
+  "empty_value": "",
+  "invalid_class": true,
+  "window_still_open": true,
+  "error_text": [
+    " \n新增循环时间计划\n名称：\n描述：\n生效范围：\n全年\n指定时间范围\n时间段列表\n\n\n新增\n\n\t\n\t\n\n\n删除\n\n\t\n\t\n \n\t\n周期\n\t\n时间段\n\t\n操作\n\t\n暂无数据\n\t\n\n\n确定\n\n\t\n\n\n取消\n\n\t\n ",
+    " \n提示\n名称：该输入项不允许为空\n时间段列表：时间段不允许为空\n\t\n\n\n我知道了\n\n\t\n "
+  ],
+  "after_cancel_windows": 1
+}

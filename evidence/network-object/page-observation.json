@@ -1,0 +1,130 @@
+{
+  "selector_matches": {
+    "network-objects-name": 1,
+    "server-identification-tab": 1,
+    "identified-server-address": 1
+  },
+  "tabs": [
+    {
+      "buttons": [
+        "新增",
+        "删除",
+        "导入",
+        "导出",
+        "刷新"
+      ],
+      "columns": [
+        "序号",
+        "名称",
+        "类型",
+        "业务/用户重要性",
+        "成员",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "inputs": [
+        "搜索关键字"
+      ],
+      "alerts": [],
+      "visible_rows": 4,
+      "tab": "网络对象"
+    },
+    {
+      "buttons": [
+        "合并到业务",
+        "忽略",
+        "查看忽略服务器",
+        "高级配置",
+        "刷新"
+      ],
+      "columns": [
+        "序号",
+        "服务器IP",
+        "所属业务",
+        "业务重要性",
+        "识别方式",
+        "开放的服务与端口",
+        "更新时间",
+        "操作"
+      ],
+      "inputs": [
+        "搜索关键字"
+      ],
+      "alerts": [],
+      "visible_rows": 4,
+      "tab": "服务器识别"
+    }
+  ],
+  "requests": [
+    {
+      "path": "/api/v1/namespaces/public/cachesys",
+      "status": 200,
+      "shape": {
+        "code": "int",
+        "message": "str",
+        "data": {
+          "type": "array",
+          "present_rows": 7,
+          "item": {
+            "name": "str",
+            "data": "str"
+          }
+        }
+      }
+    },
+    {
+      "path": "/api/v1/namespaces/public/ipgroups",
+      "status": 200,
+      "shape": {
+        "code": "int",
+        "message": "str",
+        "data": {
+          "totalItems": "int",
+          "totalPages": "int",
+          "pageNumber": "int",
+          "pageSize": "int",
+          "itemsOffset": "int",
+          "itemLength": "int",
+          "items": {
+            "type": "array",
+            "present_rows": 4,
+            "item": {
+              "uuid": "str",
+              "name": "str",
+              "id": "int",
+              "businessType": "str",
+              "description": "str",
+              "ipRanges": "list",
+              "important": "str",
+              "hasref": "bool",
+              "isdefault": "bool"
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "/api/v1/namespaces/public/netidentify/identifyservices",
+      "status": 200,
+      "shape": {
+        "code": "int",
+        "message": "str",
+        "data": {
+          "totalItems": "int",
+          "totalPages": "int",
+          "pageNumber": "int",
+          "pageSize": "int",
+          "itemsOffset": "int",
+          "itemLength": "int",
+          "items": {
+            "type": "array",
+            "present_rows": 0,
+            "item": null
+          }
+        }
+      }
+    }
+  ],
+  "blocked": []
+}

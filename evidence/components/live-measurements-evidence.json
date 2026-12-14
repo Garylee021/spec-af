@@ -1,0 +1,88 @@
+{
+  "provenance": {
+    "canvas.root": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "管理框架 body 样式，normal 行高取继承样式双行实际行盒",
+      "selector": "body"
+    },
+    "menu.submenu": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "当前模块菜单展开及选中",
+      "selector": "aside .ix-menu-sub-expanded.ix-menu-sub-selected:visible >> nth=0"
+    },
+    "menu.selected": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "当前模块菜单展开及选中",
+      "selector": "aside .ix-menu-item-selected:visible >> nth=0"
+    },
+    "table.row_active": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "选中行的非操作单元格上按住鼠标",
+      "selector": "main .x-grid3-row-selected:visible"
+    },
+    "confirm.dialog": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "策略删除确认框打开，采集后取消",
+      "selector": ".x-window-messagebox:visible"
+    },
+    "confirm.header": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "策略删除确认框打开，采集后取消",
+      "selector": ".x-window-messagebox:visible .x-window-header:visible >> nth=0"
+    },
+    "confirm.body": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "策略删除确认框打开，采集后取消",
+      "selector": ".x-window-messagebox:visible .x-window-body:visible >> nth=0"
+    },
+    "confirm.footer": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "策略删除确认框打开，采集后取消",
+      "selector": ".x-window-messagebox:visible .x-window-footer:visible >> nth=0"
+    },
+    "confirm.close": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "策略删除确认框打开，采集后取消",
+      "selector": ".x-window-messagebox:visible .x-tool-close:visible >> nth=0"
+    },
+    "confirm.icon": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "策略删除确认框打开，采集后取消",
+      "selector": ".x-window-messagebox:visible .ext-mb-icon:visible >> nth=0"
+    },
+    "confirm.icon_box": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "策略删除确认框打开，采集后取消",
+      "selector": ".x-window-messagebox:visible .x-dlg-icon:visible >> nth=0"
+    },
+    "confirm.button": {
+      "route": "/mod_policy/cont_sec/index",
+      "state": "策略删除确认框打开，采集后取消",
+      "selector": ".x-window-messagebox:visible button:visible:has-text(\"确定\") >> nth=0"
+    }
+  },
+  "issues": [],
+  "drawer_candidates": [
+    {
+      "name": "Top N",
+      "requested": "/mod_monitor/log/top_n/index",
+      "landed": "/mod_policy/cont_sec/index",
+      "drawer_open": false
+    },
+    {
+      "name": "XDR",
+      "requested": "/mod_next_generation/xdr/index",
+      "landed": "/mod_policy/cont_sec/index",
+      "drawer_open": false
+    },
+    {
+      "name": "智能运营",
+      "requested": "/mod_next_generation/intelligent/index",
+      "landed": "/mod_policy/cont_sec/index",
+      "drawer_open": false
+    }
+  ],
+  "blocked_methods": {
+    "POST": 4
+  }
+}

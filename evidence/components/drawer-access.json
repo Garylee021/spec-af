@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Top N",
+    "target": "/mod_monitor/log/top_n/index",
+    "landed": "/mod_policy/cont_sec/index",
+    "permission_notice_visible": true,
+    "drawer_visible": false
+  },
+  {
+    "name": "XDR",
+    "target": "/mod_next_generation/xdr/index",
+    "landed": "/mod_policy/cont_sec/index",
+    "permission_notice_visible": true,
+    "drawer_visible": false
+  },
+  {
+    "name": "智能运营",
+    "target": "/mod_next_generation/intelligent/index",
+    "landed": "/mod_policy/cont_sec/index",
+    "permission_notice_visible": true,
+    "drawer_visible": false
+  }
+]

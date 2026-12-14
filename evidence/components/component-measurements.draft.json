@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "measurements": {
+    "button.active": {
+      "background_color": "rgba(0, 0, 0, 0)",
+      "border_color": "rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "button.default": {
+      "background_color": "rgba(0, 0, 0, 0)",
+      "border_color": "rgb(20, 22, 26)",
+      "color": "rgb(20, 22, 26)",
+      "height": 22,
+      "padding": [
+        0,
+        0,
+        0,
+        20
+      ]
+    },
+    "button.hover": {
+      "background_color": "rgba(0, 0, 0, 0)",
+      "border_color": "rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "button.primary": {
+      "background_color": "rgb(32, 78, 217)",
+      "border_color": "rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "button.primary_active": {
+      "background_color": "rgb(51, 102, 255)",
+      "border_color": "rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "button.primary_hover": {
+      "background_color": "rgb(51, 102, 255)",
+      "border_color": "rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "canvas.root": {
+      "background_color": "rgb(241, 244, 250)",
+      "color": "rgb(20, 22, 26)",
+      "font_family": "\"PingFang SC\", \"Microsoft Yahei\", \"Source Sans Pro\", Simsun, \"sans-serif\"",
+      "font_size": 12,
+      "line_height": 15
+    },
+    "confirm.body": {
+      "padding": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "height": 102
+    },
+    "confirm.button": {
+      "width": 27,
+      "height": 16
+    },
+    "confirm.close": {
+      "width": 14,
+      "height": 14,
+      "offset_top": 1,
+      "offset_inline_end": 21
+    },
+    "confirm.dialog": {
+      "width": 400,
+      "height": 184,
+      "background_color": "rgb(255, 255, 255)",
+      "radius": 4
+    },
+    "confirm.footer": {
+      "padding": [
+        6,
+        10,
+        6,
+        32
+      ],
+      "height": 40
+    },
+    "confirm.header": {
+      "padding": [
+        0,
+        20,
+        0,
+        20
+      ],
+      "height": 40
+    },
+    "confirm.icon": {
+      "width": 64,
+      "height": 64
+    },
+    "confirm.icon_box": {
+      "width": 358,
+      "height": 62
+    },
+    "input.control": {
+      "height": 28,
+      "radius": 2,
+      "padding": [
+        0,
+        12,
+        0,
+        12
+      ],
+      "border_color": "rgb(245, 81, 81)"
+    },
+    "menu.item": {
+      "height": 32,
+      "padding": [
+        0,
+        28,
+        0,
+        32
+      ],
+      "radius": 0,
+      "margin_inline_start": 0,
+      "margin_inline_end": 0
+    },
+    "menu.selected": {
+      "background_color": "rgb(28, 110, 255)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "menu.sidebar": {
+      "background_color": "rgb(26, 38, 72)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "menu.submenu": {
+      "background_color": "rgb(19, 25, 45)"
+    },
+    "modal.body": {
+      "padding": [
+        0,
+        20,
+        0,
+        20
+      ],
+      "height": 738
+    },
+    "modal.close": {
+      "width": 14,
+      "height": 14,
+      "offset_top": 1,
+      "offset_inline_end": 21
+    },
+    "modal.dialog": {
+      "width": 720,
+      "height": 840,
+      "background_color": "rgb(255, 255, 255)",
+      "radius": 4
+    },
+    "modal.footer": {
+      "padding": [
+        16,
+        12,
+        16,
+        20
+      ],
+      "height": 60
+    },
+    "modal.header": {
+      "padding": [
+        0,
+        20,
+        0,
+        20
+      ],
+      "height": 40
+    },
+    "modal.small_dialog": {
+      "width": 480,
+      "height": 250,
+      "background_color": "rgb(255, 255, 255)",
+      "radius": 4
+    },
+    "pagination.active": {
+      "background_color": "rgb(32, 78, 217)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "pagination.item": {
+      "width": 24,
+      "height": 24,
+      "radius": 12
+    },
+    "select.hover": {
+      "background_color": "rgb(232, 240, 255)"
+    },
+    "select.option": {
+      "height": 32,
+      "padding": [
+        0,
+        12,
+        0,
+        12
+      ],
+      "font_size": 12,
+      "line_height": 30
+    },
+    "select.selected": {
+      "background_color": "rgb(32, 78, 217)",
+      "color": "rgb(255, 255, 255)",
+      "font_weight": 400
+    },
+    "table.cell": {
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "font_size": 12
+    },
+    "table.header": {
+      "height": 32,
+      "font_weight": 400,
+      "font_size": 12,
+      "padding": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "background_color": "rgba(0, 0, 0, 0)",
+      "border_color": "rgb(20, 22, 26)",
+      "color": "rgb(20, 22, 26)"
+    },
+    "table.row": {
+      "background_color": "rgb(255, 255, 255)",
+      "border_color": "rgb(20, 22, 26)",
+      "color": "rgb(20, 22, 26)"
+    },
+    "table.row_active": {
+      "background_color": "rgb(232, 240, 255)",
+      "border_color": "rgb(20, 22, 26)",
+      "color": "rgb(20, 22, 26)"
+    },
+    "table.row_hover": {
+      "background_color": "rgb(232, 240, 255)",
+      "border_color": "rgb(20, 22, 26)",
+      "color": "rgb(20, 22, 26)"
+    },
+    "tooltip.popup": {
+      "background_color": "rgba(0, 0, 0, 0)",
+      "color": "rgb(20, 22, 26)",
+      "radius": 0,
+      "font_size": 12
+    }
+  }
+}

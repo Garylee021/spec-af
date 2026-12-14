@@ -1,0 +1,229 @@
+{
+  "observed_at": "2026-12-13T12:58:03.282263+00:00",
+  "viewport": [
+    1440,
+    900
+  ],
+  "mode": "configuration read and draft only",
+  "sections": {
+    "list": {
+      "headers": [
+        "优先级",
+        "名称",
+        "标签",
+        "源区域",
+        "源地址",
+        "用户/组",
+        "目的区域",
+        "目的地址",
+        "服务",
+        "应用",
+        "生效时间",
+        "动作",
+        "匹配",
+        "状态",
+        "操作"
+      ],
+      "toolbar": [
+        "新增",
+        "删除",
+        "启用",
+        "禁用",
+        "移动",
+        "模拟策略匹配",
+        "更多操作",
+        "刷新"
+      ],
+      "visible_rows": 2,
+      "header_sample": [
+        {
+          "tag": "div",
+          "width": 37,
+          "height": 32,
+          "fontSize": "12px",
+          "lineHeight": "32px",
+          "foreground": "rgb(20, 22, 26)",
+          "background": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "add_button": [
+        {
+          "tag": "button",
+          "width": 44,
+          "height": 22,
+          "fontSize": "12px",
+          "lineHeight": "22px",
+          "foreground": "rgb(20, 22, 26)",
+          "background": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "row_actions": [
+        "modify",
+        "modifySrcIp",
+        "modifySrcUsers",
+        "modifyDstIp",
+        "modifySevOrApp",
+        "clear",
+        "copy",
+        "delete",
+        "actMore"
+      ]
+    },
+    "new_draft": {
+      "labels": [
+        "基础信息",
+        "名称：",
+        "状态：",
+        "启用",
+        "禁用",
+        "描述：",
+        "策略组：",
+        "策略位置：",
+        "标签：",
+        "源",
+        "源区域：",
+        "源地址：",
+        "网络对象",
+        "MAC地址",
+        "用户/组：",
+        "目的",
+        "目的区域：",
+        "目的地址：",
+        "网络对象",
+        "MAC地址",
+        "服务：",
+        "应用：",
+        "生效条件设置",
+        "动作选项：",
+        "允许",
+        "拒绝",
+        "生效时间：",
+        "高级选项："
+      ],
+      "default_enabled": true,
+      "buttons": [
+        "确定并复制",
+        "确定",
+        "取消"
+      ],
+      "dialog": [
+        {
+          "tag": "div",
+          "width": 720,
+          "height": 840,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "foreground": "rgb(20, 22, 26)",
+          "background": "rgb(255, 255, 255)"
+        }
+      ],
+      "name_input": [
+        {
+          "tag": "input",
+          "width": 545,
+          "height": 28,
+          "fontSize": "12px",
+          "lineHeight": "26px",
+          "foreground": "rgb(222, 27, 27)",
+          "background": "rgb(250, 240, 240)"
+        }
+      ],
+      "cancelled": true,
+      "same_visible_row_count": true
+    },
+    "object_picker": {
+      "visible": true,
+      "has_available": true,
+      "has_search": true,
+      "dialog": [
+        {
+          "tag": "div",
+          "width": 960,
+          "height": 563,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "foreground": "rgb(20, 22, 26)",
+          "background": "rgb(255, 255, 255)"
+        }
+      ]
+    },
+    "schedule_picker": {
+      "visible": true,
+      "option_count": 6,
+      "popup": [
+        {
+          "tag": "div",
+          "width": 545,
+          "height": 276,
+          "fontSize": "12px",
+          "lineHeight": "normal",
+          "foreground": "rgb(20, 22, 26)",
+          "background": "rgb(221, 236, 254)"
+        }
+      ]
+    }
+  },
+  "issues": [],
+  "landed_path": "/framework.php",
+  "observed_responses": [
+    {
+      "path": "/api/v1/namespaces/public/proxyappcontrol/edrgangedstatus",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/namespaces/public/wrapper/allappcontrol/groups",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/namespaces/public/wrapper/allappcontrol/policys/filter",
+      "method": "POST",
+      "status": 200,
+      "code": 0,
+      "data_keys": [
+        "itemLength",
+        "items",
+        "itemsOffset",
+        "pageNumber",
+        "pageSize",
+        "totalItems",
+        "totalPages"
+      ],
+      "total_items": 2
+    },
+    {
+      "path": "/api/v1/namespaces/public/appcontrols/globalattrs",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/namespaces/public/wrapper/allappcontrol/groups",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/namespaces/public/wrapper/allappcontrol/groupstree/default-policygroup",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/namespaces/public/ipgroups",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/namespaces/public/schedules",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/api/batch",
+      "method": "POST",
+      "status": 200
+    }
+  ],
+  "blocked_methods": {
+    "POST": 5
+  }
+}

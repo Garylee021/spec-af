@@ -1,0 +1,143 @@
+{
+  "observed_at": "2026-12-13T11:38:25.429419+00:00",
+  "mode": "read_only",
+  "plan_rows": [
+    {
+      "plan": "test-p1",
+      "tab": "单次时间计划",
+      "row": " \n\t\n1\n\t\ntest-p1\n\t\n2026-12-13 20:05:00\n\t\n2026-12-16 20:05:00\n\t\n-\n\t\n无\n\t\n编辑删除\n\t\n ",
+      "delete_visible": true,
+      "delete_disabled_class": false,
+      "delete_action": "delete"
+    },
+    {
+      "plan": "test-week1",
+      "tab": "循环时间计划",
+      "row": " \n\t\n3\n\t\ntest-week1\n\t\n全年\n\t\n周四 08:00:00至18:00:00\n\n\t\n-\n\t\n无\n\t\n编辑删除\n\t\n ",
+      "delete_visible": true,
+      "delete_disabled_class": false,
+      "delete_action": "delete"
+    }
+  ],
+  "api_responses": [
+    {
+      "kind": "list",
+      "status": 200,
+      "code": 0,
+      "totalItems": 1,
+      "items": [
+        {
+          "uuid": "CE613B197AAF4991871E66B0D3660041",
+          "name": "test-p1",
+          "id": 3,
+          "description": "",
+          "scheduleType": "SINGLE",
+          "isdefault": false,
+          "hasref": false,
+          "singleSchedule": {
+            "startDateTime": "2026-12-13 20:05:00",
+            "endDateTime": "2026-12-16 20:05:00"
+          }
+        }
+      ]
+    },
+    {
+      "kind": "list",
+      "status": 200,
+      "code": 0,
+      "totalItems": 3,
+      "items": [
+        {
+          "uuid": "00000000000000000000000c00000001",
+          "name": "all-week",
+          "id": 1,
+          "description": "all-week",
+          "scheduleType": "PERIODICAL",
+          "isdefault": true,
+          "hasref": true,
+          "periodicalSchedule": {
+            "periodicalDetail": [
+              {
+                "week": [
+                  "MONDAY",
+                  "TUESDAY",
+                  "WEDNESDAY",
+                  "THURSDAY",
+                  "FRIDAY",
+                  "SATURDAY",
+                  "SUNDAY"
+                ],
+                "startTime": "00:00:00",
+                "endTime": "23:59:59"
+              }
+            ]
+          }
+        },
+        {
+          "uuid": "00000000000000000000000c00000002",
+          "name": "working-day",
+          "id": 2,
+          "description": "working-day",
+          "scheduleType": "PERIODICAL",
+          "isdefault": false,
+          "hasref": false,
+          "periodicalSchedule": {
+            "periodicalDetail": [
+              {
+                "week": [
+                  "MONDAY",
+                  "TUESDAY",
+                  "WEDNESDAY",
+                  "THURSDAY",
+                  "FRIDAY"
+                ],
+                "startTime": "08:00:00",
+                "endTime": "18:00:00"
+              }
+            ]
+          }
+        },
+        {
+          "uuid": "2AA03E847D554705864311D6510C83A7",
+          "name": "test-week1",
+          "id": 4,
+          "description": "",
+          "scheduleType": "PERIODICAL",
+          "isdefault": false,
+          "hasref": false,
+          "periodicalSchedule": {
+            "singleDetail": [],
+            "periodicalDetail": [
+              {
+                "week": [
+                  "THURSDAY"
+                ],
+                "startTime": "08:00:00",
+                "endTime": "18:00:00"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "kind": "reference",
+      "plan": "test-p1",
+      "path": "/api/v1/namespaces/public/ref/singleschedule/test-p1",
+      "status": 200,
+      "code": 0,
+      "totalItems": 0,
+      "items": []
+    },
+    {
+      "kind": "reference",
+      "plan": "test-week1",
+      "path": "/api/v1/namespaces/public/ref/schedule/test-week1",
+      "status": 200,
+      "code": 0,
+      "totalItems": 0,
+      "items": []
+    }
+  ],
+  "blocked_non_get_count": 0
+}

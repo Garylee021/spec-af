@@ -1,0 +1,202 @@
+{
+  "mode": "same_origin_get",
+  "tabs": {
+    "单次时间计划": {
+      "list": {
+        "headers": [
+          "序号",
+          "名称",
+          "开始时间",
+          "结束时间",
+          "描述",
+          "引用状态",
+          "操作"
+        ],
+        "buttons": [
+          "新增",
+          "删除",
+          "刷新"
+        ],
+        "tabs": [
+          "单次时间计划",
+          "循环时间计划"
+        ],
+        "empty": [
+          "暂无数据"
+        ],
+        "rows": 0,
+        "field_labels": [],
+        "inputs": [],
+        "dialog": [],
+        "login": false
+      },
+      "draft": {
+        "headers": [
+          "序号",
+          "名称",
+          "开始时间",
+          "结束时间",
+          "描述",
+          "引用状态",
+          "操作"
+        ],
+        "buttons": [
+          "新增",
+          "删除",
+          "刷新",
+          "确定",
+          "取消"
+        ],
+        "tabs": [
+          "单次时间计划",
+          "循环时间计划"
+        ],
+        "empty": [
+          "暂无数据"
+        ],
+        "rows": 0,
+        "field_labels": [
+          "名称：",
+          "描述：",
+          "开始时间：",
+          "结束时间："
+        ],
+        "inputs": [
+          "请输入名称",
+          "text"
+        ],
+        "dialog": [
+          "新增单次时间计划"
+        ],
+        "login": false
+      },
+      "after_cancel": []
+    },
+    "循环时间计划": {
+      "list": {
+        "headers": [
+          "序号",
+          "名称",
+          "时间范围",
+          "周期时间",
+          "描述",
+          "引用状态",
+          "操作"
+        ],
+        "buttons": [
+          "新增",
+          "删除",
+          "刷新"
+        ],
+        "tabs": [
+          "单次时间计划",
+          "循环时间计划"
+        ],
+        "empty": [],
+        "rows": 2,
+        "field_labels": [],
+        "inputs": [],
+        "dialog": [],
+        "login": false
+      },
+      "draft": {
+        "headers": [
+          "序号",
+          "名称",
+          "时间范围",
+          "周期时间",
+          "描述",
+          "引用状态",
+          "操作"
+        ],
+        "buttons": [
+          "新增",
+          "删除",
+          "刷新",
+          "确定",
+          "取消"
+        ],
+        "tabs": [
+          "单次时间计划",
+          "循环时间计划"
+        ],
+        "empty": [],
+        "rows": 2,
+        "field_labels": [
+          "名称：",
+          "描述：",
+          "生效范围：",
+          "全年",
+          "指定时间范围"
+        ],
+        "inputs": [
+          "请输入名称",
+          "radio"
+        ],
+        "dialog": [
+          "新增循环时间计划"
+        ],
+        "login": false
+      },
+      "after_cancel": []
+    }
+  },
+  "login": "refreshed",
+  "status": "observed",
+  "fallback_dom": {
+    "headers": [
+      "序号",
+      "名称",
+      "时间范围",
+      "周期时间",
+      "描述",
+      "引用状态",
+      "操作"
+    ],
+    "buttons": [
+      "新增",
+      "删除",
+      "刷新"
+    ],
+    "tabs": [
+      "单次时间计划",
+      "循环时间计划"
+    ],
+    "empty": [],
+    "rows": 2,
+    "field_labels": [],
+    "inputs": [],
+    "dialog": [],
+    "login": false
+  },
+  "list_responses": [
+    {
+      "status": 200,
+      "path": "/api/v1/namespaces/public/schedules",
+      "code": 0,
+      "total": 0,
+      "returned": 0,
+      "fields": []
+    },
+    {
+      "status": 200,
+      "path": "/api/v1/namespaces/public/schedules",
+      "code": 0,
+      "total": 2,
+      "returned": 2,
+      "fields": [
+        "description",
+        "hasref",
+        "id",
+        "isdefault",
+        "name",
+        "periodicalSchedule",
+        "scheduleType",
+        "uuid"
+      ]
+    }
+  ],
+  "blocked_methods": {
+    "POST": 1
+  }
+}

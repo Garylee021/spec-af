@@ -1,0 +1,56 @@
+{
+  "menu": [
+    "系统",
+    "系统维护",
+    "重启"
+  ],
+  "path": "/framework.php",
+  "fragment": "/mod_system/reboot/index",
+  "selected": true,
+  "blocked": [
+    [
+      "POST",
+      "/cgi-bin/reset.cgi",
+      1
+    ]
+  ],
+  "get_responses": [
+    [
+      "/api/v1/namespaces/public/cachesys",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/open_page.svg",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/right.svg",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/menu-unfold.svg",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/search.svg",
+      200,
+      1
+    ]
+  ],
+  "ui": [
+    {
+      "headings": [],
+      "tabs": [],
+      "actions": [
+        "重启设备",
+        "重启所有服务"
+      ],
+      "columns": [],
+      "alerts": []
+    }
+  ]
+}

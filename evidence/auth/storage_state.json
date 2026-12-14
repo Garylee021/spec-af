@@ -1,0 +1,45 @@
+{
+  "cookies": [
+    {
+      "name": "PHPSESSID",
+      "value": "43uo4f33dih8hp09i3f8smu1of",
+      "domain": "10.10.5.241",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "SESSID",
+      "value": "1GF2HEVGYWATDVFTSI2N0KYINYXPD5IZW8A1S0M8P36OCF1872ILBPRWAMHDUSWV",
+      "domain": "10.10.5.241",
+      "path": "/",
+      "expires": 1831721790.924122,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "TENANT",
+      "value": "public",
+      "domain": "10.10.5.241",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://10.10.5.241",
+      "localStorage": [
+        {
+          "name": "__SF__LOCALESTORAGE__",
+          "value": "{\"G_unit_set_ID\":0}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "name": "MirrorSpec_20261213_191217_recurring",
+  "kind": "PERIODICAL",
+  "selected_week": "周一",
+  "times": [
+    "08:00:00",
+    "18:00:00"
+  ],
+  "segment_row": " \n\t\n周一\n\t\n08:00:00-18:00:00\n\t\n编辑删除\n\t\n ",
+  "created_visible": true,
+  "row_text": " \n\t\n3\n\t\nMirrorSpec_20261213_191217_recurring\n\t\n全年\n\t\n周一 08:00:00至18:00:00\n\n\t\nMirrorSpec temporary recurring acceptance record\n\t\n无\n\t\n编辑删除\n\t\n ",
+  "edit_form_open": true,
+  "edited_visible": true,
+  "edited_row": " \n\t\n3\n\t\nMirrorSpec_20261213_191217_recurring\n\t\n全年\n\t\n周一 08:00:00至18:00:00\n\n\t\nMirrorSpec recurring edited description\n\t\n无\n\t\n编辑删除\n\t\n ",
+  "cancel_kept_saved_description": true,
+  "delete_confirm": " \n提示\n确定要执行删除操作吗？\n\n\t\n\t\n\n\n确定\n\n\t\n\n\n取消\n\n\t\n\t\n ",
+  "retained_after_delete_cancel": true,
+  "absent_after_confirm": true,
+  "status": "completed",
+  "events": [
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "POST",
+      "name": "MirrorSpec_20261213_191217_recurring",
+      "fields": [
+        "description",
+        "name",
+        "periodicalSchedule",
+        "scheduleType"
+      ],
+      "payload": {
+        "name": "MirrorSpec_20261213_191217_recurring",
+        "description": "MirrorSpec temporary recurring acceptance record",
+        "periodicalSchedule": {
+          "singleDetail": [],
+          "periodicalDetail": [
+            {
+              "week": [
+                "MONDAY"
+              ],
+              "startTime": "08:00:00",
+              "endTime": "18:00:00"
+            }
+          ]
+        },
+        "scheduleType": "PERIODICAL"
+      }
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/namespaces/public/schedules/MirrorSpec_20261213_191217_recurring",
+      "fields": [
+        "description",
+        "name",
+        "periodicalSchedule",
+        "scheduleType"
+      ],
+      "payload": {
+        "name": "MirrorSpec_20261213_191217_recurring",
+        "description": "MirrorSpec recurring edited description",
+        "periodicalSchedule": {
+          "singleDetail": [],
+          "periodicalDetail": [
+            {
+              "week": [
+                "MONDAY"
+              ],
+              "startTime": "08:00:00",
+              "endTime": "18:00:00"
+            }
+          ]
+        },
+        "scheduleType": "PERIODICAL"
+      }
+    },
+    {
+      "method": "PATCH",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/namespaces/public/schedules/MirrorSpec_20261213_191217_recurring"
+    },
+    {
+      "method": "DELETE",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    }
+  ],
+  "blocked_post_paths": [
+    {
+      "method": "POST",
+      "path": "/cgi-bin/statusmsg.cgi"
+    }
+  ]
+}

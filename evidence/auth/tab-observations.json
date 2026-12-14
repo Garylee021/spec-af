@@ -1,0 +1,609 @@
+[
+  {
+    "menu": [
+      "策略",
+      "访问控制",
+      "应用控制策略"
+    ],
+    "tab": "策略配置",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/v1/namespaces/public/wrapper/allappcontrol/policys/filter",
+        2
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "策略",
+      "访问控制",
+      "应用控制策略"
+    ],
+    "tab": "策略优化",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "访问控制",
+      "应用控制策略"
+    ],
+    "tab": "策略生命周期管理",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/cgi-bin/appcon_opt.cgi",
+        1
+      ],
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "策略",
+      "地址转换"
+    ],
+    "tab": "IPv4地址转换",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "策略",
+      "地址转换"
+    ],
+    "tab": "IPv6地址转换",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/v1/namespaces/public/nat6s/filter",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "策略",
+      "地址转换"
+    ],
+    "tab": "NAT64地址转换",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ],
+      [
+        "POST",
+        "/api/v1/namespaces/public/nat64s/filter",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "策略",
+      "地址转换"
+    ],
+    "tab": "DNS-Mapping",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "流控",
+      "虚拟线路配置"
+    ],
+    "tab": "虚拟线路列表",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "流控",
+      "虚拟线路配置"
+    ],
+    "tab": "虚拟线路规则",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "网络对象"
+    ],
+    "tab": "网络对象",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "网络对象"
+    ],
+    "tab": "服务器识别",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "服务"
+    ],
+    "tab": "预定义服务",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "服务"
+    ],
+    "tab": "自定义服务",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "对象",
+      "服务"
+    ],
+    "tab": "服务组",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "内容识别库",
+      "文件类型组"
+    ],
+    "tab": "文件类型组",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "内容识别库",
+      "文件类型组"
+    ],
+    "tab": "邮件附件过滤类型组",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "对象",
+      "IP地址库"
+    ],
+    "tab": "ISP地址段",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "IP地址库"
+    ],
+    "tab": "IP归属地",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "接口"
+    ],
+    "tab": "物理接口",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "接口"
+    ],
+    "tab": "子接口",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "接口"
+    ],
+    "tab": "VLAN接口",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "接口"
+    ],
+    "tab": "聚合接口",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ],
+      [
+        "POST",
+        "/cgi-bin/show_sys_res.cgi",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "网络",
+      "接口"
+    ],
+    "tab": "本地环回接口",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "接口"
+    ],
+    "tab": "GRE隧道",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "接口"
+    ],
+    "tab": "接口联动",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "网络",
+      "路由",
+      "OSPF"
+    ],
+    "tab": "OSPF列表",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        4
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "网络",
+      "路由",
+      "OSPF"
+    ],
+    "tab": "OSPF链路信息",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "路由",
+      "OSPF"
+    ],
+    "tab": "OSPF路由信息",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "路由",
+      "OSPF"
+    ],
+    "tab": "OSPF邻接关系",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "路由",
+      "OSPF"
+    ],
+    "tab": "OSPF接口信息",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "高级网络"
+    ],
+    "tab": "TCP MSS",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "网络",
+      "高级网络"
+    ],
+    "tab": "光口bypass设置",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "网络",
+      "高级网络"
+    ],
+    "tab": "多次穿越设置",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "系统",
+      "排障",
+      "分析工具"
+    ],
+    "tab": "抓包工具",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "系统",
+      "排障",
+      "分析工具"
+    ],
+    "tab": "技术支持工具",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "流控",
+      "物理通道配置"
+    ],
+    "tab": "带宽分配",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "流控",
+      "物理通道配置"
+    ],
+    "tab": "排除策略",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "认证",
+      "用户管理",
+      "组/用户"
+    ],
+    "tab": "成员管理",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "安全防护规则库",
+      "自定义规则库"
+    ],
+    "tab": "自定义WEB应用防护规则库",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "安全防护规则库",
+      "自定义规则库"
+    ],
+    "tab": "自定义漏洞攻击规则库",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "安全防护规则库",
+      "自定义规则库"
+    ],
+    "tab": "自定义僵尸网络规则库",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "时间计划"
+    ],
+    "tab": "单次时间计划",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "时间计划"
+    ],
+    "tab": "循环时间计划",
+    "activated": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ]
+  },
+  {
+    "menu": [
+      "策略",
+      "认证",
+      "用户认证",
+      "认证选项"
+    ],
+    "tab": "域单点登录",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "认证",
+      "用户认证",
+      "认证选项"
+    ],
+    "tab": "Proxy单点登录",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "认证",
+      "用户认证",
+      "认证选项"
+    ],
+    "tab": "Pop3单点登录",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "认证",
+      "用户认证",
+      "认证选项"
+    ],
+    "tab": "Web单点登录",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "认证",
+      "用户认证",
+      "认证选项"
+    ],
+    "tab": "Radius",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "策略",
+      "认证",
+      "用户认证",
+      "认证选项"
+    ],
+    "tab": "其它选项",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "内容识别库",
+      "应用识别库"
+    ],
+    "tab": "应用特征识别库",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "内容识别库",
+      "应用识别库"
+    ],
+    "tab": "应用智能识别库",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "内容识别库",
+      "应用识别库"
+    ],
+    "tab": "终端应用识别库",
+    "activated": true,
+    "blocked": []
+  },
+  {
+    "menu": [
+      "对象",
+      "内容识别库",
+      "应用识别库"
+    ],
+    "tab": "自定义应用",
+    "activated": true,
+    "blocked": []
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "MirrorSpec_20261213_185749_cancel",
+  "created": true,
+  "confirm_visible": true,
+  "retained_after_cancel": true,
+  "absent_after_confirm": true,
+  "status": "completed"
+}

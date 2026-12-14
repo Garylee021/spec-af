@@ -1,0 +1,94 @@
+{
+  "object": "MirrorSpecAddr17B362",
+  "plan": "MirrorSpecPlan17B362",
+  "policy": "MirrorSpecRule17B362",
+  "checks": {
+    "required": {
+      "message": "提示\n基础信息->名称：该输入项不允许为空\n源地址：网络对象不能为空\n目的地址：网络对象不能为空\n\t\n\n\n我知道了",
+      "draft_stayed_open": true,
+      "no_write_sent": true
+    },
+    "create": {
+      "disabled": true,
+      "description": "MirrorSpec temporary CRUD fixture",
+      "schedule": "MirrorSpecPlan17B362",
+      "source_object": "MirrorSpecAddr17B362",
+      "destination_object": "MirrorSpecAddr17B362",
+      "refresh_ui_visible": true
+    },
+    "duplicate": {
+      "message": "提示\n应用控制策略列表[\"MirrorSpecRule17B362\"] 已存在\n\t\n\n\n我知道了",
+      "draft_stayed_open": true,
+      "one_original_after_refresh": true
+    },
+    "edit-save": {
+      "failure": "Response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation."
+    }
+  },
+  "writes": [
+    {
+      "method": "POST",
+      "kind": "object",
+      "name": "MirrorSpecAddr17B362"
+    },
+    {
+      "method": "POST",
+      "kind": "policy",
+      "name": "MirrorSpecRule17B362",
+      "enabled": false
+    },
+    {
+      "method": "POST",
+      "kind": "policy",
+      "name": "MirrorSpecRule17B362",
+      "enabled": false
+    },
+    {
+      "method": "PATCH",
+      "kind": "policy-edit",
+      "name": "MirrorSpecRule17B362"
+    },
+    {
+      "method": "DELETE",
+      "kind": "policy",
+      "name": "MirrorSpecRule17B362"
+    },
+    {
+      "method": "DELETE",
+      "kind": "object",
+      "name": "MirrorSpecAddr17B362"
+    }
+  ],
+  "cleanup": {
+    "policy_absent": true,
+    "schedule_absent": true,
+    "object_absent": true,
+    "existing_policy_order_and_status_preserved": true
+  },
+  "blocked_write_shapes": [],
+  "existing_policies_before": {
+    "count": 2,
+    "ordered_digest": "97e56c7e1709e3795546470b5fc7603fe976cbc838533a2aba537e86cc3ca195"
+  },
+  "policy_submission": {
+    "name": "MirrorSpecRule17B362",
+    "schedule": "MirrorSpecPlan17B362",
+    "enabled": false,
+    "query": {
+      "_where": [
+        "before"
+      ],
+      "_key": [
+        "position"
+      ],
+      "_dest": [
+        "0"
+      ]
+    }
+  },
+  "error": "Response.json: Protocol error (Network.getResponseBody): No resource with given identifier found\nResponse body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.",
+  "existing_policies_after": {
+    "count": 2,
+    "ordered_digest": "97e56c7e1709e3795546470b5fc7603fe976cbc838533a2aba537e86cc3ca195"
+  }
+}

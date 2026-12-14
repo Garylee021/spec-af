@@ -1,0 +1,207 @@
+{
+  "scope": "仅适用于本次挂载快照。数字字段按小端读取作对照，宽度与业务语义待核实。",
+  "sources": {
+    "sfos/config/oobmanage/lloader.networkcfgconf": {
+      "bytes": 1136,
+      "sha256": "4c9ac688230306513e909baf7a4049365c0def20d4af880882337b373a88ecf9"
+    },
+    "sfos/config/oobmanage/ntp1.networkcfgconf": {
+      "bytes": 284,
+      "sha256": "3cd2c61bc456b75669e55068d9b37aa631fd578a4e1a247632ef3e8f7578f361"
+    },
+    "sfos/config/os/sc_cfgdb/tenant/running/ifStatusList.proto": {
+      "bytes": 417,
+      "sha256": "3d468b926c1c4c5eeb306e5c62c5b358d4204948493af2771d6f6ce2a073c960"
+    },
+    "sfos/config/os/sc_cfgdb/tenant/running/ha.state.proto": {
+      "bytes": 47,
+      "sha256": "f2b37aea76d5ef086ab3b2089d73ebba01756ad037c8ef7c28345c2a9a82ff3e"
+    },
+    "sfos/config/os/sc_cfgdb/default/ha.state.base": {
+      "bytes": 168,
+      "sha256": "a4449d4a6f7431dd7ec22e73d36ec12481542a113973ccc872c76e4e7a106d36"
+    },
+    "sfos/config/os/sc_cfgdb/default/ha.sync.base": {
+      "bytes": 56,
+      "sha256": "ddbbf50186e6a4621bc36abdae3f05c5e05b31b78cdec9ccd6e085dbfa93c39f"
+    },
+    "sfos/system/roetc/service.d/status-center": {
+      "bytes": 336,
+      "sha256": "c96894094fd62c54fdf778f77e920ab4123f28c7c91d8be6356247640527cfb0"
+    },
+    "sfos/system/schema/config/status-center/config.ha.status.schema": {
+      "bytes": 4068,
+      "sha256": "2bee682a1a4ca7ffcb16bc08e53cb469a7e687dc8b110865e96470374019bcd5"
+    },
+    "sfos/system/schema/config/status-center/config.if.status.schema": {
+      "bytes": 4502,
+      "sha256": "a6f9b3738acb6aed86ecc64740e5af1bfa3d7e40a40c755e22bb7aadb53c1860"
+    }
+  },
+  "status_center": {
+    "ifStatusList": {
+      "observed_string_segments": [
+        {
+          "offset": 4,
+          "bytes": 32,
+          "ends_nul": false
+        },
+        {
+          "offset": 38,
+          "bytes": 31,
+          "ends_nul": false
+        },
+        {
+          "offset": 71,
+          "bytes": 6,
+          "ends_nul": false
+        },
+        {
+          "offset": 79,
+          "bytes": 6,
+          "ends_nul": false
+        },
+        {
+          "offset": 91,
+          "bytes": 17,
+          "ends_nul": false
+        },
+        {
+          "offset": 110,
+          "bytes": 2,
+          "ends_nul": false
+        },
+        {
+          "offset": 143,
+          "bytes": 32,
+          "ends_nul": false
+        },
+        {
+          "offset": 177,
+          "bytes": 31,
+          "ends_nul": false
+        },
+        {
+          "offset": 210,
+          "bytes": 6,
+          "ends_nul": false
+        },
+        {
+          "offset": 218,
+          "bytes": 6,
+          "ends_nul": false
+        },
+        {
+          "offset": 230,
+          "bytes": 17,
+          "ends_nul": false
+        },
+        {
+          "offset": 249,
+          "bytes": 2,
+          "ends_nul": false
+        },
+        {
+          "offset": 282,
+          "bytes": 32,
+          "ends_nul": false
+        },
+        {
+          "offset": 316,
+          "bytes": 31,
+          "ends_nul": false
+        },
+        {
+          "offset": 349,
+          "bytes": 6,
+          "ends_nul": false
+        },
+        {
+          "offset": 357,
+          "bytes": 4,
+          "ends_nul": false
+        },
+        {
+          "offset": 367,
+          "bytes": 17,
+          "ends_nul": false
+        },
+        {
+          "offset": 386,
+          "bytes": 2,
+          "ends_nul": false
+        }
+      ],
+      "interpretation": "当前样本符合标记、单字节长度、内容的布局。未验证完整编码规范。"
+    },
+    "ha.state": {
+      "default_keys": [
+        "enable",
+        "mode",
+        "role",
+        "localCtrLink",
+        "peerCtrLink",
+        "haGroup",
+        "syncEnable",
+        "cfgSyncEnable",
+        "ospfSyncEnable"
+      ],
+      "trailing_comma_removed_for_parsing": true,
+      "running_layout": "unverified"
+    },
+    "ha.sync": {
+      "default_keys": [
+        "globalState",
+        "reportFlag",
+        "moduleState"
+      ],
+      "trailing_comma_removed_for_parsing": false,
+      "running_layout": "unverified"
+    },
+    "basis": "状态服务启动参数指定状态目录和默认目录。高可用运行快照与默认值的逐字段对应待核实。"
+  },
+  "service_records": {
+    "lloader": [
+      {
+        "offset": 0,
+        "host": "smtp.sangfor.com.cn",
+        "leading_number": 465,
+        "trailing_number": 1
+      },
+      {
+        "offset": 284,
+        "host": "dysmsapi.aliyuncs.com",
+        "leading_number": 443,
+        "trailing_number": 1
+      },
+      {
+        "offset": 568,
+        "host": "yun.tim.qq.com",
+        "leading_number": 443,
+        "trailing_number": 1
+      },
+      {
+        "offset": 852,
+        "host": "smssh1.253.com",
+        "leading_number": 443,
+        "trailing_number": 1
+      }
+    ],
+    "ntp1": [
+      {
+        "offset": 0,
+        "host": "pool.ntp.org",
+        "leading_number": 123,
+        "trailing_number": 2
+      }
+    ]
+  },
+  "layout": {
+    "stride": 284,
+    "host_offset": 24,
+    "host_slot_bytes": 256,
+    "candidate_port_offset": 0,
+    "unknown_tail_offset": 280,
+    "runtime_contact": "unverified"
+  }
+}

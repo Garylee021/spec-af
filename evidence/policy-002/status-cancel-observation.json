@@ -1,0 +1,84 @@
+{
+  "object": "MirrorSpecAddr311988",
+  "plan": "MirrorSpecFuture311988",
+  "policies": [
+    "MirrorSpecState311988A"
+  ],
+  "test_window": {
+    "startDateTime": "2026-12-28 09:00:00",
+    "endDateTime": "2026-12-28 10:00:00"
+  },
+  "checks": {
+    "create-A": {
+      "enabled": false,
+      "description": "MirrorSpec temporary state acceptance",
+      "schedule": "MirrorSpecFuture311988",
+      "source_object": "MirrorSpecAddr311988",
+      "destination_object": "MirrorSpecAddr311988",
+      "refresh_ui_visible": true
+    },
+    "status-cancel": {
+      "enabled": false,
+      "description": "MirrorSpec temporary state acceptance",
+      "schedule": "MirrorSpecFuture311988",
+      "source_object": "MirrorSpecAddr311988",
+      "destination_object": "MirrorSpecAddr311988",
+      "refresh_ui_visible": true,
+      "no_write_sent": true
+    }
+  },
+  "writes": [
+    {
+      "method": "POST",
+      "kind": "object",
+      "name": "MirrorSpecAddr311988"
+    },
+    {
+      "method": "POST",
+      "kind": "policy",
+      "name": "MirrorSpecState311988A",
+      "enabled": false
+    },
+    {
+      "method": "DELETE",
+      "kind": "policy",
+      "name": "MirrorSpecState311988A"
+    },
+    {
+      "method": "DELETE",
+      "kind": "object",
+      "name": "MirrorSpecAddr311988"
+    }
+  ],
+  "cleanup": {
+    "MirrorSpecState311988A_absent": true,
+    "schedule_absent": true,
+    "object_absent": true,
+    "existing_order_state_and_references_equal": true
+  },
+  "blocked_write_shapes": [],
+  "existing_policies_before": {
+    "count": 2,
+    "ordered_digest": "97e56c7e1709e3795546470b5fc7603fe976cbc838533a2aba537e86cc3ca195"
+  },
+  "policy_submission": {
+    "name": "MirrorSpecState311988A",
+    "schedule": "MirrorSpecFuture311988",
+    "enabled": false,
+    "query": {
+      "_where": [
+        "before"
+      ],
+      "_key": [
+        "position"
+      ],
+      "_dest": [
+        "0"
+      ]
+    }
+  },
+  "existing_policies_after": {
+    "count": 2,
+    "ordered_digest": "97e56c7e1709e3795546470b5fc7603fe976cbc838533a2aba537e86cc3ca195"
+  }
+}

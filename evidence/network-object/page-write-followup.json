@@ -1,0 +1,19 @@
+{
+  "object": "MirrorSpecObj1213R2",
+  "renamed": "MirrorSpecObj1213R2Edit",
+  "scenarios": {
+    "add": {
+      "displayed_after_refresh": true,
+      "row_contains_address": true
+    },
+    "duplicate": {
+      "feedback": "提示\n表单提交出错\n网络对象[\"MirrorSpecObj1213R2\"] 已存在\n\t\n\n\n我知道了",
+      "form_stayed": true,
+      "matching_rows": 1
+    },
+    "delete": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213R2"
+    }
+  }
+}

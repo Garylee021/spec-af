@@ -1,0 +1,24 @@
+{
+  "object": "MirrorSpecObj1213P7",
+  "renamed": "MirrorSpecObj1213P7Edit",
+  "scenarios": {
+    "add": {
+      "displayed_after_refresh": true,
+      "row_contains_address": true
+    },
+    "duplicate": {
+      "feedback": "提示\nIP地址：该输入项不允许为空\n\t\n\n\n我知道了",
+      "form_stayed": true,
+      "matching_rows": 1
+    },
+    "edit": {
+      "displayed_after_refresh": true,
+      "old_name_absent": true,
+      "new_description": true
+    },
+    "delete": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213P7Edit"
+    }
+  }
+}

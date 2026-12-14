@@ -1,0 +1,5157 @@
+{
+  "menus": {
+    "策略": [
+      {
+        "label": "访问控制",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "应用控制策略",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "访问控制"
+        ]
+      },
+      {
+        "label": "地域访问控制",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "访问控制"
+        ]
+      },
+      {
+        "label": "本机访问控制",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "访问控制"
+        ]
+      },
+      {
+        "label": "连接数控制",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "访问控制"
+        ]
+      },
+      {
+        "label": "地址转换",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "安全策略",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "安全防护策略",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "安全策略"
+        ]
+      },
+      {
+        "label": "DoS/DDoS防护",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "安全策略"
+        ]
+      },
+      {
+        "label": "解密",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "流控",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "物理通道配置",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "流控"
+        ]
+      },
+      {
+        "label": "虚拟线路配置",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "流控"
+        ]
+      },
+      {
+        "label": "认证",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "用户管理",
+        "sub": true,
+        "level": 2,
+        "ancestors": [
+          "认证"
+        ]
+      },
+      {
+        "label": "组/用户",
+        "sub": false,
+        "level": 3,
+        "ancestors": [
+          "认证",
+          "用户管理"
+        ]
+      },
+      {
+        "label": "用户导入",
+        "sub": false,
+        "level": 3,
+        "ancestors": [
+          "认证",
+          "用户管理"
+        ]
+      },
+      {
+        "label": "LDAP自动同步",
+        "sub": false,
+        "level": 3,
+        "ancestors": [
+          "认证",
+          "用户管理"
+        ]
+      },
+      {
+        "label": "用户认证",
+        "sub": true,
+        "level": 2,
+        "ancestors": [
+          "认证"
+        ]
+      },
+      {
+        "label": "认证策略",
+        "sub": false,
+        "level": 3,
+        "ancestors": [
+          "认证",
+          "用户认证"
+        ]
+      },
+      {
+        "label": "认证选项",
+        "sub": false,
+        "level": 3,
+        "ancestors": [
+          "认证",
+          "用户认证"
+        ]
+      },
+      {
+        "label": "外部认证服务器",
+        "sub": false,
+        "level": 3,
+        "ancestors": [
+          "认证",
+          "用户认证"
+        ]
+      },
+      {
+        "label": "页面定制",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      }
+    ],
+    "对象": [
+      {
+        "label": "网络对象",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "链路检测",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "服务",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "安全策略模板",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "漏洞攻击防护",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "安全策略模板"
+        ]
+      },
+      {
+        "label": "WEB应用防护",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "安全策略模板"
+        ]
+      },
+      {
+        "label": "僵尸网络",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "安全策略模板"
+        ]
+      },
+      {
+        "label": "内容安全",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "安全策略模板"
+        ]
+      },
+      {
+        "label": "安全防护规则库",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "安全规则库",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "安全防护规则库"
+        ]
+      },
+      {
+        "label": "自定义规则库",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "安全防护规则库"
+        ]
+      },
+      {
+        "label": "内容识别库",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "应用识别库",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "内容识别库"
+        ]
+      },
+      {
+        "label": "URL分类库",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "内容识别库"
+        ]
+      },
+      {
+        "label": "文件类型组",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "内容识别库"
+        ]
+      },
+      {
+        "label": "IP地址库",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "时间计划",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      }
+    ],
+    "网络": [
+      {
+        "label": "接口",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "区域",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "路由",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "静态路由",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "策略路由",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "多播路由",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "OSPF",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "RIP",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "BGP",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "查看路由",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "路由测试",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "访问列表",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "路由映射",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "路由"
+        ]
+      },
+      {
+        "label": "虚拟网线",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "DNS",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "DNS配置",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "DNS"
+        ]
+      },
+      {
+        "label": "DNS透明代理",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "DNS"
+        ]
+      },
+      {
+        "label": "DDNS",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "DNS"
+        ]
+      },
+      {
+        "label": "DHCP",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "DHCP配置",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "DHCP"
+        ]
+      },
+      {
+        "label": "ARP",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "高级网络",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "SSLVPN",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "在线用户",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "部署模式",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "用户管理",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "资源管理",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "角色授权",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "接入选项",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "虚拟IP池",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "登录管理",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "认证设置",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "设备证书",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "资源服务选项",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      },
+      {
+        "label": "内网域名解析",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "SSLVPN"
+        ]
+      }
+    ],
+    "系统": [
+      {
+        "label": "通用设置",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "控制台配置",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "通用设置"
+        ]
+      },
+      {
+        "label": "网络参数",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "通用设置"
+        ]
+      },
+      {
+        "label": "邮件&短信服务器",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "通用设置"
+        ]
+      },
+      {
+        "label": "系统时间",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "通用设置"
+        ]
+      },
+      {
+        "label": "NTP密钥",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "通用设置"
+        ]
+      },
+      {
+        "label": "HOSTS",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "通用设置"
+        ]
+      },
+      {
+        "label": "授权管理",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "通用设置"
+        ]
+      },
+      {
+        "label": "隐私设置",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "通用设置"
+        ]
+      },
+      {
+        "label": "安全能力更新",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "排障",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "故障排查",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "排障"
+        ]
+      },
+      {
+        "label": "分析工具",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "排障"
+        ]
+      },
+      {
+        "label": "系统故障日志",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "排障"
+        ]
+      },
+      {
+        "label": "SNMP",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "管理员账号",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "系统维护",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "备份与恢复",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "系统维护"
+        ]
+      },
+      {
+        "label": "系统升级",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "系统维护"
+        ]
+      },
+      {
+        "label": "重启",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "系统维护"
+        ]
+      },
+      {
+        "label": "补丁更新",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "系统维护"
+        ]
+      },
+      {
+        "label": "高可用性",
+        "sub": false,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "中台对接管理",
+        "sub": true,
+        "level": 1,
+        "ancestors": []
+      },
+      {
+        "label": "集中管理",
+        "sub": false,
+        "level": 2,
+        "ancestors": [
+          "中台对接管理"
+        ]
+      }
+    ]
+  },
+  "pages": [
+    {
+      "menu": [
+        "策略",
+        "访问控制",
+        "应用控制策略"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/cont_sec/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "策略配置",
+            "策略优化",
+            "策略生命周期管理"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "移动",
+            "模拟策略匹配",
+            "更多操作",
+            "刷新"
+          ],
+          "columns": [
+            "优先级",
+            "名称",
+            "标签",
+            "源区域",
+            "源地址",
+            "用户/组",
+            "目的区域",
+            "目的地址",
+            "服务",
+            "应用",
+            "生效时间",
+            "动作",
+            "匹配",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "访问控制",
+        "地域访问控制"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/regional/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/areactlpolicys",
+          200,
+          2
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "移动",
+            "排除列表",
+            "已拒绝的IP",
+            "归属地纠正",
+            "归属地查询",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "外网区域",
+            "目的地址",
+            "国家控制方式",
+            "国家",
+            "状态",
+            "描述",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "访问控制",
+        "本机访问控制"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/sys_cfg/local_control/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/localappcontrols/policys",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/logsetting/listinfo",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "移动",
+            "刷新"
+          ],
+          "columns": [
+            "优先级",
+            "名称",
+            "源区域",
+            "源地址",
+            "服务",
+            "更新时间",
+            "动作",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "访问控制",
+        "连接数控制"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/conn_ctrl/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/connctlpolicys",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "移动",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "源区域",
+            "源地址",
+            "目的区域",
+            "目的地址",
+            "最大并发连接数",
+            "最大新建连接速率",
+            "防范手段",
+            "丢弃会话数",
+            "封锁IP数",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "地址转换"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/add_translate/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          2
+        ],
+        [
+          "POST",
+          "/api/v1/namespaces/public/nats/filter",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "IPv4地址转换",
+            "IPv6地址转换",
+            "NAT64地址转换",
+            "DNS-Mapping"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "移动",
+            "模拟匹配",
+            "更多操作",
+            "刷新"
+          ],
+          "columns": [
+            "原始数据包",
+            "转换后数据包",
+            "序号",
+            "名称",
+            "转换类型",
+            "源区域",
+            "源地址",
+            "目的区域/接口",
+            "目的地址",
+            "服务",
+            "目的端口",
+            "生效时间",
+            "匹配数",
+            "启用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "安全策略",
+        "安全防护策略"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/security/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/securitys",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "移动",
+            "高级设置",
+            "刷新",
+            "筛选"
+          ],
+          "columns": [
+            "优先级",
+            "名称",
+            "策略类型",
+            "源",
+            "目的",
+            "评估",
+            "防御",
+            "检测响应",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "安全策略",
+        "DoS/DDoS防护"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/ddos/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/ddos/wrapper/rules",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "本机DoS防护",
+            "DoS防护辅助工具",
+            "查看攻击者IP",
+            "更多操作",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "防护方向",
+            "策略类型",
+            "攻击源区域",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "解密"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/encrypt/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/decryption/policies",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "移动",
+            "排除列表",
+            "服务器证书",
+            "刷新"
+          ],
+          "columns": [
+            "优先级",
+            "名称",
+            "源区域",
+            "源地址",
+            "业务类型",
+            "解密对象内容",
+            "服务器证书",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "流控",
+        "物理通道配置"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/flow_manage/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/statusmsg.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          3
+        ],
+        [
+          "/api/v1/namespaces/public/appidentifys",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/qos",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/qos/excludeRules",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/qos/vlines",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/qos/classes",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "带宽分配",
+            "排除策略"
+          ],
+          "actions": [
+            "新增通道",
+            "编辑",
+            "删除",
+            "启用",
+            "禁用",
+            "上移",
+            "下移",
+            "刷新"
+          ],
+          "columns": [
+            "名称",
+            "适用对象",
+            "适用应用",
+            "目标",
+            "生效时间",
+            "生效线路",
+            "保证带宽",
+            "最大带宽",
+            "单用户上限",
+            "优先级",
+            "状态"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "流控",
+        "虚拟线路配置"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/virtual_circuit/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/updatecookie",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/qos/vlines",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "虚拟线路列表",
+            "虚拟线路规则"
+          ],
+          "actions": [
+            "新增",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "线路名称",
+            "外出接口",
+            "上行",
+            "下行",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "认证",
+        "用户管理",
+        "组/用户"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/user_policy/user_management/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/listorg.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "成员管理"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "批量编辑",
+            "选择",
+            "导入",
+            "导出",
+            "移动",
+            "我知道了"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "地址绑定",
+            "过期时间",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "认证",
+        "用户管理",
+        "用户导入"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/user_policy/user_management/import_users",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/ac-authway.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "开始导入"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "认证",
+        "用户管理",
+        "LDAP自动同步"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/ad_sync/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/ac-authway.cgi",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/acsync.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "查看同步报告",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "策略名",
+            "描述",
+            "包含组或用户",
+            "自动同步",
+            "最后同步状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "认证",
+        "用户认证",
+        "认证策略"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/user_policy/new_user_auth_option/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/ac-authoption.cgi",
+          2
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/wrapper/zones",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "批量编辑",
+            "删除",
+            "上移",
+            "下移",
+            "导入",
+            "刷新",
+            "我知道了"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "IP/MAC",
+            "认证方式",
+            "新用户选项",
+            "描述",
+            "上移/下移",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "认证",
+        "用户认证",
+        "外部认证服务器"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/third_part_server/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/ac-authway.cgi",
+          2
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "认证类型",
+            "服务器",
+            "端口",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "页面定制"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sys_redirect_page_editor/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "预览",
+            "恢复上次",
+            "恢复默认",
+            "新增一个文件",
+            "保存"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "网络对象"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/network_object/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "网络对象",
+            "服务器识别"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "导入",
+            "导出",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "类型",
+            "业务/用户重要性",
+            "成员",
+            "描述",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "链路检测"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/link_detects/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/wrapper/linkdetectstatus",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "导入",
+            "导出",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "协议类型",
+            "方法",
+            "出接口",
+            "引用状态",
+            "链路状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "服务"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/service/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/services",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "预定义服务",
+            "自定义服务",
+            "服务组"
+          ],
+          "actions": [
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "协议"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "安全策略模板",
+        "漏洞攻击防护"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/policy_template/ips/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ],
+        [
+          "POST",
+          "/api/batch",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/ipstemplates",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "高级选项",
+            "刷新",
+            "我知道了"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "防护功能",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "安全策略模板",
+        "僵尸网络"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/policy_template/intimidate/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          2
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/trafficruletypes",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/utmtemplates",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "安全选项",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "安全策略模板",
+        "内容安全"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/contsec/safe/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/contsecs",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "邮件安全",
+            "URL过滤",
+            "文件安全",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "安全防护规则库",
+        "安全规则库"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/security_rule/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/wafrule.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/waflibtypes",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "修改规则库模式",
+            "恢复规则默认模式",
+            "修改规则动作"
+          ],
+          "columns": [
+            "规则ID",
+            "防护名称",
+            "类型",
+            "危险等级",
+            "动作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "安全防护规则库",
+        "自定义规则库"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/custom_rule/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/defdlp.cgi",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/ipscustomrule.cgi",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/userdefinerule.cgi",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/wafcustomrule.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "自定义WEB应用防护规则库",
+            "自定义漏洞攻击规则库",
+            "自定义僵尸网络规则库"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "刷新",
+            "我知道了"
+          ],
+          "columns": [
+            "规则ID",
+            "规则名称",
+            "规则描述",
+            "规则类型",
+            "攻击影响",
+            "危险等级",
+            "动作",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "内容识别库",
+        "URL分类库"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/url_library/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/urllib",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/urllibinfo",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "URL查询",
+            "刷新"
+          ],
+          "columns": [
+            "URL类别名称",
+            "描述",
+            "类型",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "内容识别库",
+        "文件类型组"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/filetype_library/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/filetypegroups/type/other",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "文件类型组",
+            "邮件附件过滤类型组"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "描述",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "IP地址库"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/ip_address/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/isp",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "ISP地址段",
+            "IP归属地"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "ISP查询",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "描述",
+            "WHOIS标记",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "时间计划"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/time_plan/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/schedules",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "单次时间计划",
+            "循环时间计划"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "开始时间",
+            "结束时间",
+            "描述",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "接口"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/interface/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "物理接口",
+            "子接口",
+            "VLAN接口",
+            "聚合接口",
+            "本地环回接口",
+            "GRE隧道",
+            "接口联动"
+          ],
+          "actions": [
+            "启用",
+            "禁用",
+            "刷新"
+          ],
+          "columns": [
+            "接口名称",
+            "网口状态",
+            "WAN",
+            "接口类型",
+            "区域",
+            "连接类型",
+            "IP地址",
+            "工作模式",
+            "MTU (IPv4/IPv6)",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "区域"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/zone/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/show_sys_res.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/zones",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "区域名称",
+            "区域类型",
+            "接口列表",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "静态路由"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/linkdetects",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/staticroutes/ipv4",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "导入",
+            "导出",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "目的地址/掩码",
+            "下一跳地址",
+            "管理距离",
+            "接口",
+            "度量值",
+            "可靠性检测",
+            "生效状态",
+            "启用状态",
+            "描述",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "策略路由"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/policy/page",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/wrapper/pbrs/ipv4",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "更多操作",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "源区域",
+            "源地址",
+            "目的地址/地区",
+            "服务",
+            "应用",
+            "接口-下一跳地址",
+            "接口选择策略",
+            "生效时间",
+            "可靠性检测",
+            "状态",
+            "描述",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "多播路由"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/multicast_route/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/mroutes",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/mroutes/interfaces",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "导入",
+            "导出",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "源地址",
+            "组播地址",
+            "源接口",
+            "转发接口",
+            "描述",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "OSPF"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/net_router/ospf/page",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          14
+        ],
+        [
+          "/api/v1/namespaces/public/accesslist",
+          200,
+          4
+        ],
+        [
+          "/api/v1/namespaces/public/ipv6/accesslist",
+          200,
+          4
+        ],
+        [
+          "/api/v1/namespaces/public/routemap",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/ospfs",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/ospfv3/1/areas",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "OSPF列表",
+            "OSPF链路信息",
+            "OSPF路由信息",
+            "OSPF邻接关系",
+            "OSPF接口信息"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "类型",
+            "路由器ID",
+            "域内优先级",
+            "域间优先级",
+            "外部优先级",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "RIP"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/rip/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          4
+        ],
+        [
+          "/api/v1/namespaces/public/rip",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "应用",
+            "设置定时器"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "BGP"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/bgp/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          6
+        ],
+        [
+          "/api/v1/namespaces/public/accesslist",
+          200,
+          8
+        ],
+        [
+          "/api/v1/namespaces/public/bgp",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/ipv6/accesslist",
+          200,
+          8
+        ],
+        [
+          "/api/v1/namespaces/public/routemap",
+          200,
+          8
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/interfaces",
+          200,
+          2
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "应用",
+            "设置定时器"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "查看路由"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/view_router/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/routes/wrapper/ipv4",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "类型",
+            "目的地址",
+            "子网掩码/前缀",
+            "下一跳地址",
+            "度量值",
+            "接口",
+            "管理距离",
+            "状态"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "路由测试"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/route_test/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/statusmsg.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/nat/interfaces",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "测试"
+          ],
+          "columns": [
+            "匹配优先级",
+            "类型",
+            "目的地址",
+            "子网掩码/前缀",
+            "下一跳地址",
+            "出接口",
+            "入接口"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "访问列表"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/visit_list/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/accesslist",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/ipv6/accesslist",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/updatecookie",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "上移",
+            "下移",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "访问列表名称",
+            "网段",
+            "动作",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "路由",
+        "路由映射"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/net_router/route_map/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/accesslist",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/ipv6/accesslist",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/routemap",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "路由映射名",
+            "优先级",
+            "ipv4访问列表编号",
+            "ipv6访问列表编号",
+            "AS路径附加",
+            "Origin",
+            "本地优先级",
+            "动作",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "虚拟网线"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/virtual_cabel/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/virlines",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "名称",
+            "虚拟网线接口一",
+            "虚拟网线接口二",
+            "描述",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "DNS",
+        "DNS配置"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/dns_setting/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/dnsproxy",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "保存"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "DNS",
+        "DNS透明代理"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/dns_transparent/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/dnstransparentproxy",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "选择",
+            "保存",
+            "查看DNS缓存"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "DNS",
+        "DDNS"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/dns_ddns/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/statusmsg.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/ddnsStatus",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/down.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/ellipsis.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/left.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/more.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/reload.svg",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "描述",
+            "DDNS服务商",
+            "域名",
+            "用户名",
+            "绑定接口",
+            "上次更新结果",
+            "更新时间",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "DHCP",
+        "DHCP配置"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/dhcp_setting/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/updatecookie",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/dhcp",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/dhcpv4interface",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/dhcpv6interface",
+          200,
+          2
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "接口",
+            "协议类型",
+            "服务类型",
+            "IP范围",
+            "租期（天/小时/分钟）",
+            "启用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "ARP"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/arp/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/arp",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/arpproxy",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/arp/interfaces",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "IP地址",
+            "MAC地址",
+            "接口",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "高级网络"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/networkconfig/advance/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/fiberbypass/interfaces",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/tcpmss",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/tcpmssenable",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "TCP MSS",
+            "光口bypass设置",
+            "多次穿越设置"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "MSS 值",
+            "源地址",
+            "源端口",
+            "目的地址",
+            "目的端口",
+            "状态",
+            "描述",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "在线用户"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/online_cluster",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "部署模式"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/gateway",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "用户管理"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/user_mrg",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/statusmsg.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "资源管理"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/res_manage",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/updatecookie",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "角色授权"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/role_manage",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "接入选项"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/sys_options",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "虚拟IP池"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/vips_setting",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "登录管理"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/login_strategy",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "认证设置"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/auth_manage",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/statusmsg.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "设备证书"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/setout_cert",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/updatecookie",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "资源服务选项"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/source_opt",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "网络",
+        "SSLVPN",
+        "内网域名解析"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/sslvpn/domain_resolution",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/LoginAccount.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        },
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "通用设置",
+        "控制台配置"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/sys_cfg/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "保存"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "通用设置",
+        "网络参数"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/network_cfg/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/networkargs",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "保存"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "通用设置",
+        "邮件&短信服务器"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/sys_cfg/sys_smtp/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/alarmserver",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/getMessageNotifysCfg",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "保存"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "通用设置",
+        "系统时间"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/sys_cfg/system_time/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          3
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/ntpauthkey",
+          200,
+          3
+        ],
+        [
+          "/api/v1/namespaces/public/systime",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/timezone",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "获取本地时间",
+            "获取系统时间",
+            "立即与服务器同步",
+            "保存"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "通用设置",
+        "NTP密钥"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/ntp_secret_key/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/ntpauthkey",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "密钥标识符",
+            "密钥",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "通用设置",
+        "HOSTS"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/hosts/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/statusmsg.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/hosts",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "主机名",
+            "IPv4地址",
+            "IPv6地址",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "通用设置",
+        "授权管理"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/sys_cfg/authorization_manage/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/serial.cgi",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/xdr.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/cloudthreatintelligence/localdata",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "我知道了"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "安全能力更新"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/maintain_update/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/updatelib/setting",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "启用",
+            "禁用",
+            "安装更新",
+            "离线升级",
+            "检查更新",
+            "库更新设置",
+            "代理设置",
+            "URL云查设置"
+          ],
+          "columns": [
+            "序号",
+            "相关库",
+            "当前版本",
+            "最新版本",
+            "最近检查更新",
+            "升级服务有效期",
+            "自动检查更新启用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "排障",
+        "故障排查"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_monitor/troubleshooting/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "开启定向数据流分析",
+            "刷新",
+            "重置日志"
+          ],
+          "columns": [
+            "序号",
+            "访问时间",
+            "源IP地址",
+            "目的IP地址",
+            "域名",
+            "目的端口",
+            "协议",
+            "入接口",
+            "出接口",
+            "状态",
+            "状态说明",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "排障",
+        "分析工具"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_monitor/analysis_tools/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          2
+        ],
+        [
+          "POST",
+          "/api/batch",
+          2
+        ],
+        [
+          "POST",
+          "/cgi-bin/pcapsetting.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/droplist/analyse",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/droplist/basicbypass",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/droplist/globalbypass",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/localappcontrols/droplist",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/pcapinterfaceList",
+          200,
+          2
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "抓包工具",
+            "技术支持工具"
+          ],
+          "actions": [
+            "新建抓包任务",
+            "停止抓包",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "接口",
+            "过滤表达式",
+            "接收进度",
+            "抓包类型",
+            "大小",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "排障",
+        "系统故障日志"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_monitor/system_fault_log/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/logview.cgi",
+          2
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "日志选项设置",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "模块",
+            "类型",
+            "时间",
+            "详细信息"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "SNMP"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/snmp_setting/index",
+      "selected": true,
+      "blocked": [],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          4
+        ],
+        [
+          "/api/v1/namespaces/public/snmpd/community",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/snmpd/enable",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "导出MIB",
+            "高级配置",
+            "新增",
+            "删除",
+            "刷新"
+          ],
+          "columns": [
+            "名称",
+            "地址",
+            "团体名",
+            "权限",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "管理员账号"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/sys_admin/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/statusmsg.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/account",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "启用",
+            "禁用",
+            "密码安全策略",
+            "外部认证服务器",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "用户名",
+            "管理员角色",
+            "管理方式",
+            "认证类型",
+            "启用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "系统维护",
+        "备份与恢复"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/backup_restore/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/backupconfig.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "下载当前配置",
+            "恢复",
+            "恢复出厂配置"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "系统维护",
+        "系统升级"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/gcs_show_web_upd/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/notify.cgi",
+          3
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "离线升级此设备",
+            "查看升级历史",
+            "版本回滚",
+            "我知道了"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "系统维护",
+        "补丁更新"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/patch_update/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ],
+        [
+          "POST",
+          "/cgi-bin/notify.cgi",
+          2
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "立即安装",
+            "上传补丁包",
+            "更新设置",
+            "安装记录",
+            "检测补丁",
+            "获取补丁包方式",
+            "忽略记录"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "详细信息",
+            "重要级别",
+            "发布时间",
+            "安装时间",
+            "状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "高可用性"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_business/high_avaliability/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          2
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/schemas",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/system/ha/monitors",
+          200,
+          6
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/system/ha/group/0",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/system/ha/group/1",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/system/ha/status",
+          200,
+          2
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/system/ha/sync",
+          200,
+          2
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "配置",
+            "刷新",
+            "立即同步"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "中台对接管理",
+        "集中管理"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/sys_advance_cfg/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/sccontrol.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "测试有效性",
+            "保存",
+            "我知道了"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "策略",
+        "认证",
+        "用户认证",
+        "认证选项"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/auth_option/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/183/envelope/",
+          3
+        ],
+        [
+          "POST",
+          "/cgi-bin/ac-authoption.cgi",
+          3
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "域单点登录",
+            "Proxy单点登录",
+            "Pop3单点登录",
+            "Web单点登录",
+            "Radius",
+            "其它选项"
+          ],
+          "actions": [
+            "新增",
+            "删除",
+            "保存",
+            "我知道了"
+          ],
+          "columns": [
+            "域控制器",
+            "域名",
+            "最近获取时间",
+            "最近获取人数",
+            "状态"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "通用设置",
+        "隐私设置"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/sys_cfg/privacy_agreement/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/user_plan.cgi",
+          1
+        ]
+      ],
+      "get_responses": [],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "保存",
+            "查看日志",
+            "我知道了"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "安全策略模板",
+        "WEB应用防护"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/web_app_protection/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/waf.cgi",
+          1
+        ],
+        [
+          "POST",
+          "/api/183/envelope/",
+          5
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/cachesys",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/search.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/menu-unfold.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/open_page.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/right.svg",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wafdefaultopts/sourceheads",
+          200,
+          1
+        ],
+        [
+          "/api/wrapper/schemas",
+          200,
+          9
+        ],
+        [
+          "/api/schemas",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/waflibtypes",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wafdefaultopts/httprspheads",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/waffiletypes",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wafdefaultopts/uploadfiletypes",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wafdefaultopts/httpheads",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wafdefaultopts/httpmethods",
+          200,
+          1
+        ],
+        [
+          "/api/v1/namespaces/public/wrapper/waftemplates",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "新增",
+            "删除",
+            "会话管理",
+            "刷新"
+          ],
+          "columns": [
+            "序号",
+            "名称",
+            "防护类型",
+            "本地防护功能",
+            "增强威胁防护配置",
+            "引用状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "对象",
+        "内容识别库",
+        "应用识别库"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_policy/identify_rule/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/api/batch",
+          1
+        ],
+        [
+          "POST",
+          "/api/183/envelope/",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/cachesys",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/menu-unfold.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/right.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/search.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/open_page.svg",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [
+            "应用特征识别库",
+            "应用智能识别库",
+            "终端应用识别库",
+            "自定义应用"
+          ],
+          "actions": [
+            "启用",
+            "禁用"
+          ],
+          "columns": [
+            "序号",
+            "应用名称",
+            "规则数量",
+            "应用规则状态",
+            "操作"
+          ],
+          "alerts": []
+        }
+      ]
+    },
+    {
+      "menu": [
+        "系统",
+        "系统维护",
+        "重启"
+      ],
+      "path": "/framework.php",
+      "fragment": "/mod_system/reboot/index",
+      "selected": true,
+      "blocked": [
+        [
+          "POST",
+          "/cgi-bin/reset.cgi",
+          1
+        ]
+      ],
+      "get_responses": [
+        [
+          "/api/v1/namespaces/public/cachesys",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/open_page.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/right.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/menu-unfold.svg",
+          200,
+          1
+        ],
+        [
+          "/ui/icon-svg/search.svg",
+          200,
+          1
+        ]
+      ],
+      "ui": [
+        {
+          "headings": [],
+          "tabs": [],
+          "actions": [
+            "重启设备",
+            "重启所有服务"
+          ],
+          "columns": [],
+          "alerts": []
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "blocked": [
+    [
+      "POST",
+      "/api/183/envelope/",
+      64
+    ],
+    [
+      "POST",
+      "/api/batch",
+      3
+    ],
+    [
+      "POST",
+      "/api/v1/namespaces/public/wrapper/allappcontrol/policys/filter",
+      24
+    ],
+    [
+      "POST",
+      "/cgi-bin/LoginAccount.cgi",
+      12
+    ],
+    [
+      "POST",
+      "/cgi-bin/ac-authoption.cgi",
+      5
+    ],
+    [
+      "POST",
+      "/cgi-bin/ac-authway.cgi",
+      4
+    ],
+    [
+      "POST",
+      "/cgi-bin/acsync.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/backupconfig.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/defdlp.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/ipscustomrule.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/logview.cgi",
+      2
+    ],
+    [
+      "POST",
+      "/cgi-bin/notify.cgi",
+      7
+    ],
+    [
+      "POST",
+      "/cgi-bin/pcapsetting.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/sccontrol.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/serial.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/show_sys_res.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/statusmsg.cgi",
+      13
+    ],
+    [
+      "POST",
+      "/cgi-bin/user_plan.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/userdefinerule.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/wafcustomrule.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/wafrule.cgi",
+      1
+    ],
+    [
+      "POST",
+      "/cgi-bin/xdr.cgi",
+      1
+    ]
+  ],
+  "get_responses": [
+    [
+      "/api/schemas",
+      200,
+      59
+    ],
+    [
+      "/api/v1/namespaces/public/accesslist",
+      200,
+      15
+    ],
+    [
+      "/api/v1/namespaces/public/account",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/alarmserver",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/arp",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/arpproxy",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/bgp",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/cachesys",
+      200,
+      17
+    ],
+    [
+      "/api/v1/namespaces/public/cloudthreatintelligence/localdata",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/contsecs",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/ddnsStatus",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/dnsproxy",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/dnstransparentproxy",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/droplist/analyse",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/droplist/basicbypass",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/droplist/globalbypass",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/fiberbypass/interfaces",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/filetypegroups/type/other",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/getMessageNotifysCfg",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/hosts",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/ipgroups",
+      200,
+      3
+    ],
+    [
+      "/api/v1/namespaces/public/ipstemplates",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/ipv6/accesslist",
+      200,
+      14
+    ],
+    [
+      "/api/v1/namespaces/public/isp",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/linkages",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/linkdetects",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/localappcontrols/droplist",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/mroutes",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/ntpauthkey",
+      200,
+      4
+    ],
+    [
+      "/api/v1/namespaces/public/physicalinterfacemidwares",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/proxyappcontrol/edrgangedstatus",
+      200,
+      16
+    ],
+    [
+      "/api/v1/namespaces/public/rip",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/routemap",
+      200,
+      11
+    ],
+    [
+      "/api/v1/namespaces/public/routes/wrapper/ipv4",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/schedules",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/services",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/snmpd/community",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/snmpd/enable",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/system/ha/monitors",
+      200,
+      6
+    ],
+    [
+      "/api/v1/namespaces/public/systime",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/tcpmss",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/tcpmssenable",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/timezone",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/trafficruletypes",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/updatecookie",
+      200,
+      4
+    ],
+    [
+      "/api/v1/namespaces/public/updatelib/setting",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/urllib",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/urllibinfo",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/virlines",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/waflibtypes",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/webuisetting",
+      200,
+      10
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/allappcontrol/groups",
+      200,
+      22
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/arp/interfaces",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/dhcp",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/dhcpv4interface",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/dhcpv6interface",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/interfaces",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/linkdetectstatus",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/mroutes/interfaces",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/nat/interfaces",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/networkargs",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/ospfs",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/ospfv3/1/areas",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/pbrs/ipv4",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/pcapinterfaceList",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/staticroutes/ipv4",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/system/ha/group/0",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/system/ha/group/1",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/system/ha/status",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/system/ha/sync",
+      200,
+      2
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/utmtemplates",
+      200,
+      1
+    ],
+    [
+      "/api/v1/namespaces/public/wrapper/zones",
+      200,
+      3
+    ],
+    [
+      "/api/v1/namespaces/public/zones",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/down.svg",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/ellipsis.svg",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/left.svg",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/menu-unfold.svg",
+      200,
+      17
+    ],
+    [
+      "/ui/icon-svg/more.svg",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/open_page.svg",
+      200,
+      17
+    ],
+    [
+      "/ui/icon-svg/plus.svg",
+      200,
+      16
+    ],
+    [
+      "/ui/icon-svg/reload.svg",
+      200,
+      1
+    ],
+    [
+      "/ui/icon-svg/right.svg",
+      200,
+      17
+    ],
+    [
+      "/ui/icon-svg/search.svg",
+      200,
+      17
+    ]
+  ]
+}

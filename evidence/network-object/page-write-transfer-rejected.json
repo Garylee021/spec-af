@@ -1,0 +1,36 @@
+{
+  "object": "MirrorSpecObj1213T4",
+  "renamed": "MirrorSpecObj1213T4Second",
+  "scenarios": {
+    "transfer": {
+      "feedback": "提示\n表单提交出错\n禁止将完整的网络对象类型修改为不完整\n\t\n\n\n我知道了",
+      "source_group_selected": false,
+      "destination_group_selected": false,
+      "source_retains_second_member": false,
+      "group_rows_before": [
+        true,
+        true
+      ],
+      "group_rows_after": [
+        true,
+        true
+      ]
+    },
+    "delete_MirrorSpecObj1213T4Group": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213T4Group"
+    },
+    "delete_MirrorSpecObj1213T4GroupTwo": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213T4GroupTwo"
+    },
+    "delete_MirrorSpecObj1213T4": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213T4"
+    },
+    "delete_MirrorSpecObj1213T4Second": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213T4Second"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "object": "MirrorSpecObj1213G7",
+  "renamed": "MirrorSpecObj1213G7Second",
+  "scenarios": {
+    "group": {
+      "group_visible_after_refresh": true,
+      "member_readback": true,
+      "delete_disabled_while_referenced": true,
+      "reference_tooltip": "已被引用"
+    },
+    "group_edit": {
+      "second_member_referenced_after_refresh": true,
+      "group_description_updated": true
+    },
+    "delete_MirrorSpecObj1213G7Group": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213G7Group"
+    },
+    "reference_released": {
+      "delete_enabled": true
+    },
+    "batch_delete": {
+      "both_absent_after_refresh": true
+    }
+  }
+}

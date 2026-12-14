@@ -1,0 +1,98 @@
+{
+  "global": {
+    "version": 1,
+    "measurements": {
+      "menu.sidebar": {
+        "background_color": "rgb(26, 38, 72)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "menu.submenu": {
+        "background_color": "rgb(19, 25, 45)"
+      },
+      "menu.item": {
+        "height": 32,
+        "padding": [
+          0,
+          28,
+          0,
+          32
+        ],
+        "radius": 0,
+        "margin_inline_start": 0,
+        "margin_inline_end": 0
+      },
+      "menu.selected": {
+        "background_color": "rgb(28, 110, 255)",
+        "color": "rgb(255, 255, 255)"
+      },
+      "input.control": {
+        "height": 40,
+        "radius": 4,
+        "padding": [
+          1,
+          48,
+          1,
+          12
+        ],
+        "border_color": "rgb(32, 78, 217)"
+      },
+      "button.primary": {
+        "background_color": "rgb(32, 78, 217)",
+        "border_color": "rgb(255, 255, 255)",
+        "color": "rgb(255, 255, 255)"
+      }
+    }
+  },
+  "login": {
+    "version": 1,
+    "measurements": {
+      "input.control": {
+        "height": 40,
+        "radius": 4,
+        "padding": [
+          1,
+          48,
+          1,
+          12
+        ],
+        "border_color": "rgb(32, 78, 217)"
+      },
+      "button.primary": {
+        "background_color": "rgb(32, 78, 217)",
+        "border_color": "rgb(255, 255, 255)",
+        "color": "rgb(255, 255, 255)"
+      }
+    }
+  },
+  "application_control": {
+    "version": 1,
+    "measurements": {
+      "table.header": {
+        "height": 32,
+        "font_weight": 400,
+        "font_size": 12,
+        "padding": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "background_color": "rgba(0, 0, 0, 0)",
+        "border_color": "rgb(20, 22, 26)",
+        "color": "rgb(20, 22, 26)"
+      },
+      "button.default": {
+        "background_color": "rgba(0, 0, 0, 0)",
+        "border_color": "rgb(20, 22, 26)",
+        "color": "rgb(20, 22, 26)",
+        "height": 22,
+        "padding": [
+          0,
+          0,
+          0,
+          20
+        ]
+      }
+    }
+  }
+}

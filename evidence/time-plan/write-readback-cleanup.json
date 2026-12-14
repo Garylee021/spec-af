@@ -1,0 +1,62 @@
+{
+  "name": "MirrorSpec_20261213_184816_single",
+  "found_before": true,
+  "action_count": 1,
+  "dialog_text": [
+    " \n提示\n确定要执行删除操作吗？\n\n\t\n\t\n\n\n确定\n\n\t\n\n\n取消\n\n\t\n\t\n "
+  ],
+  "found_after": false,
+  "cleanup_status": "removed",
+  "events": [
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/namespaces/public/schedules/MirrorSpec_20261213_184816_single"
+    },
+    {
+      "method": "DELETE",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0
+    }
+  ],
+  "create": {
+    "method": "POST",
+    "status": 200,
+    "code": 0,
+    "payload_fields": [
+      "description",
+      "name",
+      "scheduleType",
+      "singleSchedule"
+    ],
+    "fields_read_back": [
+      "name",
+      "description",
+      "startDateTime",
+      "endDateTime"
+    ],
+    "observed_before_cleanup": true
+  },
+  "cleanup_confirmation": {
+    "method": "DELETE",
+    "status": 200,
+    "code": 0,
+    "confirmed_by_page": true,
+    "refresh_absent": true
+  },
+  "status": "completed"
+}

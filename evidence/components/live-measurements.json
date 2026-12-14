@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "measurements": {
+    "canvas.root": {
+      "background_color": "rgb(241, 244, 250)",
+      "color": "rgb(20, 22, 26)",
+      "font_family": "\"PingFang SC\", \"Microsoft Yahei\", \"Source Sans Pro\", Simsun, \"sans-serif\"",
+      "font_size": 12,
+      "line_height": 15
+    },
+    "menu.submenu": {
+      "background_color": "rgb(19, 25, 45)"
+    },
+    "menu.selected": {
+      "background_color": "rgb(28, 110, 255)",
+      "color": "rgb(255, 255, 255)"
+    },
+    "table.row_active": {
+      "background_color": "rgb(232, 240, 255)",
+      "border_color": "rgb(20, 22, 26)",
+      "color": "rgb(20, 22, 26)"
+    },
+    "confirm.dialog": {
+      "width": 400,
+      "height": 184,
+      "background_color": "rgb(255, 255, 255)",
+      "radius": 4
+    },
+    "confirm.header": {
+      "padding": [
+        0,
+        20,
+        0,
+        20
+      ],
+      "height": 40
+    },
+    "confirm.body": {
+      "padding": [
+        20,
+        20,
+        20,
+        20
+      ],
+      "height": 102
+    },
+    "confirm.footer": {
+      "padding": [
+        6,
+        10,
+        6,
+        32
+      ],
+      "height": 40
+    },
+    "confirm.close": {
+      "width": 14,
+      "height": 14,
+      "offset_top": 1,
+      "offset_inline_end": 21
+    },
+    "confirm.icon": {
+      "width": 64,
+      "height": 64
+    },
+    "confirm.icon_box": {
+      "width": 358,
+      "height": 62
+    },
+    "confirm.button": {
+      "width": 27,
+      "height": 16
+    }
+  }
+}

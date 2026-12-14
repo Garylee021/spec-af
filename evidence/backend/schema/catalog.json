@@ -1,0 +1,504 @@
+{
+  "mysql_source": "var/af/dcweb/conf/db/fw.sql",
+  "mysql": [
+    {
+      "database": "FW_AUTH_dcuser",
+      "table": "UserAuthInfo",
+      "template": false,
+      "line": 4
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgGroupInfo",
+      "template": false,
+      "line": 22
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgGroupName",
+      "template": false,
+      "line": 60
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgGroupUser",
+      "template": false,
+      "line": 66
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgUserName",
+      "template": false,
+      "line": 75
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgCrcName",
+      "template": false,
+      "line": 82
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgServAppCrc",
+      "template": false,
+      "line": 88
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgTimeInfo",
+      "template": false,
+      "line": 95
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgZoneInfo",
+      "template": false,
+      "line": 102
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "ReportHistory",
+      "template": false,
+      "line": 109
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "ReportSubscribe",
+      "template": false,
+      "line": 120
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "StatLogMidYYYYMMDD",
+      "template": true,
+      "line": 133
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "StatTableInfo",
+      "template": false,
+      "line": 139
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "LogOperation",
+      "template": false,
+      "line": 145
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "LogVirus",
+      "template": false,
+      "line": 159
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "AYYYYMMDD",
+      "template": true,
+      "line": 169
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "NYYYYMMDD",
+      "template": true,
+      "line": 197
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgVirusInfo",
+      "template": false,
+      "line": 210
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgVirusPolicyInfo",
+      "template": false,
+      "line": 221
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "WYYYYMMDD",
+      "template": true,
+      "line": 232
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgServiceInfo",
+      "template": false,
+      "line": 242
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgAppServicePolicyInfo",
+      "template": false,
+      "line": 251
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "UYYYYMMDD",
+      "template": true,
+      "line": 262
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgSecurityPolicyInfo",
+      "template": false,
+      "line": 271
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "FYYYYMMDD",
+      "template": true,
+      "line": 282
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "DYYYYMMDD",
+      "template": true,
+      "line": 302
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgDOSAttackTypeInfo",
+      "template": false,
+      "line": 326
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgDOSPolicyInfo",
+      "template": false,
+      "line": 360
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "IYYYYMMDD",
+      "template": true,
+      "line": 371
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgIPSHoleInfo",
+      "template": false,
+      "line": 398
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgIPSHoleType",
+      "template": false,
+      "line": 412
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgIPSPolicyInfo",
+      "template": false,
+      "line": 419
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "XYYYYMMDD",
+      "template": true,
+      "line": 430
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgWAFHoleType",
+      "template": false,
+      "line": 453
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "CfgWAFPolicyInfo",
+      "template": false,
+      "line": 462
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidASA5MYYYYMMDD",
+      "template": true,
+      "line": 473
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAFSA4HYYYYMMDD",
+      "template": true,
+      "line": 489
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAFGA5MYYYYMMDD",
+      "template": true,
+      "line": 505
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAFGA4HYYYYMMDD",
+      "template": true,
+      "line": 521
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAFUA3MYYYYMMDD",
+      "template": true,
+      "line": 537
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAFUA4HYYYYMMDD",
+      "template": true,
+      "line": 555
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAFUS3MYYYYMMDD",
+      "template": true,
+      "line": 573
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAFUS4HYYYYMMDD",
+      "template": true,
+      "line": 591
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAAUU1HYYYYMMDD",
+      "template": true,
+      "line": 609
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAAUU4HYYYYMMDD",
+      "template": true,
+      "line": 626
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAAGU1HYYYYMMDD",
+      "template": true,
+      "line": 643
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAAGU4HYYYYMMDD",
+      "template": true,
+      "line": 658
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAAUV5MYYYYMMDD",
+      "template": true,
+      "line": 673
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidAAUV4HYYYYMMDD",
+      "template": true,
+      "line": 692
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidDIHD1HYYYYMMDD",
+      "template": true,
+      "line": 711
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidDISD5MYYYYMMDD",
+      "template": true,
+      "line": 728
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidDISD1HYYYYMMDD",
+      "template": true,
+      "line": 743
+    },
+    {
+      "database": "FW_LOG_fwlog",
+      "table": "MidADIX1DYYYYMMDD",
+      "template": true,
+      "line": 758
+    }
+  ],
+  "sqlite": [
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/CloudThreatIntelligenceGlobal",
+      "name": "CloudThreatIntelligenceGlobal",
+      "type": "table",
+      "ddl": "CREATE TABLE \"CloudThreatIntelligenceGlobal\"(\n        evilAddr varchar(128) not null,\n        addrType TINYINT(4) not null, -- 恶意地址type，1: ip , 2: 域名\n        -- 恶意类型, 取值范围： 635267670 3551435525 107615304 1384833729 1350096145 0\n        evilTypeCRC int unsigned not null, \n        -- 取值: mining hacker_tool botnet trojans evil_url other\n        category varchar(32) not null,\n        tag int(32) not null, -- 取值范围: [1,2]\n        firstReleaseTime int(32) not null, -- 首发时间，时间戳，取值为0或者1时特殊处理\n        globalFreshTime int(32) not null,-- 全网更新，取值为0或者1时特殊处理\n        threatLevel int(32) not null, -- 威胁等级 取值范围: 0无，1低，2中，3高，4严重\n        recordTime datetime not null, -- 记录时间\n        primary key(evilAddr)\n    )"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/CloudThreatLost",
+      "name": "CloudThreatLost",
+      "type": "table",
+      "ddl": "CREATE TABLE \"CloudThreatLost\"(\n        lostIp varchar(128) not null,\n        recordTime datetime not null,\n        ipType int(32) not null,\n        primary key(lostIp)\n    )"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/EDR_Isolate_Data",
+      "name": "EDR_Isolate_Data",
+      "type": "table",
+      "ddl": "CREATE TABLE EDR_Isolate_Data(\n\t\tagent_id varchar(64) not null,\n\t\tip_list varchar(256) not null,\n\t\tisolate_agent_status TINYINT(4),\n\t\tPRIMARY KEY (agent_id)\n\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/EDR_Process_Evident",
+      "name": "EDR_Process_Evident",
+      "type": "table",
+      "ddl": "CREATE TABLE \"EDR_Process_Evident\"(\n\t\tsip varchar(128) not null,\n\t\tevident_value_md5 varchar(32) not null,\n\t\tevident_type tinyint(4) not null,\n\t\tevident_value varchar(2048) not null,\n\t\tdetect_time datetime,\n\t\tsource_table varchar(128),\n\t\tresp_code int(10) not null,\n\t\tresp_data mediumtext,\n\t\tlatest_req_time datetime,\n\t\tfamily varchar(256),\n\t\tlibsrc varchar(32),\n\t\trisk_type varchar(32),\n\t\tdepict varchar(2048),\n\t\tlevel tinyint(4),\n\t\ttask_id varchar(128),\n\t\tevident_time int unsigned default 0,\n\t\tprimary key(sip, evident_value_md5)\n\t\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/HackerInfo",
+      "name": "HackerInfo",
+      "type": "table",
+      "ddl": "CREATE TABLE `HackerInfo` (\n\t\t`src_ip` varchar(128) NOT NULL,\n\t\t`proxy_ip` varchar(128),\n\t\t`real_ip` varchar(128),\n\t\t`location` varchar(128),\n\t\t`manufacturer` varchar(128),\n\t\t`os` varchar(64),\n\t\t`mac` varchar(24),\n\t\t`fingerprint` varchar(128),\n\t\t`browser` varchar(256),\n\t\t`society` varchar(2048),\n\t\t`screen` varchar(64),\n\t\t`level` smallint(2) not null,\n\t\t`behavior_label` varchar(1024),\n\t\t`record_time` datetime not null,\n\t\tPRIMARY KEY (`src_ip`)\n\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/LanIpInfo",
+      "name": "LanIpInfo",
+      "type": "table",
+      "ddl": "CREATE TABLE `LanIpInfo` (\n\t\t`startIp` varchar(32) NOT NULL,\n\t\t`endIp` varchar(32) NOT NULL,\n\t\t`iptype` tinyint(3)  NOT NULL DEFAULT '0',\n\t\t`svrtype` int(10)  NOT NULL DEFAULT '0',\n\t\t`port` smallint(5)  NOT NULL DEFAULT '0',\n\t\t`record_time`  NOT NULL,\n\t\t`payload`  NOT NULL DEFAULT \"\",\n\t\tPRIMARY KEY (`startIp`,`endIp`,`port`)\n\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/LogEdrOperation",
+      "name": "LogEdrOperation",
+      "type": "table",
+      "ddl": "CREATE TABLE \"LogEdrOperation\"(\n\t\trecord_time varchar(128) NOT NULL,\n\t\tagent_id varchar(128) NOT NULL,\n\t\tdev_name varchar(128) NOT NULL,\n\t\tdev_ip varchar(128) NOT NULL,\n\t\tprocess_opr tinyint unsigned NOT NULL,\n\t\tprocess_state tinyint unsigned NOT NULL,\n\t\tprocess_time int unsigned default 0,\n\t\tprocess_desc varchar(128) NOT NULL,\n\t\tprocess_file varchar(128) NOT NULL,\n\t\tprocess_fileMD5 varchar(128) NOT NULL,\n\t\tprocess_dns varchar(2048) NOT NULL,\n\t\tprocess_source tinyint unsigned NOT NULL,\n\t\tprocess_manager varchar(128) NOT NULL,\n\t\tprocess_class int unsigned NOT NULL,\n\t\tprocess_fileId varchar(128) NOT NULL\n\t\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/LogSecurityEvent",
+      "name": "LogSecurityEvent",
+      "type": "table",
+      "ddl": "CREATE TABLE LogSecurityEvent(\n\t\t`source_ip` VARCHAR(32) NOT NULL, \n\t\t`receive_data` text NOT NULL,\n\t\t`type` VARCHAR(100) NOT NULL,\n\t\t`type_name` VARCHAR(100) NOT NULL,\n\t\t`key_word` VARCHAR(200), \n\t\t`describer` text,  \n\t\t`receive_date` int(10) NOT NULL,\n\t\t`receive_day` int(10) NOT NULL,\n\t\t`record_time` time NOT NULL,\n\t\tPRIMARY KEY (`source_ip`, `type`, `receive_day`)\n\t\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/MaliciousAddressTable",
+      "name": "MaliciousAddressTable",
+      "type": "table",
+      "ddl": "CREATE TABLE MaliciousAddressTable (\n\t\tdevIp varchar(64) not null,\n\t\tagentId varchar(64) not null,\n\t\tevilAddr varchar(128) not null,\n\t\tsrcPort int unsigned default 0,\n\t\tprotocol tinyint unsigned default 0,\n\t\taddrType varchar(32) not null,\n\t\taddrFamily varchar(32) not null,\n\t\tsid int unsigned default 0,\n\t\tevilType tinyint unsigned not null,\n\t\tevilStatus tinyint unsigned default 1,\n\t\trootOutStatus tinyint unsigned default 1,\n\t\tevilGeneTime int unsigned not null,\n\t\tevilBlockTime int unsigned default 0,\n\t\tblockFinishTime int unsigned default 0,\n\t\ttaskId varchar(128) not null,\n\t\tblockDetail mediumtext,\n\t\tblockFreq int unsigned default 0,\n\t\tblockRecurFreq int unsigned default 0,\n\t\trootOutTime int unsigned default 0,\n\t\trootOutFinishTime int unsigned default 0,\n\t\trootOutTaskId varchar(128) not null,\n\t\trootOutDetail mediumtext,\n\t\trootOutFreq int unsigned default 0,\n\t\trootOutRecurFreq int unsigned default 0,\n\t\tPRIMARY KEY (devIp, agentId, evilAddr)\n\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/Sensitive_Data_System",
+      "name": "Sensitive_Data_System",
+      "type": "table",
+      "ddl": "CREATE TABLE \"Sensitive_Data_System\"(\n\t\tsrc_ip   binary(16) not null, \n\t\tsrc_port smallint(2) not null, \n\t\tdst_ip   binary(16) not null,\n\t\tdst_port smallint(2) not null,\n\t\turl_crc  int(10) not null,\n\t\thost_crc int(10) not null,\n\t\thost     varchar(128) not null,\n\t\ttype     tinyint(1),\n\t\tstatus   tinyint(1),\n\t\tpage_data_cnt smallint(2),\n\t\tkeyword_cnt smallint(2),\n\t\tpage_title varchar(128) not null,\n\t\trecord_time datetime not null,\n\t\tresult mediumtext,\n\t\tprimary key(url_crc,dst_ip,dst_port)\n\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/rule_update_ability",
+      "name": "rule_ability",
+      "type": "table",
+      "ddl": "CREATE TABLE \"rule_ability\" (\n\t\t`ability_type` int(11) NOT NULL,\n\t\t`ability_name` varchar(128) NOT NULL,\n\t\t`stage` tinyint(4) NOT NULL,\n\t\tPRIMARY KEY (`ability_type`)\n\t\t)"
+    },
+    {
+      "file": "sfdata/log/datacenter/log_data/tiny_table/sqlite/rule_update_ability",
+      "name": "rule_update",
+      "type": "table",
+      "ddl": "CREATE TABLE \"rule_update\" (\n\t\tability_type int(11) NOT NULL,\n\t\tcategory varchar DEFAULT NULL,\n\t\tnum int NOT NULL,\n\t\tevent_desc text,\n\t\tupdate_time datetime DEFAULT NULL,\n\t\tsource tinyint NOT NULL DEFAULT '1'\n\t\t-- KEY ability_type_time (ability_type,update_time)\n\t\t)"
+    }
+  ],
+  "network_objects": {
+    "source": "sfos/system/schema/config/networkplatform/config.netobj.schema",
+    "collection": "net.netobjs",
+    "unique_key": "uuid",
+    "unique_indexes": [
+      "name",
+      "uuid"
+    ],
+    "auto_id": "id",
+    "fields": [
+      {
+        "name": "uuid",
+        "type": "regexpUuid",
+        "line": 13
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "line": 17
+      },
+      {
+        "name": "id",
+        "type": "uint16",
+        "line": 27
+      },
+      {
+        "name": "__creator",
+        "type": "regexpCreator",
+        "line": 33
+      },
+      {
+        "name": "businessType",
+        "type": "string",
+        "line": 38
+      },
+      {
+        "name": "description",
+        "type": "regexpDescription",
+        "line": 52
+      },
+      {
+        "name": "addressType",
+        "type": "string",
+        "line": 58
+      },
+      {
+        "name": "domains",
+        "type": "array",
+        "line": 68
+      },
+      {
+        "name": "domainsDetectMode",
+        "type": "string",
+        "line": 76
+      },
+      {
+        "name": "ipRanges",
+        "type": "array",
+        "line": 85
+      },
+      {
+        "name": "__ipRanges",
+        "type": "array",
+        "line": 95
+      },
+      {
+        "name": "__refIpGroup",
+        "type": "array",
+        "line": 104
+      },
+      {
+        "name": "important",
+        "type": "string",
+        "line": 121
+      },
+      {
+        "name": "refIpGroup",
+        "type": "array",
+        "line": 131
+      },
+      {
+        "name": "dataStatus",
+        "type": "string",
+        "line": 154
+      },
+      {
+        "name": "hasref",
+        "type": "bool",
+        "line": 167
+      },
+      {
+        "name": "isdefault",
+        "type": "bool",
+        "line": 173
+      },
+      {
+        "name": "showname",
+        "type": "string",
+        "line": 179
+      },
+      {
+        "name": "pageNum",
+        "type": "int32",
+        "line": 185
+      }
+    ]
+  }
+}

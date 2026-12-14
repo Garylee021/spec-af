@@ -1,0 +1,180 @@
+{
+  "object": "MirrorSpecAddrD07872",
+  "plan": "MirrorSpecFutureD07872",
+  "policies": [
+    "MirrorSpecStateD07872A",
+    "MirrorSpecStateD07872B"
+  ],
+  "test_window": {
+    "startDateTime": "2026-12-27 09:00:00",
+    "endDateTime": "2026-12-27 10:00:00"
+  },
+  "checks": {
+    "create-A": {
+      "enabled": false,
+      "description": "MirrorSpec temporary state acceptance",
+      "schedule": "MirrorSpecFutureD07872",
+      "source_object": "MirrorSpecAddrD07872",
+      "destination_object": "MirrorSpecAddrD07872",
+      "refresh_ui_visible": true
+    },
+    "create-B": {
+      "enabled": false,
+      "description": "MirrorSpec temporary state acceptance",
+      "schedule": "MirrorSpecFutureD07872",
+      "source_object": "MirrorSpecAddrD07872",
+      "destination_object": "MirrorSpecAddrD07872",
+      "refresh_ui_visible": true
+    },
+    "move-cancel": {
+      "order_before": [
+        "MirrorSpecStateD07872B",
+        "MirrorSpecStateD07872A"
+      ],
+      "order_unchanged_after_cancel": true,
+      "no_write_sent": true
+    },
+    "move-confirm": {
+      "order_before": [
+        "MirrorSpecStateD07872B",
+        "MirrorSpecStateD07872A"
+      ],
+      "order_after": [
+        "MirrorSpecStateD07872A",
+        "MirrorSpecStateD07872B"
+      ],
+      "disabled_during_move": true,
+      "ui_and_api_agree": true
+    }
+  },
+  "writes": [
+    {
+      "method": "POST",
+      "kind": "object",
+      "name": "MirrorSpecAddrD07872"
+    },
+    {
+      "method": "POST",
+      "kind": "policy",
+      "name": "MirrorSpecStateD07872A",
+      "enabled": false
+    },
+    {
+      "method": "POST",
+      "kind": "policy",
+      "name": "MirrorSpecStateD07872B",
+      "enabled": false
+    },
+    {
+      "method": "PATCH",
+      "kind": "policy-move",
+      "source": "MirrorSpecStateD07872B",
+      "target": "MirrorSpecStateD07872A"
+    },
+    {
+      "method": "DELETE",
+      "kind": "policy",
+      "name": "MirrorSpecStateD07872B"
+    },
+    {
+      "method": "DELETE",
+      "kind": "policy",
+      "name": "MirrorSpecStateD07872A"
+    },
+    {
+      "method": "DELETE",
+      "kind": "object",
+      "name": "MirrorSpecAddrD07872"
+    }
+  ],
+  "cleanup": {
+    "MirrorSpecStateD07872B_absent": true,
+    "MirrorSpecStateD07872A_absent": true,
+    "schedule_absent": true,
+    "object_absent": true,
+    "existing_order_state_and_references_equal": true
+  },
+  "blocked_write_shapes": [],
+  "existing_policies_before": {
+    "count": 2,
+    "ordered_digest": "97e56c7e1709e3795546470b5fc7603fe976cbc838533a2aba537e86cc3ca195"
+  },
+  "object_submission": {
+    "uri": "api/v1/namespaces/public/ipgroups",
+    "method": "POST",
+    "payload": {
+      "important": "COMMON",
+      "ipRanges": [
+        {
+          "start": "192.0.2.174"
+        }
+      ],
+      "businessType": "IP",
+      "name": "MirrorSpecAddrD07872",
+      "description": "MirrorSpec temporary state acceptance",
+      "busImp": "COMMON",
+      "userImp": "COMMON",
+      "addressType": "IPV4"
+    }
+  },
+  "policy_submission": {
+    "name": "MirrorSpecStateD07872B",
+    "schedule": "MirrorSpecFutureD07872",
+    "enabled": false,
+    "query": {
+      "_where": [
+        "before"
+      ],
+      "_key": [
+        "position"
+      ],
+      "_dest": [
+        "0"
+      ]
+    }
+  },
+  "move_ui": {
+    "move_dialog": " \n移动到指定位置\n移动策略到其它策略组后，会改变策略的优先级。请确认后再移动。\n策略组：\n移动到策略位置：\n\t\n\n\n确定\n\n\t\n\n\n取消\n\n\t\n ",
+    "fields": [
+      [
+        "INPUT",
+        "text",
+        "sfext3-comp-1085",
+        "请选择",
+        null
+      ],
+      [
+        "INPUT",
+        "text",
+        "sfext3-comp-1086",
+        "模糊搜索策略名称",
+        null
+      ],
+      [
+        "INPUT",
+        "text",
+        "dir",
+        "",
+        null
+      ],
+      [
+        "BUTTON",
+        "button",
+        "",
+        null,
+        "确定"
+      ],
+      [
+        "BUTTON",
+        "button",
+        "",
+        null,
+        "取消"
+      ]
+    ]
+  },
+  "existing_policies_after": {
+    "count": 2,
+    "ordered_digest": "97e56c7e1709e3795546470b5fc7603fe976cbc838533a2aba537e86cc3ca195"
+  }
+}

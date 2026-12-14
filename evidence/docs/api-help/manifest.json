@@ -1,0 +1,27 @@
+{
+  "source": "https://10.10.5.241/adocs.php?index=0&dataID=api-menu-item50",
+  "observed": "2026-12-13T04:07:31.163647+00:00",
+  "version": "8.0.95",
+  "files": [
+    {
+      "file": "catalog.json",
+      "bytes": 171340,
+      "sha256": "de94fd5942bf64265840bb82092f41eb5389ef2ff444ce013cb4b199a1bf37e8"
+    },
+    {
+      "file": "selected-entry.json",
+      "bytes": 974,
+      "sha256": "7568677727d49b65848810671fc18d4d8910edb8639b691efbe8b584f0d90090"
+    }
+  ],
+  "scope": "catalog_and_one_rendered_entry",
+  "toc_nodes": 1523,
+  "leaf_nodes": 1286,
+  "document_version": "1.0",
+  "observed_entry": {
+    "position": "1.1",
+    "title": "前言",
+    "chapter": "使用说明"
+  },
+  "note": "链接参数与目录编号未建立对应关系。按响应中的章节位置与标题归档，未执行接口示例。"
+}

@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "mode": "framework",
+  "web_configs": [],
+  "route_count": 34,
+  "routes": [
+    {
+      "route": "/health_check.php",
+      "handler": "health_check.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/web_mgr_install.php",
+      "handler": "web_mgr_install.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/framework.php",
+      "handler": "framework.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/checklogin.php",
+      "handler": "checklogin.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/login.php",
+      "handler": "login.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/captcha.php",
+      "handler": "captcha.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/hdocs.php",
+      "handler": "hdocs.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/cdocs.php",
+      "handler": "cdocs.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/adocs.php",
+      "handler": "adocs.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/utils.php",
+      "handler": "utils.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/sangfor_manager.php",
+      "handler": "sangfor_manager.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/fast_deploy.php",
+      "handler": "fast_deploy.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/tamper.php",
+      "handler": "tamper.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/RiskPDFBase.php",
+      "handler": "php/RiskPDFBase.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/RiskPDFReportMaker.php",
+      "handler": "php/RiskPDFReportMaker.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/loadupgradelog.php",
+      "handler": "php/loadupgradelog.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/catjs.php",
+      "handler": "php/catjs.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/edrdownload.php",
+      "handler": "php/edrdownload.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/depends.php",
+      "handler": "php/depends.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/loadpacket.php",
+      "handler": "php/loadpacket.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/phpsession.php",
+      "handler": "php/phpsession.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/sinforsession.php",
+      "handler": "php/sinforsession.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/js.php",
+      "handler": "php/js.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/dchrisk_report.php",
+      "handler": "php/dchrisk_report.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/report.php",
+      "handler": "php/report.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/css.php",
+      "handler": "php/css.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/app_flow.php",
+      "handler": "php/app_flow.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/loadfile.php",
+      "handler": "php/loadfile.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/lang/chs.utf8.lang.webui.php",
+      "handler": "php/lang/chs.utf8.lang.webui.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/lang/eng.utf8.lang.webui.php",
+      "handler": "php/lang/eng.utf8.lang.webui.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/php/utm_report/report.php",
+      "handler": "php/utm_report/report.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/mgr/platform.php",
+      "handler": "mgr/platform.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/mapattack/index.php",
+      "handler": "mapattack/index.php",
+      "source": "php_file"
+    },
+    {
+      "route": "/ui/_login.html.php",
+      "handler": "ui/_login.html.php",
+      "source": "php_file"
+    }
+  ]
+}

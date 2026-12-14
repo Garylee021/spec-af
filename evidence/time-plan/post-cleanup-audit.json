@@ -1,0 +1,14 @@
+{
+  "status": "observed",
+  "tabs": [
+    {
+      "total": 0,
+      "mirror_names": []
+    },
+    {
+      "total": 2,
+      "mirror_names": []
+    }
+  ],
+  "no_temporary_residue": true
+}

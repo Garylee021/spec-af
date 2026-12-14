@@ -1,0 +1,1978 @@
+[
+  {
+    "name": "home",
+    "path": [
+      "首页"
+    ],
+    "line": 7,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "安全运营中心"
+    ],
+    "line": 16,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "物联网安全",
+      "资产列表"
+    ],
+    "line": 37,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "物联网安全",
+      "资产发现设置"
+    ],
+    "line": 47,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "物联网安全",
+      "入网管控设置"
+    ],
+    "line": 58,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "物联网安全",
+      "行业配置指引"
+    ],
+    "line": 68,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "业务安全"
+    ],
+    "line": 80,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "用户安全"
+    ],
+    "line": 92,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "专项防护",
+      "业务资产管理"
+    ],
+    "line": 113,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "专项防护",
+      "勒索专项防护"
+    ],
+    "line": 124,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "专项防护",
+      "云蜜罐诱捕总览"
+    ],
+    "line": 135,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "专项防护",
+      "云端黑客IP防护"
+    ],
+    "line": 146,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "专项防护",
+      "账号安全专项防护"
+    ],
+    "line": 157,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "专项防护",
+      "终端应用管控"
+    ],
+    "line": 168,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "热点事件预警"
+    ],
+    "line": 181,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "黑白名单",
+      "黑名单",
+      "永久封锁名单"
+    ],
+    "line": 210,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "黑白名单",
+      "黑名单",
+      "临时封锁名单"
+    ],
+    "line": 221,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "黑白名单",
+      "白名单"
+    ],
+    "line": 234,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "联动方案总览"
+    ],
+    "line": 256,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网云联动",
+      "网云接入设置"
+    ],
+    "line": 275,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网云联动",
+      "云安全访问服务"
+    ],
+    "line": 286,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网云联动",
+      "云鉴检测与防护"
+    ],
+    "line": 297,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网云联动",
+      "云威胁情报网关防护"
+    ],
+    "line": 308,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网端联动",
+      "网端接入设置"
+    ],
+    "line": 328,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网端联动",
+      "终端策略配置"
+    ],
+    "line": 339,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网端联动",
+      "终端管理"
+    ],
+    "line": 350,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网端联动",
+      "联动日志"
+    ],
+    "line": 361,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "网端联动",
+      "升级管理"
+    ],
+    "line": 372,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "蜜罐联动防护",
+      "蜜罐接入设置"
+    ],
+    "line": 393,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "蜜罐联动防护",
+      "蜜罐联动诱捕黑客IP"
+    ],
+    "line": 404,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "高级威胁检测与防护(XDR)"
+    ],
+    "line": 417,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "智能运营"
+    ],
+    "line": 427,
+    "observed_id": null
+  },
+  {
+    "name": "realstatus",
+    "path": [
+      "安全运营",
+      "下一代安全体系",
+      "安全防护能力"
+    ],
+    "line": 437,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "日志",
+      "安全日志"
+    ],
+    "line": 25,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "日志",
+      "行为日志"
+    ],
+    "line": 37,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "日志",
+      "系统日志"
+    ],
+    "line": 49,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "Top N"
+    ],
+    "line": 63,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "会话",
+      "会话列表"
+    ],
+    "line": 83,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "会话",
+      "流量排行"
+    ],
+    "line": 94,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "会话",
+      "异常流量"
+    ],
+    "line": 105,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "会话",
+      "会话排行"
+    ],
+    "line": 116,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "会话",
+      "流量管理状态"
+    ],
+    "line": 127,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "统计",
+      "应用统计"
+    ],
+    "line": 149,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "统计",
+      "流量统计"
+    ],
+    "line": 161,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "报表",
+      "安全风险报表"
+    ],
+    "line": 184,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "报表",
+      "报表订阅"
+    ],
+    "line": 195,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "诊断",
+      "报文示踪"
+    ],
+    "line": 217,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "设置",
+      "日志设置"
+    ],
+    "line": 239,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "设置",
+      "Top N设置"
+    ],
+    "line": 250,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "设置",
+      "告警设置"
+    ],
+    "line": 260,
+    "observed_id": null
+  },
+  {
+    "name": "monitor",
+    "path": [
+      "监控",
+      "设置",
+      "日志库"
+    ],
+    "line": 271,
+    "observed_id": null
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "访问控制",
+      "应用控制策略"
+    ],
+    "line": 25,
+    "observed_id": "FEAT-NAV-POLICY-002"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "访问控制",
+      "地域访问控制"
+    ],
+    "line": 36,
+    "observed_id": "FEAT-NAV-POLICY-003"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "访问控制",
+      "本机访问控制"
+    ],
+    "line": 47,
+    "observed_id": "FEAT-NAV-POLICY-004"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "访问控制",
+      "连接数控制"
+    ],
+    "line": 58,
+    "observed_id": "FEAT-NAV-POLICY-005"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "访问控制",
+      "网页关键字检测"
+    ],
+    "line": 69,
+    "observed_id": null
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "访问控制",
+      "协议命令控制"
+    ],
+    "line": 80,
+    "observed_id": null
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "地址转换"
+    ],
+    "line": 93,
+    "observed_id": "FEAT-NAV-POLICY-006"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "安全策略",
+      "安全防护策略"
+    ],
+    "line": 114,
+    "observed_id": "FEAT-NAV-POLICY-008"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "安全策略",
+      "云蜜罐诱捕策略"
+    ],
+    "line": 125,
+    "observed_id": null
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "安全策略",
+      "DoS/DDoS防护"
+    ],
+    "line": 137,
+    "observed_id": "FEAT-NAV-POLICY-009"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "安全策略",
+      "违规外联检测策略"
+    ],
+    "line": 148,
+    "observed_id": null
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "安全策略",
+      "仿冒接入检测策略"
+    ],
+    "line": 158,
+    "observed_id": null
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "解密"
+    ],
+    "line": 170,
+    "observed_id": "FEAT-NAV-POLICY-010"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "流控",
+      "物理通道配置"
+    ],
+    "line": 191,
+    "observed_id": "FEAT-NAV-POLICY-012"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "流控",
+      "VPN通道配置"
+    ],
+    "line": 202,
+    "observed_id": null
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "流控",
+      "虚拟线路配置"
+    ],
+    "line": 213,
+    "observed_id": "FEAT-NAV-POLICY-013"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "认证",
+      "用户认证状态"
+    ],
+    "line": 235,
+    "observed_id": null
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "认证",
+      "用户管理",
+      "组/用户"
+    ],
+    "line": 254,
+    "observed_id": "FEAT-NAV-POLICY-016"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "认证",
+      "用户管理",
+      "用户导入"
+    ],
+    "line": 265,
+    "observed_id": "FEAT-NAV-POLICY-017"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "认证",
+      "用户管理",
+      "LDAP自动同步"
+    ],
+    "line": 276,
+    "observed_id": "FEAT-NAV-POLICY-018"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "认证",
+      "用户认证",
+      "认证策略"
+    ],
+    "line": 297,
+    "observed_id": "FEAT-NAV-POLICY-020"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "认证",
+      "用户认证",
+      "认证选项"
+    ],
+    "line": 308,
+    "observed_id": "FEAT-NAV-POLICY-021"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "认证",
+      "用户认证",
+      "外部认证服务器"
+    ],
+    "line": 319,
+    "observed_id": "FEAT-NAV-POLICY-022"
+  },
+  {
+    "name": "policy",
+    "path": [
+      "策略",
+      "页面定制"
+    ],
+    "line": 334,
+    "observed_id": "FEAT-NAV-POLICY-023"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "网络对象"
+    ],
+    "line": 16,
+    "observed_id": "FEAT-NAV-OBJECT-001"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "链路检测"
+    ],
+    "line": 28,
+    "observed_id": "FEAT-NAV-OBJECT-002"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "服务"
+    ],
+    "line": 40,
+    "observed_id": "FEAT-NAV-OBJECT-003"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "安全策略模板",
+      "漏洞攻击防护"
+    ],
+    "line": 61,
+    "observed_id": "FEAT-NAV-OBJECT-005"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "安全策略模板",
+      "WEB应用防护"
+    ],
+    "line": 72,
+    "observed_id": "FEAT-NAV-OBJECT-006"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "安全策略模板",
+      "僵尸网络"
+    ],
+    "line": 83,
+    "observed_id": "FEAT-NAV-OBJECT-007"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "安全策略模板",
+      "内容安全"
+    ],
+    "line": 94,
+    "observed_id": "FEAT-NAV-OBJECT-008"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "安全防护规则库",
+      "安全规则库"
+    ],
+    "line": 116,
+    "observed_id": "FEAT-NAV-OBJECT-010"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "安全防护规则库",
+      "自定义规则库"
+    ],
+    "line": 127,
+    "observed_id": "FEAT-NAV-OBJECT-011"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "内容识别库",
+      "应用识别库"
+    ],
+    "line": 149,
+    "observed_id": "FEAT-NAV-OBJECT-013"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "内容识别库",
+      "URL分类库"
+    ],
+    "line": 160,
+    "observed_id": "FEAT-NAV-OBJECT-014"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "内容识别库",
+      "文件类型组"
+    ],
+    "line": 171,
+    "observed_id": "FEAT-NAV-OBJECT-015"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "SLB服务器池"
+    ],
+    "line": 184,
+    "observed_id": null
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "IP地址库"
+    ],
+    "line": 196,
+    "observed_id": "FEAT-NAV-OBJECT-016"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "时间计划"
+    ],
+    "line": 208,
+    "observed_id": "FEAT-NAV-OBJECT-017"
+  },
+  {
+    "name": "object",
+    "path": [
+      "对象",
+      "信任的证书颁发机构"
+    ],
+    "line": 220,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "接口"
+    ],
+    "line": 16,
+    "observed_id": "FEAT-NAV-NETWORK-001"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "区域"
+    ],
+    "line": 28,
+    "observed_id": "FEAT-NAV-NETWORK-002"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "静态路由"
+    ],
+    "line": 49,
+    "observed_id": "FEAT-NAV-NETWORK-004"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "策略路由"
+    ],
+    "line": 60,
+    "observed_id": "FEAT-NAV-NETWORK-005"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "多播路由"
+    ],
+    "line": 71,
+    "observed_id": "FEAT-NAV-NETWORK-006"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "OSPF"
+    ],
+    "line": 82,
+    "observed_id": "FEAT-NAV-NETWORK-007"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "RIP"
+    ],
+    "line": 93,
+    "observed_id": "FEAT-NAV-NETWORK-008"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "BGP"
+    ],
+    "line": 104,
+    "observed_id": "FEAT-NAV-NETWORK-009"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "查看路由"
+    ],
+    "line": 115,
+    "observed_id": "FEAT-NAV-NETWORK-010"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "路由测试"
+    ],
+    "line": 126,
+    "observed_id": "FEAT-NAV-NETWORK-011"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "访问列表"
+    ],
+    "line": 137,
+    "observed_id": "FEAT-NAV-NETWORK-012"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "路由",
+      "路由映射"
+    ],
+    "line": 148,
+    "observed_id": "FEAT-NAV-NETWORK-013"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "虚拟网线"
+    ],
+    "line": 161,
+    "observed_id": "FEAT-NAV-NETWORK-014"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "DNS",
+      "DNS配置"
+    ],
+    "line": 182,
+    "observed_id": "FEAT-NAV-NETWORK-016"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "DNS",
+      "DNS透明代理"
+    ],
+    "line": 193,
+    "observed_id": "FEAT-NAV-NETWORK-017"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "DNS",
+      "DDNS"
+    ],
+    "line": 204,
+    "observed_id": "FEAT-NAV-NETWORK-018"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "DHCP",
+      "DHCP配置"
+    ],
+    "line": 225,
+    "observed_id": "FEAT-NAV-NETWORK-020"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "DHCP",
+      "DHCP状态"
+    ],
+    "line": 236,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "ARP"
+    ],
+    "line": 249,
+    "observed_id": "FEAT-NAV-NETWORK-021"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "高级网络"
+    ],
+    "line": 261,
+    "observed_id": "FEAT-NAV-NETWORK-022"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "在线用户"
+    ],
+    "line": 282,
+    "observed_id": "FEAT-NAV-NETWORK-024"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "部署模式"
+    ],
+    "line": 293,
+    "observed_id": "FEAT-NAV-NETWORK-025"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "用户管理"
+    ],
+    "line": 304,
+    "observed_id": "FEAT-NAV-NETWORK-026"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "资源管理"
+    ],
+    "line": 315,
+    "observed_id": "FEAT-NAV-NETWORK-027"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "角色授权"
+    ],
+    "line": 326,
+    "observed_id": "FEAT-NAV-NETWORK-028"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "接入选项"
+    ],
+    "line": 337,
+    "observed_id": "FEAT-NAV-NETWORK-029"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "虚拟IP池"
+    ],
+    "line": 348,
+    "observed_id": "FEAT-NAV-NETWORK-030"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "登录管理"
+    ],
+    "line": 359,
+    "observed_id": "FEAT-NAV-NETWORK-031"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "认证设置"
+    ],
+    "line": 370,
+    "observed_id": "FEAT-NAV-NETWORK-032"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "设备证书"
+    ],
+    "line": 381,
+    "observed_id": "FEAT-NAV-NETWORK-033"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "资源服务选项"
+    ],
+    "line": 392,
+    "observed_id": "FEAT-NAV-NETWORK-034"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "SSLVPN",
+      "内网域名解析"
+    ],
+    "line": 403,
+    "observed_id": "FEAT-NAV-NETWORK-035"
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "VPN运行状态"
+    ],
+    "line": 425,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "SDWAN配置",
+      "SDWAN选路模板"
+    ],
+    "line": 444,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "SDWAN配置",
+      "SOFAST优化设置"
+    ],
+    "line": 455,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "SDWAN配置",
+      "应用分类"
+    ],
+    "line": 466,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "VPN配置向导"
+    ],
+    "line": 479,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "Sangfor VPN配置",
+      "基本配置"
+    ],
+    "line": 498,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "Sangfor VPN配置",
+      "接入账号管理"
+    ],
+    "line": 509,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "Sangfor VPN配置",
+      "连接管理"
+    ],
+    "line": 520,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "Sangfor VPN配置",
+      "多中心设置"
+    ],
+    "line": 531,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "Sangfor VPN配置",
+      "SD-WAN智能选路"
+    ],
+    "line": 542,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "Sangfor VPN配置",
+      "高级配置"
+    ],
+    "line": 553,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "IPSec VPN配置"
+    ],
+    "line": 566,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "通用配置",
+      "VPN线路配置"
+    ],
+    "line": 585,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "通用配置",
+      "证书请求"
+    ],
+    "line": 596,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "通用配置",
+      "证书管理"
+    ],
+    "line": 607,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "通用配置",
+      "VPN内网服务"
+    ],
+    "line": 618,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "通用配置",
+      "与专线互备路由"
+    ],
+    "line": 629,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "VPN诊断工具",
+      "快速诊断"
+    ],
+    "line": 650,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "VPN诊断工具",
+      "抓包工具"
+    ],
+    "line": 661,
+    "observed_id": null
+  },
+  {
+    "name": "network",
+    "path": [
+      "网络",
+      "Sangfor/IPSecVPN",
+      "VPN日志"
+    ],
+    "line": 674,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "控制台配置"
+    ],
+    "line": 25,
+    "observed_id": "FEAT-NAV-SYSTEM-002"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "网络参数"
+    ],
+    "line": 36,
+    "observed_id": "FEAT-NAV-SYSTEM-003"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "邮件&短信服务器"
+    ],
+    "line": 47,
+    "observed_id": "FEAT-NAV-SYSTEM-004"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "系统时间"
+    ],
+    "line": 58,
+    "observed_id": "FEAT-NAV-SYSTEM-005"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "NTP密钥"
+    ],
+    "line": 69,
+    "observed_id": "FEAT-NAV-SYSTEM-006"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "跨三层MAC识别"
+    ],
+    "line": 80,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "HOSTS"
+    ],
+    "line": 91,
+    "observed_id": "FEAT-NAV-SYSTEM-007"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "授权管理"
+    ],
+    "line": 102,
+    "observed_id": "FEAT-NAV-SYSTEM-008"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "带外管理"
+    ],
+    "line": 113,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "通用设置",
+      "隐私设置"
+    ],
+    "line": 124,
+    "observed_id": "FEAT-NAV-SYSTEM-009"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "安全能力更新"
+    ],
+    "line": 137,
+    "observed_id": "FEAT-NAV-SYSTEM-010"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "排障",
+      "故障排查"
+    ],
+    "line": 158,
+    "observed_id": "FEAT-NAV-SYSTEM-012"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "排障",
+      "分析工具"
+    ],
+    "line": 169,
+    "observed_id": "FEAT-NAV-SYSTEM-013"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "排障",
+      "包回放工具"
+    ],
+    "line": 180,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "排障",
+      "系统故障日志"
+    ],
+    "line": 190,
+    "observed_id": "FEAT-NAV-SYSTEM-014"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "排障",
+      "命令行控制台"
+    ],
+    "line": 201,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "SNMP"
+    ],
+    "line": 214,
+    "observed_id": "FEAT-NAV-SYSTEM-015"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "管理员账号"
+    ],
+    "line": 226,
+    "observed_id": "FEAT-NAV-SYSTEM-016"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "虚拟系统",
+      "虚拟系统管理"
+    ],
+    "line": 247,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "虚拟系统",
+      "资源池"
+    ],
+    "line": 258,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "系统维护",
+      "备份与恢复"
+    ],
+    "line": 280,
+    "observed_id": "FEAT-NAV-SYSTEM-018"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "系统维护",
+      "系统升级"
+    ],
+    "line": 291,
+    "observed_id": "FEAT-NAV-SYSTEM-019"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "系统维护",
+      "升级日志"
+    ],
+    "line": 302,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "系统维护",
+      "重启"
+    ],
+    "line": 313,
+    "observed_id": "FEAT-NAV-SYSTEM-020"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "系统维护",
+      "补丁更新"
+    ],
+    "line": 324,
+    "observed_id": "FEAT-NAV-SYSTEM-021"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "密码卡管理"
+    ],
+    "line": 337,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "高可用性"
+    ],
+    "line": 348,
+    "observed_id": "FEAT-NAV-SYSTEM-022"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "中台对接管理",
+      "集中管理"
+    ],
+    "line": 369,
+    "observed_id": "FEAT-NAV-SYSTEM-024"
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "中台对接管理",
+      "信服管家"
+    ],
+    "line": 380,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "中台对接管理",
+      "合规自检"
+    ],
+    "line": 391,
+    "observed_id": null
+  },
+  {
+    "name": "system",
+    "path": [
+      "系统",
+      "中台对接管理",
+      "联动总线"
+    ],
+    "line": 402,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "接口"
+    ],
+    "line": 18,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "区域"
+    ],
+    "line": 30,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "静态路由"
+    ],
+    "line": 51,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "策略路由"
+    ],
+    "line": 62,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "多播路由"
+    ],
+    "line": 73,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "OSPF"
+    ],
+    "line": 84,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "RIP"
+    ],
+    "line": 95,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "BGP"
+    ],
+    "line": 106,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "查看路由"
+    ],
+    "line": 117,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "路由测试"
+    ],
+    "line": 128,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "访问列表"
+    ],
+    "line": 139,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "网络",
+      "路由",
+      "路由映射"
+    ],
+    "line": 150,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "访问控制",
+      "应用控制策略"
+    ],
+    "line": 174,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "访问控制",
+      "地域访问控制"
+    ],
+    "line": 185,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "访问控制",
+      "本机访问控制"
+    ],
+    "line": 196,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "访问控制",
+      "连接数控制"
+    ],
+    "line": 207,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "访问控制",
+      "网页关键字检测"
+    ],
+    "line": 218,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "访问控制",
+      "协议命令控制"
+    ],
+    "line": 229,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "安全策略",
+      "安全防护策略"
+    ],
+    "line": 251,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "安全策略",
+      "云蜜罐诱捕策略"
+    ],
+    "line": 262,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "安全策略",
+      "DoS/DDoS防护"
+    ],
+    "line": 274,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "黑白名单",
+      "黑名单",
+      "永久封锁名单"
+    ],
+    "line": 304,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "黑白名单",
+      "黑名单",
+      "临时封锁名单"
+    ],
+    "line": 315,
+    "observed_id": null
+  },
+  {
+    "name": "xsec",
+    "path": [
+      "黑白名单",
+      "白名单"
+    ],
+    "line": 328,
+    "observed_id": null
+  }
+]

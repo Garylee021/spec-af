@@ -1,0 +1,418 @@
+{
+  "outputs": {
+    "sfos/config/ngswaf/lualib/ngswaf/constants.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/constants.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/constants.lua"
+      ],
+      "source_sha256": "d25b9cc2fc2115a0e67fbc4ebb65fbac0adef4e72ed80e7a54c5c5e62e175740",
+      "output_sha256": "de4925b842daa50925844a1279c55d77a1bc7799fa013ae0d201aa28d66df9a3",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core.lua"
+      ],
+      "source_sha256": "3385a045c491173709888ce0e85cb40d985044da2cc3fd5019f8f334417a5b76",
+      "output_sha256": "b638f54ac7a11fe6eddd8eb4eb8176c41819020c3f70193d6dd82a178acd4545",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/init.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/init.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/init.lua"
+      ],
+      "source_sha256": "f9bb1a94d59a74cccdbac33ead964d57013dc0a7de5bc03d52a0ac12ba2b58c7",
+      "output_sha256": "93b031d0e1652e1f25a0662a1918c3f5f812075a0243e80f9a8ef41328282250",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/config.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/config.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/config.lua"
+      ],
+      "source_sha256": "23d308481e2f816b39a0ea2786813f53fc9275faea86293d4a67798e41be991f",
+      "output_sha256": "9f2894ebc9c822821c824401d89b12e994a2338e97f2cdfebf81108bd07b1e12",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/version.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/version.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/version.lua"
+      ],
+      "source_sha256": "b16f670a443e32ca12cdf3b3ade8bdb7904624a280d966e5c300ad0952e33d4d",
+      "output_sha256": "192853b16cfbfd2c61fd406b2bd11d0eba5df87fd5f974d57542ae00d650e1ac",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugin.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugin.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugin.lua"
+      ],
+      "source_sha256": "132152703fad9428b37008df40793c52188d81fd9fd3e930e9512f3303822b8d",
+      "output_sha256": "f25f8ee7e1d58c1500e4897232042317fe64cd140f3eb42f40400d2d83c432aa",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/response.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/response.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/response.lua"
+      ],
+      "source_sha256": "1830a92740c3495edc10dcc2d4ca21c4e0abf9eb62569d4c459e68467b0eb1c9",
+      "output_sha256": "33331a48c1e9ff2efd8ddf5cc8e0d764657795c09414857e58a53338237023aa",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/process.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/process.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/process.lua"
+      ],
+      "source_sha256": "32b90dfa5fa63c8c8738fa758c4c750764de2abea1a8370a2b3fdfb6df1b1355",
+      "output_sha256": "2dca3026afdab36f96ad94b76e59fa48b5b98fcef7478f7de38bed202acfdc78",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/request.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/request.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/request.lua"
+      ],
+      "source_sha256": "49bef06858d271e4aed6c9fe5302ab366255f8d353b7cef880320ae1f65ba888",
+      "output_sha256": "3dbe0d59e1fff6db36226709885ffdeaf140c6494fd51125089963b1a8e99188",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/lrucache.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/lrucache.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/lrucache.lua"
+      ],
+      "source_sha256": "d2dd994f6c97e15dde36e272c4bcbfbc4cbc72138b6118c37874082f158c42b5",
+      "output_sha256": "a4aa8db46ace8984d447fa5e6504f7c2b974a4bceae15d937b9d2bd0269b66ac",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/table.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/table.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/table.lua"
+      ],
+      "source_sha256": "2dbbce1131842f6dbd557358c048481f57b5db578be4a419b3a3e531de607362",
+      "output_sha256": "ac24936e954458acc715d03219d171b8017a70f9548a84630b8f5fde4038b303",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/utils.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/utils.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/utils.lua"
+      ],
+      "source_sha256": "27c1b76943d95564036f35e480fcce3f6021708969c1a7003b8ea3b45cecea16",
+      "output_sha256": "d1151f2b0d95c9f85fea6dd8cc8bc280288e36343b1fa59c8e0700eaf8a84e3e",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/string.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/string.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/string.lua"
+      ],
+      "source_sha256": "356e87818b2169714d07f5808df7174211221a73d6c9ae3b862c2b2758f51388",
+      "output_sha256": "12fff5dc1f406125dfe883bf43a8ee22b3dd0ac7c6c5a21e5ab717b73070980e",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/kv.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/kv.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/kv.lua"
+      ],
+      "source_sha256": "0a82699e2fb45f50018389922db93b2308505ab152f6a5561daae1c14f965b15",
+      "output_sha256": "112695aee9635ebc6b0d119c062dd74165e5d73ba4e56bf4b9f65979812e1154",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/log.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/log.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/log.lua"
+      ],
+      "source_sha256": "494bf2c538e5ad4947be9d0aaca6b5ddb682086295f69ed2b2b441259cfef44b",
+      "output_sha256": "b29cad0cb0b43f5405812be7e34eeeea24d8518a57ccde7d618a83075659042c",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/ctx.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/ctx.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/ctx.lua"
+      ],
+      "source_sha256": "8a73a52f24d0b6ad00e89d2d2579e01c9a7d926e5dd961f519e21da104839593",
+      "output_sha256": "53fe882bb1d823f9385308526f8ed913047defec61639753876d023decd2b2e0",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/io.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/io.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/io.lua"
+      ],
+      "source_sha256": "add3ba530a5cc567261fb08b0b33a6a3e5225b805aedd6ec4dd9e859b8cadb5d",
+      "output_sha256": "4149ad5fcd3c89e035c9f99998b4aac4213f6857827fe336aa6b2695cad3f307",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/json.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/json.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/json.lua"
+      ],
+      "source_sha256": "e175de8668175313df9becf14f76b22890c5252ec8f8a663d75f5fa7484dfc34",
+      "output_sha256": "12c8bff091cca596af5e084774ab32e32d4f1c48466e45ced17e516c6be6c3f7",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/core/schema.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/core/schema.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/core/schema.lua"
+      ],
+      "source_sha256": "6f9c0ade8bb2c34d6fd0adbc70b648291b57c3520bfde37a0b3850b237220c23",
+      "output_sha256": "16cbb084d00651e6b709831aabe9554267b5f69217a236ce4e719f76931202f1",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/constants.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/constants.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/constants.lua"
+      ],
+      "source_sha256": "fed92a5d29a71f04ab9c74693c4337a02df13618b0c5ac9903b594ea937da316",
+      "output_sha256": "858bb17619f818985977f5d69d4e1385016cbaa5b27e9d6e68fce6d45330348d",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/util.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/util.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/util.lua"
+      ],
+      "source_sha256": "1a4cf130808d7a660828776cb9d83eb7eab650bfd8e55afd0225e5bd28bfc2b7",
+      "output_sha256": "1466199e05968daa1d673ec2eff58864577e93a4c7133e4f872e9a997309b1aa",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/tableprint.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/tableprint.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/tableprint.lua"
+      ],
+      "source_sha256": "f8d603593656aade11930eb6c936c87f7a8b3f222f1841ad97ff1f29ccf0f6f8",
+      "output_sha256": "390df308594e6590d5cb443a25064252c4ccc1963538298be9d419c370eb93c0",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/custom/block_checker.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/custom/block_checker.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/custom/block_checker.lua"
+      ],
+      "source_sha256": "536dd079fc5bac1d1875b843068beb779645c57d44028e9c9d6a7087bf403f63",
+      "output_sha256": "17d533021199d312901932c61404145ea2c493544becf0bd97593e84ebc15a3b",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/custom/sso.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/custom/sso.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/custom/sso.lua"
+      ],
+      "source_sha256": "36d09caeead242aa8664e1f3a6911df14e12bfb62df352d6f6a10027bc5db96e",
+      "output_sha256": "abbc3b127ed9bcba947d18deb04b4b72ab16337851c13556a00dc0a5f3ff31dd",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/custom/auth.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/custom/auth.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/custom/auth.lua"
+      ],
+      "source_sha256": "a94e9111fe07f09821c31fb758bfb6695efab93cb14c2456442420e70a9072d6",
+      "output_sha256": "43c6beb077ae37adabf0402d589e2b4ebc9decdc718df7f3c7e3618086976afc",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/specify.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/specify.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/specify.lua"
+      ],
+      "source_sha256": "086c2862497f7630aadd249fc73795fb80d460f4b331478f351ba67210aba3a5",
+      "output_sha256": "3a3bb58be64ab6e1ea09b6fb0f1945eea6422b2567e70d44acb93b9c17ef4d3a",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/cache_body_check.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/cache_body_check.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/cache_body_check.lua"
+      ],
+      "source_sha256": "a8a5210466cae2ea0a248d65ceff32fb9b563d61e047ab8d77a87369ce95d788",
+      "output_sha256": "a7226ff1073f5f9f7ac2b0f26dd410c3499dd0948a99fa6f06edcce758461cf5",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/api_conf.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/api_conf.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/api_conf.lua"
+      ],
+      "source_sha256": "b7e3f11a84be7a8bc4ced496ec8d60f66d5cf1057f8b231e2b5fe72278df11bf",
+      "output_sha256": "012a3c4a6fefe3d031760b701707812833c21f299bcaa81968cfc9731615b03c",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/snort_plugin.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/snort_plugin.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/snort_plugin.lua"
+      ],
+      "source_sha256": "9558aed3cdcb136eb83fb0625d11e062958d2dfbc3a947bd8d38000607f8f8c1",
+      "output_sha256": "e99f2db6b9859304319b10f492a6011a50c011ae34389af74789afdf77f3c6b2",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/syslog.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/syslog.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/syslog.lua"
+      ],
+      "source_sha256": "34d7af3dbf70507e8c173d8d7072c30618637adfb885cab3fcb1e57e440327ca",
+      "output_sha256": "f889795ce3d9b4dabf9b99bd7db80cc8d69ff73bdbb39e123e242b0443dc35c4",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/apiarg_check.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/apiarg_check.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/apiarg_check.lua"
+      ],
+      "source_sha256": "3720267349f1bf54ca18888a9a4f21c519ad4a0382af84d9d62af8ffbcf5c67c",
+      "output_sha256": "4a3e1da3c99408b3823c59c8c02100754b4d5c8093c6e2645871eb0883cc2fe7",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/header_check.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/header_check.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/header_check.lua"
+      ],
+      "source_sha256": "7584c0457cc45f05fa7fbde0edd0561a40d0a310d84a16ba027d1fbd54fc4006",
+      "output_sha256": "a3739ed45fc7a68ecb61a05330d2008b130727b4cbbe384bbfb0b7e17a0ce237",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/json_schema.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/json_schema.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/json_schema.lua"
+      ],
+      "source_sha256": "b5f026326fdb157716c53f6869a631a20d1b6137f72b21bbd76e1113079c8e25",
+      "output_sha256": "2f48e79c8f63c08696883e05e621a65aa38a24f681842d94255584bbf951ee51",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/hide.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/hide.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/hide.lua"
+      ],
+      "source_sha256": "d9c5e8225a9d16790ea294710a7d7f8cfdd15af1a8a6923372f291e774ae1c17",
+      "output_sha256": "f5b2abaaf902fe9a42b5a3a522a07fa62de2ee491e7dc3a5cb7f8395f3198647",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/snort_engine_adapter.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/snort_engine_adapter.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/snort_engine_adapter.lua"
+      ],
+      "source_sha256": "0f84016e740d69cd7980c4933db4e32579156ce00d478fd23b58f73250aca0bb",
+      "output_sha256": "2d0a246ffee0004aadf8b7a46e5cd981bbe5afa65654d6ac82e94619ca9f0862",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/white_url.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/white_url.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/white_url.lua"
+      ],
+      "source_sha256": "c9ed1be8a8cf55b8a43defda832ada4b53313993e2f364775ea99c9e72fb4ea7",
+      "output_sha256": "67248e7e95062c21ab503f90d9601bc8ecbfd220fdfe8381ad674ddd8a217ada",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/appscan.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/appscan.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/appscan.lua"
+      ],
+      "source_sha256": "f1657ef53b94e110879fa589a58a1a39483f35fb28e3707bbee71fe671abe3f2",
+      "output_sha256": "6a3fd2fd01aae53c77fc4970c909a1598290c338026fe4f1fb00d03ba6acd180",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/file_upload_checker.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/file_upload_checker.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/file_upload_checker.lua"
+      ],
+      "source_sha256": "0baed7870b34f40b461beea11f749150e37381b044e982d6722d4941d53f1df2",
+      "output_sha256": "ca24def4516478ea65011527a57b1739a7328713d8e71ec02bce70f3b9d7ec6d",
+      "decoded_match": true,
+      "lua53_parse": true
+    },
+    "sfos/config/ngswaf/lualib/ngswaf/plugins/standard/realip.lua": {
+      "sources": [
+        "sfos/config/ngswaf/luabin/ngswaf/plugins/standard/realip.lua",
+        "sfos/system/app/ngswaf/usr/local/nginx/luabin/ngswaf/plugins/standard/realip.lua"
+      ],
+      "source_sha256": "8d789bff4bca7bbb23693bab67930bf747c47a8dd0f129ad1488b4db1cb2bd00",
+      "output_sha256": "4eadd706b9255cad514bb1f20682e3b808e26a7b4ee56b7f3a34f7ea46db84f4",
+      "decoded_match": true,
+      "lua53_parse": true
+    }
+  },
+  "decoder_sha256": "3bbc95712d669a647b4915eac4ee3a010f746f9eb83758fe9e09c63b23f74600",
+  "basis": {
+    "COMPONENT-CONFIG": [
+      "config.lua:357",
+      "config.lua:467",
+      "plugin.lua:232",
+      "init.lua:132"
+    ],
+    "CONFIG-ACTIVATION": [
+      "init.lua:192"
+    ],
+    "REQUEST-LIFECYCLE": [
+      "init.lua:339",
+      "init.lua:414",
+      "init.lua:424"
+    ],
+    "CONFIG-VALIDATION": [
+      "sfos/system/share/cfg-center/scripts/object/ipgroupCheck.lua:520",
+      "sfos/system/share/cfg-center/scripts/object/ipgroupCheck.lua:710",
+      "sfos/system/share/cfg-center/scripts/object/ipgroupCheck.lua:747",
+      "sfos/system/share/cfg-center/scripts/object/ipgroupCheck.lua:810",
+      "sfos/system/share/cfg-center/scripts/object/ipgroupCheck.lua:875"
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "object": "MirrorSpecAddrD07872",
+  "plan": "MirrorSpecFutureD07872",
+  "policies": [
+    "MirrorSpecStateD07872A",
+    "MirrorSpecStateD07872B"
+  ],
+  "test_window": {
+    "startDateTime": "2026-12-27 09:00:00",
+    "endDateTime": "2026-12-27 10:00:00"
+  },
+  "checks": {
+    "create-A": {
+      "enabled": false,
+      "description": "MirrorSpec temporary state acceptance",
+      "schedule": "MirrorSpecFutureD07872",
+      "source_object": "MirrorSpecAddrD07872",
+      "destination_object": "MirrorSpecAddrD07872",
+      "refresh_ui_visible": true
+    },
+    "create-B": {
+      "enabled": false,
+      "description": "MirrorSpec temporary state acceptance",
+      "schedule": "MirrorSpecFutureD07872",
+      "source_object": "MirrorSpecAddrD07872",
+      "destination_object": "MirrorSpecAddrD07872",
+      "refresh_ui_visible": true
+    },
+    "enable": {
+      "enabled": true,
+      "description": "MirrorSpec temporary state acceptance",
+      "schedule": "MirrorSpecFutureD07872",
+      "source_object": "MirrorSpecAddrD07872",
+      "destination_object": "MirrorSpecAddrD07872",
+      "refresh_ui_visible": true,
+      "form_state_after_reopen": true
+    },
+    "disable": {
+      "enabled": false,
+      "description": "MirrorSpec temporary state acceptance",
+      "schedule": "MirrorSpecFutureD07872",
+      "source_object": "MirrorSpecAddrD07872",
+      "destination_object": "MirrorSpecAddrD07872",
+      "refresh_ui_visible": true,
+      "form_state_after_reopen": true
+    },
+    "move-cancel": {
+      "planned_pair": [
+        "MirrorSpecStateD07872B",
+        "MirrorSpecStateD07872A"
+      ],
+      "order_unchanged_after_cancel": true,
+      "selector_details_only": true
+    }
+  },
+  "writes": [
+    {
+      "method": "POST",
+      "kind": "object",
+      "name": "MirrorSpecAddrD07872"
+    },
+    {
+      "method": "POST",
+      "kind": "policy",
+      "name": "MirrorSpecStateD07872A",
+      "enabled": false
+    },
+    {
+      "method": "POST",
+      "kind": "policy",
+      "name": "MirrorSpecStateD07872B",
+      "enabled": false
+    },
+    {
+      "method": "PATCH",
+      "kind": "policy-state",
+      "name": "MirrorSpecStateD07872A",
+      "enabled": true
+    },
+    {
+      "method": "PATCH",
+      "kind": "policy-state",
+      "name": "MirrorSpecStateD07872A",
+      "enabled": false
+    },
+    {
+      "method": "DELETE",
+      "kind": "policy",
+      "name": "MirrorSpecStateD07872B"
+    },
+    {
+      "method": "DELETE",
+      "kind": "policy",
+      "name": "MirrorSpecStateD07872A"
+    },
+    {
+      "method": "DELETE",
+      "kind": "object",
+      "name": "MirrorSpecAddrD07872"
+    }
+  ],
+  "cleanup": {
+    "MirrorSpecStateD07872B_absent": true,
+    "MirrorSpecStateD07872A_absent": true,
+    "schedule_absent": true,
+    "object_absent": true,
+    "existing_order_state_and_references_equal": true
+  },
+  "blocked_write_shapes": [],
+  "existing_policies_before": {
+    "count": 2,
+    "ordered_digest": "97e56c7e1709e3795546470b5fc7603fe976cbc838533a2aba537e86cc3ca195"
+  },
+  "policy_submission": {
+    "name": "MirrorSpecStateD07872B",
+    "schedule": "MirrorSpecFutureD07872",
+    "enabled": false,
+    "query": {
+      "_where": [
+        "before"
+      ],
+      "_key": [
+        "position"
+      ],
+      "_dest": [
+        "0"
+      ]
+    }
+  },
+  "move_ui": {
+    "windows": [],
+    "menus": [
+      "置顶\n上移\n下移\n移动到指定位置"
+    ],
+    "fields": []
+  },
+  "existing_policies_after": {
+    "count": 2,
+    "ordered_digest": "97e56c7e1709e3795546470b5fc7603fe976cbc838533a2aba537e86cc3ca195"
+  }
+}

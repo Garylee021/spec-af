@@ -1,0 +1,59 @@
+{
+  "artifact": "architecture/backend/common_persistence.yaml",
+  "hashes": {
+    "catalog.json": "c5b1a06c6da4d05546fc165d6bca092be7b466cbdd37c3e95eea9e1e8e506073",
+    "mysql-ddl.sql": "bd6a61e28abafd29793ebdbb26d36643303083e7b2d58ff77f8a30e6f80534bf",
+    "sqlite-ddl.sql": "f3c90d732eb0b0d0efb9fcbf1f3b90b66c24db880e4ff9540552080c999eefc7"
+  },
+  "CONFIG-OBJECTS": {
+    "source": [
+      "sfos/system/schema/config/networkplatform/config.netobj.schema:194",
+      "sfos/system/schema/apiserver/networkplatform/api.netobj.schema:232"
+    ],
+    "decoded": [
+      "sfos/system/share/cfg-center/scripts/object/ipgroupCheck.lua:404"
+    ],
+    "model": "net.netobjs",
+    "physical_storage": "配置中心底层表映射待核实"
+  },
+  "AUTH-RECORDS": {
+    "source": "var/af/dcweb/conf/db/fw.sql:4",
+    "database": "FW_AUTH_dcuser",
+    "engine": "MySQL InnoDB",
+    "basis": "DDL"
+  },
+  "REPORT-RECORDS": {
+    "source": "var/af/dcweb/conf/db/fw.sql:19",
+    "database": "FW_LOG_fwlog",
+    "engine": "MySQL InnoDB",
+    "decoded": [
+      "sfos/system/app/webui/af/webui/ext/php/dchrisk_report.php:2",
+      "sfos/system/app/dap/store/af/bin/procedure/convert_dat.php:2"
+    ],
+    "basis": "初始化 DDL、查询代码及转换代码。未证实当前写入。"
+  },
+  "EVENT-RECORDS": {
+    "engine": "SQLite",
+    "files": [
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/CloudThreatIntelligenceGlobal",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/CloudThreatLost",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/EDR_Isolate_Data",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/EDR_Process_Evident",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/HackerInfo",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/LanIpInfo",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/LogEdrOperation",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/LogSecurityEvent",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/MaliciousAddressTable",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/Sensitive_Data_System",
+      "sfdata/log/datacenter/log_data/tiny_table/sqlite/rule_update_ability"
+    ],
+    "basis": "sqlite_master，已在内存库重建。未证实由 PHP 直接写入。"
+  },
+  "processing_state": {
+    "component": "DAP LDB/MDB",
+    "decoded": [
+      "sfos/system/app/dap/ldb/bin/ldb_collect.php:2",
+      "sfos/system/app/dap/ldb/bin/mdb/mdb_table.php:2"
+    ]
+  }
+}

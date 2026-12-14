@@ -1,0 +1,133 @@
+[
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/router/routes/index.ts.js",
+    "lines": "1-10",
+    "sha256": "836593f8fa5c1597aaefc483da5922385ce588a88cd61d188d803734c88de6e0"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/logics/initAppInfo.ts.js",
+    "lines": "6-37",
+    "sha256": "d21a8d5ab7bd1eac941ba30510c53e79d68c4bb942ba54cd952d7de0cec8a138"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/store/modules/permission.ts.js",
+    "lines": "51-62",
+    "sha256": "1c4de84640bd7f002bd77ea6420880d41704e9266a1be6edd570b47da4ec558b"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/hooks/web/useRoutePermission/useFilterMenu.ts.js",
+    "lines": "12-30",
+    "sha256": "db88e73a1a6d6c644eb5dea02f0373d3dde2d2813c2fbee6c9202c270f35cd98"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/af/bin/cgi/tree.cgi",
+    "lines": "ELF",
+    "sha256": "851ed5fd8074040f23973cd63d4bffa26f8c17612a49702165d6b0e63577ef3b"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/ext/src/home/mod_policy/network_object/index.js",
+    "lines": "45-53,336-407",
+    "sha256": "b0121c08c8ec2f27687b0abd88eb76859bb438b87d028285e5a276dd0be4e970"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/ext/src/home/mod_policy/network_object/ip_group_grid.js",
+    "lines": "134-148,304-309",
+    "sha256": "39bd4a298519bf1efc2e836d4ae5cbe34e8d712b1620243941719f02e953cd25"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/ext/src/home/mod_policy/network_object/asset_manage_mgr.js",
+    "lines": "314-349",
+    "sha256": "a2aa968ff2c73d445acd0fdfdf99d3b6a54d41b25e4f34e7d15598a37970ef0a"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/ext/src/home/mod_components/combos/select_ip_group/value.js",
+    "lines": "69-72,171-213",
+    "sha256": "4c4afd4ddb3574e1ec060ec16c064b3d5d5c22836cfd61ac6c7c16904117b34d"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/schema/apiserver/networkplatform/api.netobj.schema",
+    "lines": "214-435",
+    "sha256": "060d7dff44911853db916caa4c2409129dc55c86d3501b8bdaeb866b3db0ee79"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/schema/config/networkplatform/config.netobj.schema",
+    "lines": "136-146,194-210",
+    "sha256": "f4f6447d2787018e6e42eb4bb1a96b2a1975ccd1a9f3427ed182af4e73a2c2e4"
+  },
+  {
+    "source": "/mnt/af8.0.95/root-php-decode/sfos/system/share/cfg-center/scripts/object/ipgroupCheck.lua",
+    "lines": "520-596,710-829,875-935",
+    "sha256": "3f8620ab6fa0003482d76e63f9189ca153ad21438d7f3585c29ee3dbe4583c85"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/config/af/cfg_notify/net.netobjs.notify",
+    "lines": "all",
+    "sha256": "5244d38d901189b4559acadf4ca23b8f380ea116eabeca0c3244dfe3777fb876"
+  },
+  {
+    "source": "/home/keyos/TafSpec/spec-af8.0.95/evidence/auth/walk_menu.py",
+    "lines": "20-26,76-102",
+    "sha256": "39cc90763090ee26cc1128ee110b8aaad83bbd916c33650a08cf866593363382"
+  },
+  {
+    "source": "/home/keyos/TafSpec/spec-af8.0.95/evidence/auth/menu-observations.json",
+    "lines": "menus,pages",
+    "sha256": "a5f0077b89ea1be9d278afe0dd0139175f02bfd1199742a1449e4b5ba6550651"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/schema/config/notifications/net.netobjs/cmd.net.netobjs.notification",
+    "lines": "all",
+    "sha256": "5f0a0250740ceca7e44fde708a2d81aef4ea260ee3b6eb9a863b94cfcab093d0"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/schema/config/notifications/net.netobjs/afrpc.net.netobjs.notification",
+    "lines": "all",
+    "sha256": "6a7d688da766795d1ab5e51b8d5dad0599c2a902c7418631bebb5410f12b86b1"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/schema/config/notifications/net.netobjs/flowd.net.netobjs.notification",
+    "lines": "all",
+    "sha256": "53e8f823b071f35dd21531f25f6840992f397a54e49e54f544bc9f0a4e0150ac"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/ext/src/home/mod_components/combos/select_ip_group/form/address_form.js",
+    "lines": "166-226,261-269,339-446",
+    "sha256": "8d4dc9e3ad0892b6e554bb14e0db6711c580bd96903fd6e64cbd9cf6ba525d7f"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/ext/src/home/mod_components/combos/select_ip_group/form/address_group_form.js",
+    "lines": "66-95,134-134,221-235,278-285",
+    "sha256": "462b17e62be0af593581592227728d99f023960e107dbb085c689a8d48a4c135"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/ext/src/home/mod_components/combos/select_ip_group/form/add_domains_form.js",
+    "lines": "54-85,123-138,183-255",
+    "sha256": "a948089acac05ee693442dc206b559b846e1d1fc56d3b1d886f2b55bfff32f57"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/webui/af/webui/ext/ui/src/ext/src/home/mod_framework/override/mgr/grid_mgr.js",
+    "lines": "820-849,1025-1049,1109-1111",
+    "sha256": "61a4ef352a40304fd6db688c042adaca16ef8a4fbcc3bbf1e1c9e325d531d14d"
+  },
+  {
+    "source": "/mnt/af8.0.95/root-php-decode/sfos/system/share/cfg-center/scripts/object/netobjConvert.lua",
+    "lines": "55-105,117-182",
+    "sha256": "91f7bfcd171b9e9c43fa4cd4316cc04b97e393800263bdf8916c7d829a175af3"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/af/bin/net.netobjs.notify.sh",
+    "lines": "3-25",
+    "sha256": "bf2cedf0257c627c5411beb0b2c026b846a0b12d977af99bf18d7723330330e4"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/system/app/af/bin/antiproxy_notify_acl.sh",
+    "lines": "3-7",
+    "sha256": "83645b20657202d7a856be2c5f298a8a45efa8e3265da9b8dbba04f340e60615"
+  },
+  {
+    "source": "/mnt/af8.0.95/root/sfos/config/os/cfgdb/tena/running/sfcfg.cdb",
+    "lines": "binary collection marker",
+    "sha256": "6f4e949633af9187e8e57343454ecdbd86f1d828511c6a875b2bd02417d3015a",
+    "marker_count": 1
+  }
+]

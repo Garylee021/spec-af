@@ -1,0 +1,63 @@
+{
+  "captured": [
+    "button.default",
+    "button.hover",
+    "input.control",
+    "menu.item",
+    "menu.sidebar",
+    "modal.body",
+    "modal.close",
+    "modal.dialog",
+    "modal.footer",
+    "modal.header",
+    "table.cell",
+    "table.header",
+    "table.row",
+    "table.row_hover"
+  ],
+  "missing_required": [
+    "button.active",
+    "button.primary",
+    "button.primary_active",
+    "button.primary_hover",
+    "canvas.root",
+    "confirm.body",
+    "confirm.button",
+    "confirm.dialog",
+    "confirm.footer",
+    "confirm.icon",
+    "confirm.icon_box",
+    "drawer.body",
+    "drawer.close",
+    "drawer.dialog",
+    "drawer.header",
+    "menu.selected",
+    "menu.submenu",
+    "pagination.active",
+    "pagination.item",
+    "select.hover",
+    "select.option",
+    "select.selected",
+    "table.row_active"
+  ],
+  "probe_issues": [
+    {
+      "slot": "canvas.root",
+      "missing": [
+        "line_height"
+      ]
+    },
+    {
+      "slot": "button.primary",
+      "error": "Error"
+    },
+    {
+      "slot": "pointer",
+      "error": "Error"
+    },
+    {
+      "slot": "policy-dialog",
+      "error": "TimeoutError"
+    }
+  ]
+}

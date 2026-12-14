@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "mode": "framework",
+  "plaintext": 0,
+  "encoded": 0,
+  "binary": 33,
+  "unreadable": 1,
+  "samples": [
+    {
+      "path": "health_check.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "web_mgr_install.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "framework.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "checklogin.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "login.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "captcha.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "hdocs.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "cdocs.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "adocs.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "utils.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "sangfor_manager.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "fast_deploy.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "tamper.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/RiskPDFBase.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/RiskPDFReportMaker.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/loadupgradelog.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/catjs.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/edrdownload.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/depends.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/loadpacket.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/phpsession.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/sinforsession.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/js.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/dchrisk_report.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/report.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/css.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/app_flow.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/loadfile.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/lang/chs.utf8.lang.webui.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/lang/eng.utf8.lang.webui.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "php/utm_report/report.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "mgr/platform.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "mapattack/index.php",
+      "status": "binary",
+      "reason": "null_bytes"
+    },
+    {
+      "path": "ui/_login.html.php",
+      "status": "unreadable",
+      "reason": "read_error"
+    }
+  ]
+}

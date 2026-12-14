@@ -1,0 +1,267 @@
+{
+  "generated_at": "2026-12-14T01:02:21.346966+00:00",
+  "required_total": 37,
+  "required_covered": 33,
+  "required_from_earlier_policy": 14,
+  "required_recovered_from_device_records": 9,
+  "required_newly_sampled": 10,
+  "missing_required": [
+    "drawer.body",
+    "drawer.close",
+    "drawer.dialog",
+    "drawer.header"
+  ],
+  "optional_observed": [
+    "confirm.close",
+    "confirm.header",
+    "modal.small_dialog",
+    "tooltip.popup"
+  ],
+  "schema_issues": [
+    {
+      "path": "/measurements/drawer.body",
+      "message": "缺少组件测量项或测量值不是映射"
+    },
+    {
+      "path": "/measurements/drawer.close",
+      "message": "缺少组件测量项或测量值不是映射"
+    },
+    {
+      "path": "/measurements/drawer.dialog",
+      "message": "缺少组件测量项或测量值不是映射"
+    },
+    {
+      "path": "/measurements/drawer.header",
+      "message": "缺少组件测量项或测量值不是映射"
+    }
+  ],
+  "drawer_candidates": [
+    {
+      "name": "Top N",
+      "target": "/mod_monitor/log/top_n/index",
+      "landed": "/mod_policy/cont_sec/index",
+      "permission_notice_visible": true,
+      "drawer_visible": false
+    },
+    {
+      "name": "XDR",
+      "target": "/mod_next_generation/xdr/index",
+      "landed": "/mod_policy/cont_sec/index",
+      "permission_notice_visible": true,
+      "drawer_visible": false
+    },
+    {
+      "name": "智能运营",
+      "target": "/mod_next_generation/intelligent/index",
+      "landed": "/mod_policy/cont_sec/index",
+      "permission_notice_visible": true,
+      "drawer_visible": false
+    }
+  ],
+  "blocked_non_read_requests": {
+    "POST": 4
+  },
+  "provenance": {
+    "menu.sidebar": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "menu.item": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "button.default": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "table.header": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "table.cell": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "table.row": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "button.hover": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "table.row_hover": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "input.control": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "modal.dialog": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "modal.header": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "modal.body": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "modal.footer": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "modal.close": {
+      "file": "evidence/policy-002/component-measurements.draft.json",
+      "context": "早先的应用控制策略页面样本"
+    },
+    "button.primary": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "login"
+    },
+    "button.primary_hover": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "login"
+    },
+    "button.primary_active": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "login"
+    },
+    "select.option": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "network_objects"
+    },
+    "select.selected": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "network_objects"
+    },
+    "select.hover": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "network_objects"
+    },
+    "button.active": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "network_objects"
+    },
+    "pagination.item": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "network_objects"
+    },
+    "pagination.active": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "network_objects"
+    },
+    "tooltip.popup": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "network_objects"
+    },
+    "modal.small_dialog": {
+      "file": "spec/architecture/frontend/component-states.yaml",
+      "context": "network_objects"
+    },
+    "canvas.root": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "管理框架 body 样式，normal 行高取继承样式双行实际行盒",
+        "selector": "body"
+      }
+    },
+    "menu.submenu": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "当前模块菜单展开及选中",
+        "selector": "aside .ix-menu-sub-expanded.ix-menu-sub-selected:visible >> nth=0"
+      }
+    },
+    "menu.selected": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "当前模块菜单展开及选中",
+        "selector": "aside .ix-menu-item-selected:visible >> nth=0"
+      }
+    },
+    "table.row_active": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "选中行的非操作单元格上按住鼠标",
+        "selector": "main .x-grid3-row-selected:visible"
+      }
+    },
+    "confirm.dialog": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "策略删除确认框打开，采集后取消",
+        "selector": ".x-window-messagebox:visible"
+      }
+    },
+    "confirm.header": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "策略删除确认框打开，采集后取消",
+        "selector": ".x-window-messagebox:visible .x-window-header:visible >> nth=0"
+      }
+    },
+    "confirm.body": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "策略删除确认框打开，采集后取消",
+        "selector": ".x-window-messagebox:visible .x-window-body:visible >> nth=0"
+      }
+    },
+    "confirm.footer": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "策略删除确认框打开，采集后取消",
+        "selector": ".x-window-messagebox:visible .x-window-footer:visible >> nth=0"
+      }
+    },
+    "confirm.close": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "策略删除确认框打开，采集后取消",
+        "selector": ".x-window-messagebox:visible .x-tool-close:visible >> nth=0"
+      }
+    },
+    "confirm.icon": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "策略删除确认框打开，采集后取消",
+        "selector": ".x-window-messagebox:visible .ext-mb-icon:visible >> nth=0"
+      }
+    },
+    "confirm.icon_box": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "策略删除确认框打开，采集后取消",
+        "selector": ".x-window-messagebox:visible .x-dlg-icon:visible >> nth=0"
+      }
+    },
+    "confirm.button": {
+      "file": "evidence/components/live-measurements.json",
+      "context": {
+        "route": "/mod_policy/cont_sec/index",
+        "state": "策略删除确认框打开，采集后取消",
+        "selector": ".x-window-messagebox:visible button:visible:has-text(\"确定\") >> nth=0"
+      }
+    }
+  },
+  "sha256": {
+    "evidence/components/live-measurements.json": "face735b1264d5b646d963b5a2069c01e558f90f53af1adb31804feedc0af318",
+    "evidence/policy-002/component-measurements.draft.json": "ca7693fdbb50780577fca43cd48b7f9f1864e957e23438558c47ee7dd516bd6c",
+    "spec/architecture/frontend/component-states.yaml": "c1a385913de80b70d33274de759143d037a4d9cf78147f5541d17317180ca6af"
+  }
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "relative_path": "sfos/system/app/af/lib/iwa/locale-archive",
+    "classification": "binary",
+    "bytes": 6540848
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/release",
+    "classification": "binary",
+    "bytes": 1154
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/category",
+    "classification": "binary",
+    "bytes": 66041
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/tmg_category",
+    "classification": "binary",
+    "bytes": 65689
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/scene",
+    "classification": "binary",
+    "bytes": 9362
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/30",
+    "classification": "binary",
+    "bytes": 237929
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/33",
+    "classification": "binary",
+    "bytes": 209145
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/32",
+    "classification": "binary",
+    "bytes": 227385
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/25",
+    "classification": "binary",
+    "bytes": 237753
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/4",
+    "classification": "binary",
+    "bytes": 175161
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/7",
+    "classification": "binary",
+    "bytes": 175753
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/24",
+    "classification": "binary",
+    "bytes": 207305
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/36",
+    "classification": "binary",
+    "bytes": 21138
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/34",
+    "classification": "binary",
+    "bytes": 206297
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/1",
+    "classification": "binary",
+    "bytes": 254137
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/23",
+    "classification": "binary",
+    "bytes": 238473
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/14",
+    "classification": "binary",
+    "bytes": 178857
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/8",
+    "classification": "binary",
+    "bytes": 177657
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/5",
+    "classification": "binary",
+    "bytes": 176233
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/15",
+    "classification": "binary",
+    "bytes": 184937
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/18",
+    "classification": "binary",
+    "bytes": 251961
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/2",
+    "classification": "binary",
+    "bytes": 185337
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/16",
+    "classification": "binary",
+    "bytes": 186153
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/27",
+    "classification": "binary",
+    "bytes": 194009
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/10",
+    "classification": "binary",
+    "bytes": 179289
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/9",
+    "classification": "binary",
+    "bytes": 177705
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/12",
+    "classification": "binary",
+    "bytes": 181465
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/28",
+    "classification": "binary",
+    "bytes": 197657
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/26",
+    "classification": "binary",
+    "bytes": 194889
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/6",
+    "classification": "binary",
+    "bytes": 175833
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/17",
+    "classification": "binary",
+    "bytes": 180745
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/3",
+    "classification": "binary",
+    "bytes": 175385
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/35",
+    "classification": "binary",
+    "bytes": 257497
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/21",
+    "classification": "binary",
+    "bytes": 244057
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/19",
+    "classification": "binary",
+    "bytes": 225609
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/31",
+    "classification": "binary",
+    "bytes": 239897
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/22",
+    "classification": "binary",
+    "bytes": 230297
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/11",
+    "classification": "binary",
+    "bytes": 181049
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/13",
+    "classification": "binary",
+    "bytes": 179833
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/20",
+    "classification": "binary",
+    "bytes": 249993
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2023/29",
+    "classification": "binary",
+    "bytes": 246105
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/component/2024/1",
+    "classification": "binary",
+    "bytes": 136345
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/company/2023/4",
+    "classification": "binary",
+    "bytes": 113129
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/company/2023/1",
+    "classification": "binary",
+    "bytes": 136553
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/company/2023/2",
+    "classification": "binary",
+    "bytes": 153961
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/company/2023/3",
+    "classification": "binary",
+    "bytes": 144873
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/company/2024/1",
+    "classification": "binary",
+    "bytes": 25442
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/ether_net",
+    "classification": "binary",
+    "bytes": 322
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/iec61850_mms",
+    "classification": "binary",
+    "bytes": 1794
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/host",
+    "classification": "binary",
+    "bytes": 1467273
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/s7",
+    "classification": "binary",
+    "bytes": 112841
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/snmp",
+    "classification": "binary",
+    "bytes": 322
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/iec60870_104",
+    "classification": "binary",
+    "bytes": 322
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/bacnet",
+    "classification": "binary",
+    "bytes": 322
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/web",
+    "classification": "binary",
+    "bytes": 23296041
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/modbus",
+    "classification": "binary",
+    "bytes": 8066
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/port",
+    "classification": "binary",
+    "bytes": 975209
+  },
+  {
+    "relative_path": "sfos/system/app/af/bin/iot/AFE/core/fingerengine/data/engine/mac",
+    "classification": "binary",
+    "bytes": 322
+  },
+  {
+    "relative_path": "sfos/system/app/dap/ldb/log_data/store/core/test/1/0",
+    "classification": "binary",
+    "bytes": 1254
+  },
+  {
+    "relative_path": "sfos/system/app/dap/ldb/log_data/store/core/test/1/range",
+    "classification": "binary",
+    "bytes": 5
+  },
+  {
+    "relative_path": "sfos/system/app/dap/ldb/log_data/store/core/test/bak/log/1/0",
+    "classification": "binary",
+    "bytes": 1254
+  },
+  {
+    "relative_path": "sfos/system/app/dap/ldb/log_data/store/core/test/bak/log/1/range",
+    "classification": "binary",
+    "bytes": 5
+  },
+  {
+    "relative_path": "sfos/system/app/dap/store/demo/bin/mdd/report/0/stat_info",
+    "classification": "binary",
+    "bytes": 57
+  },
+  {
+    "relative_path": "usr/lib/modules/4.18.0-348.el8.x86_64/vmlinuz",
+    "classification": "binary",
+    "bytes": 10271880
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "object": "MirrorSpecObj1213D3",
+  "renamed": "MirrorSpecObj1213D3Edit",
+  "scenarios": {
+    "domain_add": {
+      "visible_after_refresh": true,
+      "domain_visible": true,
+      "mode_visible": false
+    },
+    "domain_edit": {
+      "visible_after_refresh": true,
+      "domain_visible": true,
+      "reopened_domain": "mirrorspec-edited.invalid",
+      "reopened_selected_options": []
+    },
+    "delete": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213D3Edit"
+    },
+    "server_identification": {
+      "address_column_visible": true,
+      "visible_rows": 0,
+      "empty": [
+        "暂无数据"
+      ]
+    }
+  }
+}

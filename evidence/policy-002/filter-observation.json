@@ -1,0 +1,37 @@
+{
+  "baseline": {
+    "total_items": 3,
+    "items_returned": 3,
+    "visible_rows": 3,
+    "request_fields": [
+      "_length",
+      "_start"
+    ]
+  },
+  "no_match": {
+    "total_items": 0,
+    "items_returned": 0,
+    "visible_rows": 0,
+    "request_fields": [
+      "_length",
+      "_search",
+      "_start",
+      "invalidStatus"
+    ]
+  },
+  "cleared_filter": {
+    "total_items": 3,
+    "items_returned": 3,
+    "visible_rows": 3,
+    "request_fields": [
+      "_length",
+      "_start",
+      "invalidStatus",
+      "isSimul"
+    ]
+  },
+  "passed": true,
+  "blocked_methods": {
+    "POST": 2
+  }
+}

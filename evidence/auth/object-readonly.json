@@ -1,0 +1,195 @@
+[
+  {
+    "menu": [
+      "对象",
+      "安全策略模板",
+      "WEB应用防护"
+    ],
+    "path": "/framework.php",
+    "fragment": "/mod_policy/web_app_protection/index",
+    "selected": true,
+    "blocked": [
+      [
+        "POST",
+        "/cgi-bin/waf.cgi",
+        1
+      ],
+      [
+        "POST",
+        "/api/183/envelope/",
+        5
+      ]
+    ],
+    "get_responses": [
+      [
+        "/api/v1/namespaces/public/cachesys",
+        200,
+        1
+      ],
+      [
+        "/ui/icon-svg/search.svg",
+        200,
+        1
+      ],
+      [
+        "/ui/icon-svg/menu-unfold.svg",
+        200,
+        1
+      ],
+      [
+        "/ui/icon-svg/open_page.svg",
+        200,
+        1
+      ],
+      [
+        "/ui/icon-svg/right.svg",
+        200,
+        1
+      ],
+      [
+        "/api/v1/namespaces/public/wafdefaultopts/sourceheads",
+        200,
+        1
+      ],
+      [
+        "/api/wrapper/schemas",
+        200,
+        9
+      ],
+      [
+        "/api/schemas",
+        200,
+        1
+      ],
+      [
+        "/api/v1/namespaces/public/waflibtypes",
+        200,
+        1
+      ],
+      [
+        "/api/v1/namespaces/public/wafdefaultopts/httprspheads",
+        200,
+        1
+      ],
+      [
+        "/api/v1/namespaces/public/waffiletypes",
+        200,
+        1
+      ],
+      [
+        "/api/v1/namespaces/public/wafdefaultopts/uploadfiletypes",
+        200,
+        1
+      ],
+      [
+        "/api/v1/namespaces/public/wafdefaultopts/httpheads",
+        200,
+        1
+      ],
+      [
+        "/api/v1/namespaces/public/wafdefaultopts/httpmethods",
+        200,
+        1
+      ],
+      [
+        "/api/v1/namespaces/public/wrapper/waftemplates",
+        200,
+        1
+      ]
+    ],
+    "ui": [
+      {
+        "headings": [],
+        "tabs": [],
+        "actions": [
+          "新增",
+          "删除",
+          "会话管理",
+          "刷新"
+        ],
+        "columns": [
+          "序号",
+          "名称",
+          "防护类型",
+          "本地防护功能",
+          "增强威胁防护配置",
+          "引用状态",
+          "操作"
+        ],
+        "alerts": []
+      }
+    ]
+  },
+  {
+    "menu": [
+      "对象",
+      "内容识别库",
+      "应用识别库"
+    ],
+    "path": "/framework.php",
+    "fragment": "/mod_policy/identify_rule/index",
+    "selected": true,
+    "blocked": [
+      [
+        "POST",
+        "/api/batch",
+        1
+      ],
+      [
+        "POST",
+        "/api/183/envelope/",
+        1
+      ]
+    ],
+    "get_responses": [
+      [
+        "/api/v1/namespaces/public/cachesys",
+        200,
+        1
+      ],
+      [
+        "/ui/icon-svg/menu-unfold.svg",
+        200,
+        1
+      ],
+      [
+        "/ui/icon-svg/right.svg",
+        200,
+        1
+      ],
+      [
+        "/ui/icon-svg/search.svg",
+        200,
+        1
+      ],
+      [
+        "/ui/icon-svg/open_page.svg",
+        200,
+        1
+      ]
+    ],
+    "ui": [
+      {
+        "headings": [],
+        "tabs": [
+          "应用特征识别库",
+          "应用智能识别库",
+          "终端应用识别库",
+          "自定义应用"
+        ],
+        "actions": [
+          "启用",
+          "禁用"
+        ],
+        "columns": [
+          "序号",
+          "应用名称",
+          "规则数量",
+          "应用规则状态",
+          "操作"
+        ],
+        "alerts": []
+      }
+    ]
+  }
+]

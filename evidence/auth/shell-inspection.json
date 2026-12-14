@@ -1,0 +1,155 @@
+{
+  "entry": "https://10.10.5.241/framework.php#/mod_policy/cont_sec/index",
+  "frames": [
+    "https://10.10.5.241/framework.php#/mod_policy/cont_sec/index",
+    "about:blank"
+  ],
+  "nav": [
+    [
+      "策略",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-1 ix-menu-item-selected"
+    ],
+    [
+      "对象",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-1"
+    ],
+    [
+      "网络",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-1"
+    ],
+    [
+      "系统",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-1"
+    ],
+    [
+      "访问控制\n应用控制策略\n地域访问控制\n本机访问控制\n连接数控制",
+      null,
+      "menuitem",
+      "ix-menu-sub ix-menu-level-1 ix-menu-sub-expanded ix-menu-sub-selected"
+    ],
+    [
+      "应用控制策略",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-2 ix-menu-item-selected"
+    ],
+    [
+      "地域访问控制",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-2"
+    ],
+    [
+      "本机访问控制",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-2"
+    ],
+    [
+      "连接数控制",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-2"
+    ],
+    [
+      "地址转换",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-1"
+    ],
+    [
+      "安全策略",
+      null,
+      "menuitem",
+      "ix-menu-sub ix-menu-level-1"
+    ],
+    [
+      "解密",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-1"
+    ],
+    [
+      "流控",
+      null,
+      "menuitem",
+      "ix-menu-sub ix-menu-level-1"
+    ],
+    [
+      "认证",
+      null,
+      "menuitem",
+      "ix-menu-sub ix-menu-level-1"
+    ],
+    [
+      "页面定制",
+      null,
+      "menuitem",
+      "ix-menu-item ix-menu-level-1"
+    ],
+    [
+      "策略配置",
+      "#",
+      null,
+      "x-tab-right"
+    ],
+    [
+      "策略优化",
+      "#",
+      null,
+      "x-tab-right"
+    ],
+    [
+      "策略生命周期管理",
+      "#",
+      null,
+      "x-tab-right"
+    ],
+    [
+      "全部策略",
+      "#",
+      null,
+      "x-tree-node-anchor acl-tree-node-desc ellipsis"
+    ],
+    [
+      "1.（2）default-policygroup",
+      "#",
+      null,
+      "x-tree-node-anchor acl-tree-node-desc ellipsis"
+    ],
+    [
+      "",
+      "#",
+      null,
+      "x-grid3-focus"
+    ]
+  ],
+  "headings": [
+    "",
+    ""
+  ],
+  "blocked": [
+    [
+      [
+        "POST",
+        "/api/v1/namespaces/public/wrapper/allappcontrol/policys/filter"
+      ],
+      2
+    ],
+    [
+      [
+        "POST",
+        "/api/183/envelope/"
+      ],
+      2
+    ]
+  ]
+}

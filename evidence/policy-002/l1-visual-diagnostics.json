@@ -1,0 +1,385 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/keyos/TafSpec/MirrorSpec/node_modules/@playwright/test/cli.js",
+      "test",
+      "--config",
+      "playwright.config.ts",
+      "--reporter=json"
+    ],
+    "configFile": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/playwright.config.ts",
+    "rootDir": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final",
+        "testIgnore": [],
+        "testMatch": [
+          "readonly.spec.ts"
+        ],
+        "timeout": 15000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final",
+        "snapshotDir": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final",
+        "testIgnore": [],
+        "testMatch": "readonly.spec.ts",
+        "timeout": 15000,
+        "use": {
+          "ignoreHTTPSErrors": true,
+          "serviceWorkers": "block",
+          "storageState": "../storage-state.json",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "readonly.spec.ts",
+      "file": "readonly.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "STEP-2002.1.1",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 15000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5645,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T00:49:36.408Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "980fcb79a1c70f62cf33-b118ee26869712fd52c7",
+          "file": "readonly.spec.ts",
+          "line": 20,
+          "column": 3
+        },
+        {
+          "title": "STEP-2002.1.1-negative-1",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 15000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 9301,
+                  "error": {
+                    "message": "Error: Expectation failed: ui @policy-empty",
+                    "stack": "Error: Expectation failed: ui @policy-empty\n    at checkResults (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:366:61)\n    at run (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:371:5)\n    at runBrowserPersistence (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:418:3)\n    at /home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/readonly.spec.ts:42:5",
+                    "location": {
+                      "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                      "column": 61,
+                      "line": 366
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39mrunner/runtime.ts:366\n\n \u001b[90m 364 |\u001b[39m             \u001b[33m:\u001b[39m { \u001b[33m...\u001b[39mcontext\u001b[33m,\u001b[39m \u001b[33m...\u001b[39m\u001b[36mawait\u001b[39m uiScope(page\u001b[33m!\u001b[39m\u001b[33m,\u001b[39m check\u001b[33m,\u001b[39m base\u001b[33m,\u001b[39m context) }\u001b[33m;\u001b[39m\n \u001b[90m 365 |\u001b[39m           \u001b[36mif\u001b[39m (evaluate(check\u001b[33m.\u001b[39massertion\u001b[33m,\u001b[39m scope) \u001b[33m===\u001b[39m \u001b[36mtrue\u001b[39m) \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 366 |\u001b[39m           \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39mpage \u001b[33m||\u001b[39m performance\u001b[33m.\u001b[39mnow() \u001b[33m>=\u001b[39m deadline) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Expectation failed: ${check.target}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                             \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 367 |\u001b[39m           \u001b[36mawait\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mPromise\u001b[39m(resolve \u001b[33m=>\u001b[39m setTimeout(resolve\u001b[33m,\u001b[39m \u001b[35m50\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 368 |\u001b[39m         }\n \u001b[90m 369 |\u001b[39m       }"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                        "column": 61,
+                        "line": 366
+                      },
+                      "message": "Error: Expectation failed: ui @policy-empty\n\n   at runner/runtime.ts:366\n\n  364 |             : { ...context, ...await uiScope(page!, check, base, context) };\n  365 |           if (evaluate(check.assertion, scope) === true) break;\n> 366 |           if (!page || performance.now() >= deadline) throw new Error(`Expectation failed: ${check.target}`);\n      |                                                             ^\n  367 |           await new Promise(resolve => setTimeout(resolve, 50));\n  368 |         }\n  369 |       }\n    at checkResults (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:366:61)\n    at run (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:371:5)\n    at runBrowserPersistence (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:418:3)\n    at /home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/readonly.spec.ts:42:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T00:49:42.274Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/test-results/readonly-STEP-2002-1-1-negative-1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                    "column": 61,
+                    "line": 366
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "980fcb79a1c70f62cf33-08f279d155075d6c8f64",
+          "file": "readonly.spec.ts",
+          "line": 20,
+          "column": 3
+        },
+        {
+          "title": "STEP-2002.2.1",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 15000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "timedOut",
+                  "duration": 15318,
+                  "error": {
+                    "message": "\u001b[31mTest timeout of 15000ms exceeded.\u001b[39m",
+                    "stack": "\u001b[31mTest timeout of 15000ms exceeded.\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "message": "\u001b[31mTest timeout of 15000ms exceeded.\u001b[39m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T00:49:52.701Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/test-results/readonly-STEP-2002-2-1/error-context.md"
+                    }
+                  ]
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "980fcb79a1c70f62cf33-5ed009c15315dd44842b",
+          "file": "readonly.spec.ts",
+          "line": 20,
+          "column": 3
+        },
+        {
+          "title": "STEP-2002.2.1-negative-1",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 15000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11720,
+                  "error": {
+                    "message": "Error: locator.click: Error: strict mode violation: locator('.x-window:visible:has(input[placeholder=\"请输入名称\"]) button:has-text(\"确定\")') resolved to 2 elements:\n    1) <button type=\"button\" id=\"sfext3-gen169\" class=\" x-btn-text\">…</button> aka getByRole('button', { name: '确定并复制' })\n    2) <button type=\"button\" id=\"sfext3-gen173\" class=\" x-btn-text\">…</button> aka getByRole('button', { name: '确定', exact: true })\n\nCall log:\n\u001b[2m  - waiting for locator('.x-window:visible:has(input[placeholder=\"请输入名称\"]) button:has-text(\"确定\")')\u001b[22m\n",
+                    "stack": "Error: locator.click: Error: strict mode violation: locator('.x-window:visible:has(input[placeholder=\"请输入名称\"]) button:has-text(\"确定\")') resolved to 2 elements:\n    1) <button type=\"button\" id=\"sfext3-gen169\" class=\" x-btn-text\">…</button> aka getByRole('button', { name: '确定并复制' })\n    2) <button type=\"button\" id=\"sfext3-gen173\" class=\" x-btn-text\">…</button> aka getByRole('button', { name: '确定', exact: true })\n\nCall log:\n\u001b[2m  - waiting for locator('.x-window:visible:has(input[placeholder=\"请输入名称\"]) button:has-text(\"确定\")')\u001b[22m\n\n    at performUi (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:225:33)\n    at perform (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:281:13)\n    at run (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:336:46)\n    at runBrowserPersistence (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:418:3)\n    at /home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/readonly.spec.ts:42:5",
+                    "location": {
+                      "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                      "column": 33,
+                      "line": 225
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39mrunner/runtime.ts:225\n\n \u001b[90m 223 |\u001b[39m   \u001b[36mconst\u001b[39m control \u001b[33m=\u001b[39m targetLocator(page\u001b[33m,\u001b[39m action\u001b[33m.\u001b[39mtarget)\u001b[33m;\u001b[39m\n \u001b[90m 224 |\u001b[39m   \u001b[36mswitch\u001b[39m (action\u001b[33m.\u001b[39maction) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 225 |\u001b[39m     \u001b[36mcase\u001b[39m \u001b[32m'click'\u001b[39m\u001b[33m:\u001b[39m \u001b[36mawait\u001b[39m control\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 226 |\u001b[39m     \u001b[36mcase\u001b[39m \u001b[32m'fill'\u001b[39m\u001b[33m:\u001b[39m \u001b[36mawait\u001b[39m control\u001b[33m.\u001b[39mfill(\u001b[33mString\u001b[39m(interpolate(action\u001b[33m.\u001b[39mvalue \u001b[33m??\u001b[39m \u001b[32m''\u001b[39m\u001b[33m,\u001b[39m context)))\u001b[33m;\u001b[39m \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 227 |\u001b[39m     \u001b[36mcase\u001b[39m \u001b[32m'select'\u001b[39m\u001b[33m:\u001b[39m \u001b[36mawait\u001b[39m control\u001b[33m.\u001b[39mselectOption(\u001b[33mString\u001b[39m(interpolate(action\u001b[33m.\u001b[39mvalue \u001b[33m??\u001b[39m \u001b[32m''\u001b[39m\u001b[33m,\u001b[39m context)))\u001b[33m;\u001b[39m \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 228 |\u001b[39m     \u001b[36mcase\u001b[39m \u001b[32m'press'\u001b[39m\u001b[33m:\u001b[39m \u001b[36mawait\u001b[39m control\u001b[33m.\u001b[39mpress(\u001b[33mString\u001b[39m(interpolate(action\u001b[33m.\u001b[39mvalue \u001b[33m??\u001b[39m \u001b[32m'Enter'\u001b[39m\u001b[33m,\u001b[39m context)))\u001b[33m;\u001b[39m \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                        "column": 33,
+                        "line": 225
+                      },
+                      "message": "Error: locator.click: Error: strict mode violation: locator('.x-window:visible:has(input[placeholder=\"请输入名称\"]) button:has-text(\"确定\")') resolved to 2 elements:\n    1) <button type=\"button\" id=\"sfext3-gen169\" class=\" x-btn-text\">…</button> aka getByRole('button', { name: '确定并复制' })\n    2) <button type=\"button\" id=\"sfext3-gen173\" class=\" x-btn-text\">…</button> aka getByRole('button', { name: '确定', exact: true })\n\nCall log:\n\u001b[2m  - waiting for locator('.x-window:visible:has(input[placeholder=\"请输入名称\"]) button:has-text(\"确定\")')\u001b[22m\n\n\n   at runner/runtime.ts:225\n\n  223 |   const control = targetLocator(page, action.target);\n  224 |   switch (action.action) {\n> 225 |     case 'click': await control.click(); break;\n      |                                 ^\n  226 |     case 'fill': await control.fill(String(interpolate(action.value ?? '', context))); break;\n  227 |     case 'select': await control.selectOption(String(interpolate(action.value ?? '', context))); break;\n  228 |     case 'press': await control.press(String(interpolate(action.value ?? 'Enter', context))); break;\n    at performUi (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:225:33)\n    at perform (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:281:13)\n    at run (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:336:46)\n    at runBrowserPersistence (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:418:3)\n    at /home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/readonly.spec.ts:42:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T00:50:09.186Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/test-results/readonly-STEP-2002-2-1-negative-1/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                    "column": 33,
+                    "line": 225
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "980fcb79a1c70f62cf33-e8fd54e3303ce3f72fca",
+          "file": "readonly.spec.ts",
+          "line": 20,
+          "column": 3
+        },
+        {
+          "title": "FRAMEWORK-VISUAL-PAGE-POLICY-002-1440x900",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 15000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11815,
+                  "error": {
+                    "message": "Error: Visual acceptance failed:\n- table_last_header is clipped horizontally",
+                    "stack": "Error: Visual acceptance failed:\n- table_last_header is clipped horizontally\n    at runVisual (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:398:46)\n    at runBrowserPersistence (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:427:20)\n    at /home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/readonly.spec.ts:42:5",
+                    "location": {
+                      "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                      "column": 46,
+                      "line": 398
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39mrunner/runtime.ts:398\n\n \u001b[90m 396 |\u001b[39m     \u001b[36mconst\u001b[39m { errors } \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mevaluate(measureVisual\u001b[33m,\u001b[39m { bindings\u001b[33m,\u001b[39m expected })\u001b[33m;\u001b[39m\n \u001b[90m 397 |\u001b[39m     \u001b[36mif\u001b[39m (\u001b[33m!\u001b[39merrors\u001b[33m.\u001b[39mlength) \u001b[36mbreak\u001b[39m\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 398 |\u001b[39m     \u001b[36mif\u001b[39m (performance\u001b[33m.\u001b[39mnow() \u001b[33m>=\u001b[39m deadline) \u001b[36mthrow\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mError\u001b[39m(\u001b[32m`Visual acceptance failed:\\n- ${errors.join('\\n- ')}`\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 399 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mPromise\u001b[39m(resolve \u001b[33m=>\u001b[39m setTimeout(resolve\u001b[33m,\u001b[39m \u001b[35m100\u001b[39m))\u001b[33m;\u001b[39m\n \u001b[90m 400 |\u001b[39m   }\n \u001b[90m 401 |\u001b[39m   \u001b[36mif\u001b[39m (record(expected\u001b[33m.\u001b[39mlogin_controls)\u001b[33m.\u001b[39magreement_label) {"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                        "column": 46,
+                        "line": 398
+                      },
+                      "message": "Error: Visual acceptance failed:\n- table_last_header is clipped horizontally\n\n   at runner/runtime.ts:398\n\n  396 |     const { errors } = await page.evaluate(measureVisual, { bindings, expected });\n  397 |     if (!errors.length) break;\n> 398 |     if (performance.now() >= deadline) throw new Error(`Visual acceptance failed:\\n- ${errors.join('\\n- ')}`);\n      |                                              ^\n  399 |     await new Promise(resolve => setTimeout(resolve, 100));\n  400 |   }\n  401 |   if (record(expected.login_controls).agreement_label) {\n    at runVisual (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:398:46)\n    at runBrowserPersistence (/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts:427:20)\n    at /home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/readonly.spec.ts:42:5"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-14T00:50:22.247Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/test-results/readonly-FRAMEWORK-VISUAL-PAGE-POLICY-002-1440x900/error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "/home/keyos/TafSpec/.mirrorspec/af8095-policy-l1-QC64bF/diagnostics-final/runner/runtime.ts",
+                    "column": 46,
+                    "line": 398
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "980fcb79a1c70f62cf33-dc14f649185cb998e0ae",
+          "file": "readonly.spec.ts",
+          "line": 20,
+          "column": 3
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T00:49:34.991Z",
+    "duration": 59478.784,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

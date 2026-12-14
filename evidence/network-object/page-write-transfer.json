@@ -1,0 +1,28 @@
+{
+  "object": "MirrorSpecObj1213T2",
+  "renamed": "MirrorSpecObj1213T2Second",
+  "scenarios": {
+    "transfer": {
+      "feedback": null,
+      "source_group_selected": false,
+      "destination_group_selected": true,
+      "source_retains_second_member": true
+    },
+    "delete_MirrorSpecObj1213T2Group": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213T2Group"
+    },
+    "delete_MirrorSpecObj1213T2GroupTwo": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213T2GroupTwo"
+    },
+    "delete_MirrorSpecObj1213T2": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213T2"
+    },
+    "delete_MirrorSpecObj1213T2Second": {
+      "after_refresh_absent": true,
+      "name": "MirrorSpecObj1213T2Second"
+    }
+  }
+}

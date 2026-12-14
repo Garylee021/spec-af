@@ -1,0 +1,98 @@
+{
+  "name": "MirrorSpec_20261213_191417_singleedit",
+  "kind": "SINGLE",
+  "created": true,
+  "edit_open": true,
+  "edited_visible": true,
+  "edited_row": " \n\t\n1\n\t\nMirrorSpec_20261213_191417_singleedit\n\t\n2026-12-13 19:14:00\n\t\n2026-12-13 19:14:00\n\t\nMirrorSpec single edited description\n\t\n无\n\t\n编辑删除\n\t\n ",
+  "cancel_kept_saved_description": true,
+  "deleted": true,
+  "status": "completed",
+  "events": [
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "POST",
+      "fields": [
+        "description",
+        "name",
+        "scheduleType",
+        "singleSchedule"
+      ],
+      "payload": {
+        "name": "MirrorSpec_20261213_191417_singleedit",
+        "description": "MirrorSpec single edit initial",
+        "singleSchedule": {
+          "startDateTime": "2026-12-13 19:14:00",
+          "endDateTime": "2026-12-13 19:14:00"
+        },
+        "scheduleType": "SINGLE"
+      }
+    },
+    {
+      "method": "POST",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/v1/namespaces/public/schedules/MirrorSpec_20261213_191417_singleedit",
+      "payload": {
+        "name": "MirrorSpec_20261213_191417_singleedit",
+        "description": "MirrorSpec single edited description",
+        "singleSchedule": {
+          "startDateTime": "2026-12-13 19:14:00",
+          "endDateTime": "2026-12-13 19:14:00"
+        },
+        "scheduleType": "SINGLE"
+      }
+    },
+    {
+      "method": "PATCH",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/namespaces/public/schedules/MirrorSpec_20261213_191417_singleedit",
+      "payload": null
+    },
+    {
+      "method": "DELETE",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    },
+    {
+      "method": "GET",
+      "status": 200,
+      "code": 0,
+      "message": "成功"
+    }
+  ],
+  "blocked_post_paths": []
+}

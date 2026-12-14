@@ -1,0 +1,18 @@
+{
+  "schema/apiserver/networkplatform/api.netobj.schema": {
+    "lines": "95-135,232,269,345,383",
+    "sha256": "060d7dff44911853db916caa4c2409129dc55c86d3501b8bdaeb866b3db0ee79"
+  },
+  "schema/config/networkplatform/config.netobj.schema": {
+    "lines": "194",
+    "sha256": "f4f6447d2787018e6e42eb4bb1a96b2a1975ccd1a9f3427ed182af4e73a2c2e4"
+  },
+  "schema/apiserver/afplatform/api.netidentify.schema": {
+    "lines": "119-154",
+    "sha256": "70653bf0901ca64560a2e5f8cfdd0d653e45e1f78d0adade0b2ab57dcbad32b6"
+  },
+  "schema/config/afplatform/config.identifyservice.schema": {
+    "lines": "103-164",
+    "sha256": "cae9b32c53e2114425560e5ee83115cbad4f8bf9b1f0ca495931544335e9e66f"
+  }
+}

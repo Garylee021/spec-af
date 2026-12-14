@@ -1,0 +1,26 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "regions": {
+    "header": {
+      "width": 1440,
+      "height": 64,
+      "font_family": "\"PingFang SC\", \"Microsoft Yahei\", \"Source Sans Pro\", Simsun, \"sans-serif\"",
+      "font_size": "12px"
+    },
+    "aside": {
+      "width": 224,
+      "height": 472,
+      "font_family": "\"PingFang SC\", \"Microsoft Yahei\", \"Source Sans Pro\", Simsun, \"sans-serif\"",
+      "font_size": "12px"
+    },
+    "main": {
+      "width": 1216,
+      "height": 472,
+      "font_family": "\"PingFang SC\", \"Microsoft Yahei\", \"Source Sans Pro\", Simsun, \"sans-serif\"",
+      "font_size": "12px"
+    }
+  }
+}

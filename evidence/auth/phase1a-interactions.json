@@ -1,0 +1,1078 @@
+{
+  "date": "2026-12-13",
+  "viewport": [
+    1440,
+    900
+  ],
+  "scope": "同源只读会话，正常登录单独执行，样本记录不含输入值及业务行",
+  "login": {
+    "initial": [
+      [
+        "text",
+        "请输入用户名",
+        false,
+        false,
+        true,
+        967,
+        442,
+        400,
+        40,
+        "rgb(32, 78, 217)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "password",
+        "请输入密码",
+        false,
+        false,
+        false,
+        967,
+        510,
+        400,
+        40,
+        "rgb(195, 203, 214)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "checkbox",
+        "",
+        false,
+        true,
+        false,
+        967,
+        563,
+        13,
+        13,
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "13.3333px",
+        "0px"
+      ],
+      [
+        "button",
+        "立即登录",
+        false,
+        null,
+        false,
+        967,
+        591,
+        400,
+        50,
+        "rgb(255, 255, 255)",
+        "rgb(32, 78, 217)",
+        "16px",
+        "4px"
+      ]
+    ],
+    "focus": [
+      [
+        "text",
+        "请输入用户名",
+        false,
+        false,
+        false,
+        967,
+        442,
+        400,
+        40,
+        "rgb(195, 203, 214)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "password",
+        "请输入密码",
+        false,
+        false,
+        true,
+        967,
+        510,
+        400,
+        40,
+        "rgb(32, 78, 217)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "checkbox",
+        "",
+        false,
+        true,
+        false,
+        967,
+        563,
+        13,
+        13,
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "13.3333px",
+        "0px"
+      ],
+      [
+        "button",
+        "立即登录",
+        false,
+        null,
+        false,
+        967,
+        591,
+        400,
+        50,
+        "rgb(255, 255, 255)",
+        "rgb(32, 78, 217)",
+        "16px",
+        "4px"
+      ]
+    ],
+    "blur": [
+      [
+        "text",
+        "请输入用户名",
+        false,
+        false,
+        false,
+        967,
+        442,
+        400,
+        40,
+        "rgb(195, 203, 214)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "password",
+        "请输入密码",
+        false,
+        false,
+        false,
+        967,
+        510,
+        400,
+        40,
+        "rgb(195, 203, 214)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "checkbox",
+        "",
+        false,
+        true,
+        true,
+        967,
+        563,
+        13,
+        13,
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "13.3333px",
+        "0px"
+      ],
+      [
+        "button",
+        "立即登录",
+        false,
+        null,
+        false,
+        967,
+        591,
+        400,
+        50,
+        "rgb(255, 255, 255)",
+        "rgb(32, 78, 217)",
+        "16px",
+        "4px"
+      ]
+    ],
+    "unchecked": [
+      [
+        "text",
+        "请输入用户名",
+        false,
+        false,
+        false,
+        967,
+        442,
+        400,
+        40,
+        "rgb(195, 203, 214)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "password",
+        "请输入密码",
+        false,
+        false,
+        false,
+        967,
+        510,
+        400,
+        40,
+        "rgb(195, 203, 214)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "checkbox",
+        "",
+        false,
+        false,
+        true,
+        967,
+        563,
+        13,
+        13,
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "13.3333px",
+        "0px"
+      ],
+      [
+        "button",
+        "立即登录",
+        true,
+        null,
+        false,
+        967,
+        591,
+        400,
+        50,
+        "rgb(255, 255, 255)",
+        "rgb(221, 221, 221)",
+        "16px",
+        "4px"
+      ]
+    ],
+    "checked": [
+      [
+        "text",
+        "请输入用户名",
+        false,
+        false,
+        false,
+        967,
+        442,
+        400,
+        40,
+        "rgb(195, 203, 214)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "password",
+        "请输入密码",
+        false,
+        false,
+        false,
+        967,
+        510,
+        400,
+        40,
+        "rgb(195, 203, 214)",
+        "rgb(255, 255, 255)",
+        "13px",
+        "4px"
+      ],
+      [
+        "checkbox",
+        "",
+        false,
+        true,
+        true,
+        967,
+        563,
+        13,
+        13,
+        "rgb(0, 0, 0)",
+        "rgba(0, 0, 0, 0)",
+        "13.3333px",
+        "0px"
+      ],
+      [
+        "button",
+        "立即登录",
+        false,
+        null,
+        false,
+        967,
+        591,
+        400,
+        50,
+        "rgb(255, 255, 255)",
+        "rgb(32, 78, 217)",
+        "16px",
+        "4px"
+      ]
+    ],
+    "empty_text": [
+      " \n",
+      "\n版本号：Network Secure 8.0.95 IPv6 | vnetwork secure\n请输入用户名\n用户名\n\n密码\n\n 我已阅读并同意 用户协议  |  用户数据处理协议\n立即登录\n"
+    ],
+    "blocked": [],
+    "legend": "控件数组依次为类型、提示或按钮文案、禁用、勾选、焦点、左、上、宽、高、边框、背景、字号、圆角。"
+  },
+  "menu": {
+    "initial": {
+      "parent_visible": true,
+      "leaf_visible": true,
+      "selected": true,
+      "menu_match": 0
+    },
+    "blocked": [
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST"
+    ],
+    "collapse": {
+      "parent_visible": true,
+      "leaf_visible": false,
+      "selected": false,
+      "menu_match": 0
+    },
+    "expand": {
+      "parent_visible": true,
+      "leaf_visible": true,
+      "selected": true,
+      "menu_match": 0
+    },
+    "search": {
+      "parent_visible": true,
+      "leaf_visible": true,
+      "selected": true,
+      "menu_match": 1
+    },
+    "clear": {
+      "parent_visible": true,
+      "leaf_visible": true,
+      "selected": true,
+      "menu_match": 0
+    }
+  },
+  "interaction": {
+    "policy": {
+      "buttons": [
+        "新增",
+        "删除",
+        "启用",
+        "禁用",
+        "移动",
+        "模拟策略匹配",
+        "更多操作",
+        "刷新"
+      ],
+      "headers": [
+        "优先级",
+        "名称",
+        "标签",
+        "源区域",
+        "源地址",
+        "用户/组",
+        "目的区域",
+        "目的地址",
+        "服务",
+        "应用",
+        "生效时间",
+        "动作",
+        "匹配",
+        "状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字",
+        "搜索关键字"
+      ],
+      "labels": [],
+      "dialog": [],
+      "empty": [],
+      "selection": 0
+    },
+    "blocked": [
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST",
+      "POST"
+    ],
+    "list": {
+      "buttons": [
+        "新增",
+        "删除",
+        "导入",
+        "导出",
+        "刷新"
+      ],
+      "headers": [
+        "序号",
+        "名称",
+        "类型",
+        "业务/用户重要性",
+        "成员",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字"
+      ],
+      "labels": [],
+      "dialog": [],
+      "empty": [],
+      "selection": 0
+    },
+    "choices": [
+      "地址\n域名\n地址组"
+    ],
+    "address": {
+      "buttons": [
+        "新增",
+        "删除",
+        "导入",
+        "导出",
+        "刷新",
+        "解析域名",
+        "确定并新增",
+        "确定",
+        "取消"
+      ],
+      "headers": [
+        "序号",
+        "名称",
+        "类型",
+        "业务/用户重要性",
+        "成员",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字",
+        "请输入名称",
+        "请输入描述（选填）",
+        "请搜索或选择地址组（选填）"
+      ],
+      "labels": [
+        "地址类型：",
+        "IP地址",
+        "业务地址",
+        "用户地址",
+        "基础信息",
+        "名称：",
+        "描述：",
+        "所属地址组：",
+        "引用状态：",
+        "IP地址",
+        "协议类型：",
+        "IPv4",
+        "IPv6",
+        "IP地址："
+      ],
+      "dialog": [
+        [
+          " x-window x-window-noborder x-window-visible",
+          720,
+          640
+        ]
+      ],
+      "empty": [],
+      "selection": 0
+    },
+    "blank_name_invalid": true,
+    "radio": [
+      true,
+      false,
+      false,
+      true,
+      false
+    ],
+    "tip": [
+      "该输入项不允许为空"
+    ],
+    "filled_invalid": false,
+    "dependent": {
+      "buttons": [
+        "新增",
+        "删除",
+        "导入",
+        "导出",
+        "刷新",
+        "确定并新增",
+        "确定",
+        "取消"
+      ],
+      "headers": [
+        "序号",
+        "名称",
+        "类型",
+        "业务/用户重要性",
+        "成员",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字",
+        "请输入名称",
+        "请输入描述（选填）",
+        "请搜索或选择地址组（选填）"
+      ],
+      "labels": [
+        "地址类型：",
+        "IP地址",
+        "业务地址",
+        "用户地址",
+        "基础信息",
+        "名称：",
+        "描述：",
+        "所属地址组：",
+        "引用状态：",
+        "业务重要性",
+        "重要级别：",
+        "普通业务",
+        "核心业务",
+        "IP地址",
+        "协议类型：",
+        "IPv4",
+        "IPv6",
+        "IP地址："
+      ],
+      "dialog": [
+        [
+          " x-window x-window-noborder x-window-visible",
+          720,
+          668
+        ]
+      ],
+      "empty": [],
+      "selection": 0
+    },
+    "cancel": [
+      0,
+      4
+    ],
+    "search": [
+      0,
+      [
+        "暂无数据"
+      ]
+    ],
+    "clear": 4,
+    "start": [
+      4,
+      0,
+      [],
+      "1"
+    ],
+    "refresh": [
+      4,
+      0,
+      [],
+      "1"
+    ],
+    "ascending": "x-grid3-hd x-grid3-cell x-grid3-td-2  x-grid3-cell-sortable x-grid3-hd-over  sort-asc",
+    "descending": "x-grid3-hd x-grid3-cell x-grid3-td-2  x-grid3-cell-sortable x-grid3-hd-over  sort-desc",
+    "all": [
+      4,
+      1,
+      [],
+      "1"
+    ],
+    "none": [
+      4,
+      0,
+      [],
+      "1"
+    ],
+    "import": {
+      "buttons": [
+        "新增",
+        "删除",
+        "导入",
+        "导出",
+        "刷新",
+        "选择",
+        "确定",
+        "取消"
+      ],
+      "headers": [
+        "序号",
+        "名称",
+        "类型",
+        "业务/用户重要性",
+        "成员",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字",
+        "请选择文件"
+      ],
+      "labels": [
+        "选择文件：",
+        "显示冲突数据",
+        "跳过",
+        "替换"
+      ],
+      "dialog": [
+        [
+          " x-window x-window-noborder x-window-visible",
+          480,
+          253
+        ]
+      ],
+      "empty": [],
+      "selection": 0
+    },
+    "import_default": [
+      true,
+      false,
+      false
+    ],
+    "import_cancel": [
+      4,
+      0,
+      [],
+      "1"
+    ],
+    "schedule": {
+      "buttons": [
+        "新增",
+        "删除",
+        "刷新"
+      ],
+      "headers": [
+        "序号",
+        "名称",
+        "开始时间",
+        "结束时间",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "fields": [],
+      "labels": [],
+      "dialog": [],
+      "empty": [
+        "暂无数据"
+      ],
+      "selection": 0
+    },
+    "schedule_new": {
+      "buttons": [
+        "新增",
+        "删除",
+        "刷新",
+        "确定",
+        "取消"
+      ],
+      "headers": [
+        "序号",
+        "名称",
+        "开始时间",
+        "结束时间",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "fields": [
+        "请输入名称"
+      ],
+      "labels": [
+        "名称：",
+        "描述：",
+        "开始时间：",
+        "结束时间："
+      ],
+      "dialog": [
+        [
+          " x-window x-window-noborder x-window-visible",
+          480,
+          250
+        ]
+      ],
+      "empty": [
+        "暂无数据"
+      ],
+      "selection": 0
+    },
+    "schedule_tip": [
+      "该输入项不允许为空"
+    ],
+    "schedule_cancel": 0,
+    "系统时间": {
+      "buttons": [
+        "获取本地时间",
+        "获取系统时间",
+        "立即与服务器同步",
+        "保存"
+      ],
+      "headers": [],
+      "fields": [
+        "请选择系统日期",
+        "格式：hh:mm:ss，如：01:02:03",
+        "请输入服务器地址（选填）",
+        "请选择NTP密钥（选填）",
+        "请输入服务器地址（选填）",
+        "请选择NTP密钥（选填）",
+        "请输入服务器地址（选填）",
+        "请选择NTP密钥（选填）",
+        "请输入同步间隔时间"
+      ],
+      "labels": [],
+      "dialog": [],
+      "empty": [],
+      "selection": 0
+    },
+    "系统故障日志": {
+      "buttons": [
+        "日志选项设置",
+        "刷新"
+      ],
+      "headers": [
+        "序号",
+        "模块",
+        "类型",
+        "时间",
+        "详细信息"
+      ],
+      "fields": [],
+      "labels": [],
+      "dialog": [],
+      "empty": [],
+      "selection": 0
+    },
+    "备份与恢复": {
+      "buttons": [
+        "下载当前配置",
+        "恢复",
+        "恢复",
+        "恢复出厂配置"
+      ],
+      "headers": [],
+      "fields": [
+        "请选择本地备份文件 (.bcf)"
+      ],
+      "labels": [],
+      "dialog": [],
+      "empty": [],
+      "selection": 0
+    },
+    "policy_return": {
+      "buttons": [
+        "新增",
+        "删除",
+        "启用",
+        "禁用",
+        "移动",
+        "模拟策略匹配",
+        "更多操作",
+        "刷新"
+      ],
+      "headers": [
+        "优先级",
+        "名称",
+        "标签",
+        "源区域",
+        "源地址",
+        "用户/组",
+        "目的区域",
+        "目的地址",
+        "服务",
+        "应用",
+        "生效时间",
+        "动作",
+        "匹配",
+        "状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字",
+        "搜索关键字"
+      ],
+      "labels": [],
+      "dialog": [],
+      "empty": [],
+      "selection": 0
+    },
+    "policy_new": {
+      "buttons": [
+        "新增",
+        "删除",
+        "启用",
+        "禁用",
+        "移动",
+        "模拟策略匹配",
+        "更多操作",
+        "刷新",
+        "确定并复制",
+        "确定",
+        "取消",
+        "我知道了"
+      ],
+      "headers": [
+        "优先级",
+        "名称",
+        "标签",
+        "源区域",
+        "源地址",
+        "用户/组",
+        "目的区域",
+        "目的地址",
+        "服务",
+        "应用",
+        "生效时间",
+        "动作",
+        "匹配",
+        "状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字",
+        "搜索关键字",
+        "请输入名称",
+        "请选择",
+        "模糊搜索策略名称",
+        "可选择或输入标签（选填）",
+        "请选择",
+        "请选择（选填）",
+        "请选择"
+      ],
+      "labels": [
+        "基础信息",
+        "名称：",
+        "状态：",
+        "启用",
+        "禁用",
+        "描述：",
+        "策略组：",
+        "策略位置：",
+        "标签：",
+        "源",
+        "源区域：",
+        "源地址：",
+        "网络对象",
+        "MAC地址",
+        "用户/组：",
+        "目的",
+        "目的区域：",
+        "目的地址：",
+        "网络对象",
+        "MAC地址",
+        "服务：",
+        "应用："
+      ],
+      "dialog": [
+        [
+          " x-window screen_normal x-window-noborder x-window-visible",
+          720,
+          840
+        ],
+        [
+          " x-window x-window-noborder sf-multi-msgbox-single x-window-visible",
+          400,
+          192
+        ]
+      ],
+      "empty": [],
+      "selection": 0
+    },
+    "alert": " \n提示\n网络通信失败，请稍后重试。\n\t\n\n\n我知道了\n\n\t\n ",
+    "policy_closed": 0,
+    "eligible": [
+      4,
+      1
+    ],
+    "active_edit": {
+      "buttons": [
+        "新增",
+        "删除",
+        "导入",
+        "导出",
+        "刷新",
+        "解析域名",
+        "确定",
+        "取消"
+      ],
+      "headers": [
+        "序号",
+        "名称",
+        "类型",
+        "业务/用户重要性",
+        "成员",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字",
+        "请输入名称",
+        "请输入描述（选填）",
+        "请搜索或选择地址组（选填）"
+      ],
+      "labels": [
+        "地址类型：",
+        "IP地址",
+        "业务地址",
+        "用户地址",
+        "基础信息",
+        "名称：",
+        "描述：",
+        "所属地址组：",
+        "引用状态：",
+        "IP地址",
+        "协议类型：",
+        "IPv4",
+        "IPv6",
+        "IP地址："
+      ],
+      "dialog": [
+        [
+          " x-window x-window-noborder x-window-visible",
+          720,
+          640
+        ]
+      ],
+      "empty": [],
+      "selection": 0
+    },
+    "edit_prefilled": true,
+    "disabled_desc": [
+      true,
+      false
+    ],
+    "other_edit": {
+      "buttons": [
+        "新增",
+        "删除",
+        "导入",
+        "导出",
+        "刷新",
+        "解析域名",
+        "确定",
+        "取消"
+      ],
+      "headers": [
+        "序号",
+        "名称",
+        "类型",
+        "业务/用户重要性",
+        "成员",
+        "描述",
+        "引用状态",
+        "操作"
+      ],
+      "fields": [
+        "搜索关键字",
+        "请输入名称",
+        "请输入描述（选填）",
+        "请搜索或选择地址组（选填）"
+      ],
+      "labels": [
+        "地址类型：",
+        "IP地址",
+        "业务地址",
+        "用户地址",
+        "基础信息",
+        "名称：",
+        "描述：",
+        "所属地址组：",
+        "引用状态：",
+        "IP地址",
+        "协议类型：",
+        "IPv4",
+        "IPv6",
+        "IP地址："
+      ],
+      "dialog": [
+        [
+          " x-window x-window-noborder  x-window-visible",
+          720,
+          640
+        ]
+      ],
+      "empty": [],
+      "selection": 0
+    },
+    "draft": true,
+    "edit_cancel": 0,
+    "edit_reopen": true,
+    "page2": [
+      4,
+      0,
+      [],
+      "2"
+    ],
+    "pageblur": [
+      4,
+      0,
+      [],
+      "1"
+    ],
+    "pager_refresh": [
+      4,
+      0,
+      [],
+      "1"
+    ],
+    "login_reuse": true,
+    "legend": "列表状态数组依次为可见业务行数、选中数、旧排序探针保留位、页码框文本。方向取 ascending 和 descending。all 与 none 是表头选择操作后样本。"
+  },
+  "spec_sha256": {
+    "login-baseline.yaml": "33bbab77dfe4c89688946b8ffa2b0302ad26ba12864239fbd90629ec28744466",
+    "visual-baseline.yaml": "b3d8e013414c50ae2214d1ce7953dd3a2e88617593a88590e480b48728c46c80",
+    "common-interactions.yaml": "439ab513eaacbcbbf8a7fc8880dd7c35f2d4ccd2e778471c6d97d069c6224d02",
+    "component-states.yaml": "c1a385913de80b70d33274de759143d037a4d9cf78147f5541d17317180ca6af"
+  }
+}

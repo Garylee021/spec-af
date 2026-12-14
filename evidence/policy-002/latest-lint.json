@@ -1,0 +1,111 @@
+{
+  "ok": false,
+  "strict": true,
+  "counts": {
+    "错误": 1,
+    "警告": 0,
+    "提示": 0
+  },
+  "stats": {
+    "requirements": 1,
+    "scenarios": 7,
+    "steps": 7,
+    "entities": 3,
+    "contracts": 28,
+    "errors": 2,
+    "states": 10,
+    "avg_score": 5.0,
+    "min_score": 5
+  },
+  "audit": {
+    "ui_fields": [
+      "description",
+      "dst",
+      "enable",
+      "name",
+      "position",
+      "schedule",
+      "src"
+    ],
+    "api_fields": [
+      "code",
+      "description",
+      "enable",
+      "itemLength",
+      "name",
+      "totalItems"
+    ],
+    "entity_count": 27,
+    "contract_count": 28
+  },
+  "issues": [
+    {
+      "level": "错误",
+      "path": "/feature_graph/FEAT-NAV-POLICY-002",
+      "msg": "L1 需要全局视觉基线和组件测量",
+      "code": "FID-005",
+      "file": "feature_graph.yaml",
+      "suggested_fix": ""
+    }
+  ],
+  "issue_total": 1,
+  "files": [
+    "_manifest.yaml",
+    "_glossary.yaml",
+    "_entities.yaml",
+    "_contracts.yaml",
+    "_errors.yaml",
+    "_states.yaml",
+    "_side_effects.yaml",
+    "_normalization.yaml",
+    "_freedom.yaml",
+    "entities/object-001.yaml",
+    "entities/object-017.yaml",
+    "entities/policy-002.yaml",
+    "contracts/object-001.yaml",
+    "contracts/object-017.yaml",
+    "contracts/policy-002.yaml",
+    "errors/object-001.yaml",
+    "errors/object-017.yaml",
+    "errors/policy-002.yaml",
+    "states/object-001.yaml",
+    "states/object-017.yaml",
+    "… 省略 42 项"
+  ],
+  "digest": "3a443027f3b063a3",
+  "max_retries": 3,
+  "progress_summary": {
+    "total": 26,
+    "done": 14,
+    "percent": 54,
+    "current_phase": 4,
+    "current_phase_label": "Phase 4：人工消缺与覆盖审计",
+    "blocked_tasks": [],
+    "next_task": {
+      "id": "P4-COV",
+      "title": "覆盖率审计 coverage_audit"
+    },
+    "current_task": {
+      "id": "P4-TODO",
+      "title": "清理 TODO(confirm)"
+    },
+    "modules_claimed": 3,
+    "modules_total": 82,
+    "modules_reversed": 2,
+    "modules_verified": 0,
+    "module_stages": {
+      "FEAT-NAV-OBJECT-001": {
+        "collection": true,
+        "specification": true,
+        "validation": true,
+        "acceptance": false
+      },
+      "FEAT-NAV-POLICY-002": {
+        "collection": false,
+        "specification": false,
+        "validation": false,
+        "acceptance": false
+      }
+    }
+  }
+}
